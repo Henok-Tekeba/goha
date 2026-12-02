@@ -1,36 +1,568 @@
 {
-  "generatedAt": "2026-11-30T18:48:27.599Z",
+  "generatedAt": "2026-12-02T01:44:03.547Z",
   "previousCount": 481,
-  "currentCount": 481,
+  "currentCount": 406,
   "aliasesAdded": [],
   "disappeared": [
     {
-      "id": "pjt_1308c35c71e7594a6de330b33d31b211",
-      "sourceId": "hf-dataset:michsethowusu/pedi-oromo_sentence-pairs",
-      "hfInternalId": "67e96d0b648b9f5598b4bf36",
-      "title": "pedi-oromo_sentence-pairs",
+      "id": "pjt_8d1ea9a49ea40cb1956dd9abc71d7291",
+      "sourceId": "hf:BuzzASR/amharic",
+      "hfInternalId": "6a9f9dbc9728269957ab1a8b",
+      "title": "amharic",
+      "category": "ASR"
+    },
+    {
+      "id": "pjt_fbd085130191208f6dd73d8cfda2876e",
+      "sourceId": "hf-dataset:eyob7/Oromo_Number_to_Word.jsonl",
+      "hfInternalId": "6a142bff62ce8789e6930edc",
+      "title": "Oromo_Number_to_Word.jsonl",
       "category": "Dataset"
     },
     {
-      "id": "pjt_9ed78a658e5daad7faae624b5b103224",
-      "sourceId": "hf-dataset:michsethowusu/oromo-tumbuka_sentence-pairs",
-      "hfInternalId": "67e96f57b3a87cc3bc49fd81",
-      "title": "oromo-tumbuka_sentence-pairs",
+      "id": "pjt_425cc059604bde62b01c775a36b55db1",
+      "sourceId": "hf-dataset:michsethowusu/shona-tigrinya_sentence-pairs",
+      "hfInternalId": "67e963d1bd434bfa80bd88ec",
+      "title": "shona-tigrinya_sentence-pairs",
       "category": "Dataset"
     },
     {
-      "id": "pjt_484be99a0138f54a65c921cd17b1ff9b",
-      "sourceId": "hf-dataset:michsethowusu/swahili-tigrinya_sentence-pairs",
-      "hfInternalId": "67e95da96d6505d79a7e941d",
-      "title": "swahili-tigrinya_sentence-pairs",
+      "id": "pjt_cbf9b7908ed398934d97342f8801ad15",
+      "sourceId": "hf-dataset:michsethowusu/afrikaans-tigrinya_sentence-pairs",
+      "hfInternalId": "67ee8c9c1f41ec79804ba1c8",
+      "title": "afrikaans-tigrinya_sentence-pairs",
       "category": "Dataset"
     },
     {
-      "id": "pjt_9261143b7432f22623d92717a966fbbe",
-      "sourceId": "hf-dataset:electricsheepafrica/africa-world-bank-economy-and-growth-indicators-for-ethiopia",
-      "hfInternalId": "69d8b0bce44e7bd48170b021",
-      "title": "africa-world-bank-economy-and-growth-indicators-for-ethiopia",
-      "category": "Dataset"
+      "id": "pjt_e3336b8d2cec7be3df486ccc033e5861",
+      "sourceId": "arxiv:2611.14818v1",
+      "hfInternalId": null,
+      "title": "What Do Tokenizer Comparisons Measure? Disentangling Granularity, Root Assignment, and Word-Level Readout across Amharic and Hausa",
+      "category": null
+    },
+    {
+      "id": "pjt_7465f6d10b4ce75635596fee9da9e19c",
+      "sourceId": "arxiv:2610.26448v1",
+      "hfInternalId": null,
+      "title": "TeleASR-Amharic: A Benchmark for Robust Amharic ASR in Realistic Telecommunication Conditions",
+      "category": null
+    },
+    {
+      "id": "pjt_6164d94fddbd458eb792933497fc8b40",
+      "sourceId": "arxiv:2610.14756v1",
+      "hfInternalId": null,
+      "title": "Amharic-English Cross-Language Question Answering Using Statistical Machine Translation, Named Entity Recognition, and Semantic Indexing",
+      "category": null
+    },
+    {
+      "id": "pjt_8c08d46349eb2256eb3bec183bddd8f4",
+      "sourceId": "arxiv:2607.15209v4",
+      "hfInternalId": null,
+      "title": "Expanding the Lexicon of Ge'ez Based African Languages: A Comparative Study of Amharic and Tigrinya",
+      "category": null
+    },
+    {
+      "id": "pjt_43a5943166dd2cd0096212eb4d4facc1",
+      "sourceId": "arxiv:2605.24556v1",
+      "hfInternalId": null,
+      "title": "The Multilingual Curse at the Retrieval Layer: Evidence from Amharic",
+      "category": null
+    },
+    {
+      "id": "pjt_f3b4fd9451d608a11bad8e2ba475fe81",
+      "sourceId": "arxiv:2602.02774v1",
+      "hfInternalId": null,
+      "title": "AmharicStoryQA: A Multicultural Story Question Answering Benchmark in Amharic",
+      "category": null
+    },
+    {
+      "id": "pjt_9b01b2ac5e5e4c3299a903e5092d27de",
+      "sourceId": "arxiv:2505.19356v2",
+      "hfInternalId": null,
+      "title": "Optimized Text Embedding Models and Benchmarks for Amharic Passage Retrieval",
+      "category": null
+    },
+    {
+      "id": "pjt_392ef9ecbf832cf16850577b6f39d05a",
+      "sourceId": "arxiv:2503.18570v1",
+      "hfInternalId": null,
+      "title": "Dense Retrieval for Low Resource Languages -- the Case of Amharic Language",
+      "category": null
+    },
+    {
+      "id": "pjt_873140c2ba0c0eb3c6b1340669bca3f7",
+      "sourceId": "arxiv:2503.18485v2",
+      "hfInternalId": null,
+      "title": "Whispering in Amharic: Fine-tuning Whisper for Low-resource Language",
+      "category": null
+    },
+    {
+      "id": "pjt_c3afbd939df154ab5f871fe30df82712",
+      "sourceId": "arxiv:2502.02047v1",
+      "hfInternalId": null,
+      "title": "AmaSQuAD: A Benchmark for Amharic Extractive Question Answering",
+      "category": null
+    },
+    {
+      "id": "pjt_616e358ba1601b5f51536e290f9bf725",
+      "sourceId": "arxiv:2408.03849v1",
+      "hfInternalId": null,
+      "title": "Hate Speech Detection and Classification in Amharic Text with Deep Learning",
+      "category": null
+    },
+    {
+      "id": "pjt_8991b113b50eedb824c01ebf5b45f84d",
+      "sourceId": "arxiv:2405.16656v1",
+      "hfInternalId": null,
+      "title": "\"I Searched for a Religious Song in Amharic and Got Sexual Content Instead\": Investigating Online Harm in Low-Resourced Languages on YouTube",
+      "category": null
+    },
+    {
+      "id": "pjt_2328fa7ffd59c5e61424f734dba857f7",
+      "sourceId": "arxiv:2404.13362v1",
+      "hfInternalId": null,
+      "title": "Semantically Corrected Amharic Automatic Speech Recognition",
+      "category": null
+    },
+    {
+      "id": "pjt_e26e3bbbf96f80f33afb1dfdf7a3703d",
+      "sourceId": "arxiv:2403.06354v1",
+      "hfInternalId": null,
+      "title": "Amharic LLaMA and LLaVA: Multimodal LLMs for Low Resource Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_67450b136e77e459b3e395e5e87a401b",
+      "sourceId": "arxiv:2402.08015v5",
+      "hfInternalId": null,
+      "title": "Walia-LLM: Enhancing Amharic-LLaMA by Integrating Task-Specific and Generative Datasets",
+      "category": null
+    },
+    {
+      "id": "pjt_f5f4cd231c90f745afc2db9cea103ac9",
+      "sourceId": "arxiv:2402.01720v4",
+      "hfInternalId": null,
+      "title": "Deep Learning Based Amharic Chatbot for FAQs in Universities",
+      "category": null
+    },
+    {
+      "id": "pjt_5b433310cb3b525a928097147758bdfa",
+      "sourceId": "arxiv:2307.10814v1",
+      "hfInternalId": null,
+      "title": "Cross-Corpus Multilingual Speech Emotion Recognition: Amharic vs. Other Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_e4df149f3a0c7d53b55856dec56332c0",
+      "sourceId": "arxiv:2303.03290v2",
+      "hfInternalId": null,
+      "title": "AmQA: Amharic Question Answering Dataset",
+      "category": null
+    },
+    {
+      "id": "pjt_b44e404b15707eee3dd179aaae77993b",
+      "sourceId": "arxiv:2210.15224v1",
+      "hfInternalId": null,
+      "title": "The Effect of Normalization for Bi-directional Amharic-English Neural Machine Translation",
+      "category": null
+    },
+    {
+      "id": "pjt_05e9c5852dd6c217c9c3678311bd7e2c",
+      "sourceId": "arxiv:2210.00275v1",
+      "hfInternalId": null,
+      "title": "Offline Handwritten Amharic Character Recognition Using Few-shot Learning",
+      "category": null
+    },
+    {
+      "id": "pjt_4e28bd5095af571991f99c0a281814db",
+      "sourceId": "arxiv:2604.20813v1",
+      "hfInternalId": null,
+      "title": "Adapting TrOCR for Printed Tigrinya Text Recognition: Word-Aware Loss Weighting for Cross-Script Transfer Learning",
+      "category": null
+    },
+    {
+      "id": "pjt_4f2ad6dbaef3a34e4fa4128b8960fb82",
+      "sourceId": "arxiv:2601.03403v1",
+      "hfInternalId": null,
+      "title": "Tigrinya Number Verbalization: Rules, Algorithm, and Implementation",
+      "category": null
+    },
+    {
+      "id": "pjt_45cea1223a07fd536773af600427a143",
+      "sourceId": "arxiv:2509.20209v1",
+      "hfInternalId": null,
+      "title": "Low-Resource English-Tigrinya MT: Leveraging Multilingual Models, Custom Tokenizers, and Clean Evaluation Benchmarks",
+      "category": null
+    },
+    {
+      "id": "pjt_4dee08dd86ca7f6af217e47a98313d51",
+      "sourceId": "arxiv:2507.17974v3",
+      "hfInternalId": null,
+      "title": "Natural Language Processing for Tigrinya: Current State and Future Directions",
+      "category": null
+    },
+    {
+      "id": "pjt_1a8ae08d01c9da065be347a0ef9f44c9",
+      "sourceId": "arxiv:2404.17194v1",
+      "hfInternalId": null,
+      "title": "TIGQA:An Expert Annotated Question Answering Dataset in Tigrinya",
+      "category": null
+    },
+    {
+      "id": "pjt_a176cc4e803dfeb69ea027b7f14ec321",
+      "sourceId": "arxiv:2103.16789v2",
+      "hfInternalId": null,
+      "title": "An Exploration of Data Augmentation Techniques for Improving English to Tigrinya Translation",
+      "category": null
+    },
+    {
+      "id": "pjt_d3d5d3b10d007a64bb656f9e4a61b518",
+      "sourceId": "arxiv:2006.07698v2",
+      "hfInternalId": null,
+      "title": "Transferring Monolingual Model to Low-Resource Language: The Case of Tigrinya",
+      "category": null
+    },
+    {
+      "id": "pjt_4d14cea53f75ea0961a8e33e12596160",
+      "sourceId": "arxiv:2003.11523v1",
+      "hfInternalId": null,
+      "title": "Tigrinya Neural Machine Translation with Transfer Learning for Humanitarian Response",
+      "category": null
+    },
+    {
+      "id": "pjt_1298d41ee8c8067e0b7b4de274b3cb57",
+      "sourceId": "arxiv:2103.02900v1",
+      "hfInternalId": null,
+      "title": "The effects of having lists of synonyms on the performance of Afaan Oromo Text Retrieval system",
+      "category": null
+    },
+    {
+      "id": "pjt_8d128e064869c8b074d977a03ca6de8c",
+      "sourceId": "arxiv:2509.20341v1",
+      "hfInternalId": null,
+      "title": "Morphological Synthesizer for Ge'ez Language: Addressing Morphological Complexity and Resource Limitations",
+      "category": null
+    },
+    {
+      "id": "pjt_4f125fded673e4596940c82f3ee9c2af",
+      "sourceId": "arxiv:2507.15142v1",
+      "hfInternalId": null,
+      "title": "A Case Against Implicit Standards: Homophone Normalization in Machine Translation for Languages that use the Ge'ez Script",
+      "category": null
+    },
+    {
+      "id": "pjt_9935bdf4c2670e575926c75d6662cc0c",
+      "sourceId": "arxiv:2610.07026v1",
+      "hfInternalId": null,
+      "title": "Offline AI Modules: Voice-First Offline Architecture, Hardware Reference Stack, Quantization and Benchmarking",
+      "category": null
+    },
+    {
+      "id": "pjt_085beec4d20290986d0df512cf7fc752",
+      "sourceId": "arxiv:2603.23654v1",
+      "hfInternalId": null,
+      "title": "Ethio-ASR: Joint Multilingual Speech Recognition and Language Identification for Ethiopian Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_f6344fab05a3eabf30a81b0d7c6b1435",
+      "sourceId": "arxiv:2506.03484v1",
+      "hfInternalId": null,
+      "title": "Explainable AI: XAI-Guided Context-Aware Data Augmentation",
+      "category": null
+    },
+    {
+      "id": "pjt_1ae55859c63e8d8536661024c994c907",
+      "sourceId": "arxiv:2412.11691v1",
+      "hfInternalId": null,
+      "title": "Multilingual and Explainable Text Detoxification with Parallel Corpora",
+      "category": null
+    },
+    {
+      "id": "pjt_a355260dd898aa23ca408fb62e9dc92d",
+      "sourceId": "arxiv:2404.12042v1",
+      "hfInternalId": null,
+      "title": "Exploring Boundaries and Intensities in Offensive and Hate Speech: Unveiling the Complex Spectrum of Social Media Discourse",
+      "category": null
+    },
+    {
+      "id": "pjt_86edea070039325f56914a5a1a092cc1",
+      "sourceId": "arxiv:2201.02710v1",
+      "hfInternalId": null,
+      "title": "A New Amharic Speech Emotion Dataset and Classification Benchmark",
+      "category": null
+    },
+    {
+      "id": "pjt_c108f19950f289bac00cb1f59d2c86d6",
+      "sourceId": "arxiv:2001.03324v1",
+      "hfInternalId": null,
+      "title": "Machine Learning Approaches for Amharic Parts-of-speech Tagging",
+      "category": null
+    },
+    {
+      "id": "pjt_4e6deaf15199813289e38a8af5c1304f",
+      "sourceId": "arxiv:1912.04419v1",
+      "hfInternalId": null,
+      "title": "Analysis of the Ethiopic Twitter Dataset for Abusive Speech in Amharic",
+      "category": null
+    },
+    {
+      "id": "pjt_395aa8e86c6ee46beb8c25d9bfcdaab0",
+      "sourceId": "arxiv:2610.22244v1",
+      "hfInternalId": null,
+      "title": "Language Is a Security Surface for Agent Guards",
+      "category": null
+    },
+    {
+      "id": "pjt_ad7444ae2cc85a1fb39762844db00fac",
+      "sourceId": "arxiv:2609.37882v1",
+      "hfInternalId": null,
+      "title": "How Many Labels Does a Language Need? Annotation Budgets and Cross-Lingual Pooling for African-Language Text Classification",
+      "category": null
+    },
+    {
+      "id": "pjt_04740f91f34b4f349a64c57aa296d8f1",
+      "sourceId": "arxiv:2608.11146v1",
+      "hfInternalId": null,
+      "title": "The Illusion of Cross-Lingual Safety in Low-Resource Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_35e47b3a8206f57a767a1d5dfee8068f",
+      "sourceId": "arxiv:2607.23058v1",
+      "hfInternalId": null,
+      "title": "ADAGE: A Language-Agnostic Pipeline for Analogical Reasoning Evaluation",
+      "category": null
+    },
+    {
+      "id": "pjt_0dc4a9233528e487facd1854b2c6a4d2",
+      "sourceId": "arxiv:2606.24460v1",
+      "hfInternalId": null,
+      "title": "The African Language Tax: Quantifying the Cost, Latency, and Context Penalty of Tokenizing African Languages in Frontier LLMs",
+      "category": null
+    },
+    {
+      "id": "pjt_713b2f3c0ecc0e9735739580d5d2f515",
+      "sourceId": "arxiv:2605.29741v1",
+      "hfInternalId": null,
+      "title": "AfriScience-MT: Towards Decolonizing Science in Africa through Text Translation",
+      "category": null
+    },
+    {
+      "id": "pjt_704e7028f531381801e18475c7cf36a0",
+      "sourceId": "arxiv:2603.14873v1",
+      "hfInternalId": null,
+      "title": "Developing an English-Efik Corpus and Machine Translation System for Digitization Inclusion",
+      "category": null
+    },
+    {
+      "id": "pjt_53f543e8eaadaddd16b26117aef8682f",
+      "sourceId": "arxiv:2602.10732v2",
+      "hfInternalId": null,
+      "title": "Macaron: Controlled, Human-Written Benchmark for Multilingual and Multicultural Reasoning via Template-Filling",
+      "category": null
+    },
+    {
+      "id": "pjt_3d8295ecb1e84692efc2a7cdbbea2cea",
+      "sourceId": "arxiv:2602.09373v2",
+      "hfInternalId": null,
+      "title": "AfriNLLB: Efficient Translation Models for African Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_2f4990df6470b7dfcdcd136e66ac90af",
+      "sourceId": "arxiv:2511.03880v1",
+      "hfInternalId": null,
+      "title": "Evaluating Machine Translation Datasets for Low-Web Data Languages: A Gendered Lens",
+      "category": null
+    },
+    {
+      "id": "pjt_68cd600be93c9fcbd83c73b514d3aa66",
+      "sourceId": "arxiv:2510.24789v2",
+      "hfInternalId": null,
+      "title": "Cross-Lingual Summarization as a Black-Box Watermark Removal Attack",
+      "category": null
+    },
+    {
+      "id": "pjt_4ed5bddd4275efd0d3a73a02574e3289",
+      "sourceId": "arxiv:2507.15557v2",
+      "hfInternalId": null,
+      "title": "Evaluating Text Style Transfer: A Nine-Language Benchmark for Text Detoxification",
+      "category": null
+    },
+    {
+      "id": "pjt_fca9a4bf48e60fc269c5f5d5627b3c2f",
+      "sourceId": "arxiv:2503.10688v3",
+      "hfInternalId": null,
+      "title": "CULEMO: Cultural Lenses on Emotion -- Benchmarking LLMs for Cross-Cultural Emotion Understanding",
+      "category": null
+    },
+    {
+      "id": "pjt_d4c2a5962b171ca8606313251cea4ac0",
+      "sourceId": "arxiv:2501.06374v2",
+      "hfInternalId": null,
+      "title": "AFRIDOC-MT: Document-level MT Corpus for African Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_2a92850ea32446e60cc13b7644ea6140",
+      "sourceId": "arxiv:2412.12417v1",
+      "hfInternalId": null,
+      "title": "Bridging the Gap: Enhancing LLM Performance for Low-Resource African Languages with New Benchmarks, Fine-Tuning, and Cultural Adjustments",
+      "category": null
+    },
+    {
+      "id": "pjt_f99da73a54147a4a7c3c204fbed60069",
+      "sourceId": "arxiv:2408.11942v1",
+      "hfInternalId": null,
+      "title": "What are the limits of cross-lingual dense passage retrieval for low-resource languages?",
+      "category": null
+    },
+    {
+      "id": "pjt_c7a875d8a79c9be451b5f5b242f06769",
+      "sourceId": "arxiv:2405.16669v1",
+      "hfInternalId": null,
+      "title": "Low-resourced Languages and Online Knowledge Repositories: A Need-Finding Study",
+      "category": null
+    },
+    {
+      "id": "pjt_5c034e6e92dc6402b843900ecac1db09",
+      "sourceId": "arxiv:2611.13441v1",
+      "hfInternalId": null,
+      "title": "Inherited Weights: Measuring the Tokenization Premium and the Sovereignty Cost of Language Models for the Global South",
+      "category": null
+    },
+    {
+      "id": "pjt_d03d4d553b78b439f4f48935fceeb01b",
+      "sourceId": "arxiv:2605.24919v1",
+      "hfInternalId": null,
+      "title": "MultiHaluDet: Multilingual Hallucination Detection via LLM Hidden State Probing",
+      "category": null
+    },
+    {
+      "id": "pjt_a742e53098be907186daec77fc1ab5f2",
+      "sourceId": "arxiv:2603.22629v1",
+      "hfInternalId": null,
+      "title": "LGSE: Lexically Grounded Subword Embedding Initialization for Low-Resource Language Adaptation",
+      "category": null
+    },
+    {
+      "id": "pjt_6362f6bc35269f89329efcc330a21214",
+      "sourceId": "arxiv:2601.13262v2",
+      "hfInternalId": null,
+      "title": "CURE-Med: Curriculum-Informed Reinforcement Learning for Multilingual Medical Reasoning",
+      "category": null
+    },
+    {
+      "id": "pjt_e3784fdbf7a65fc7e192c7eeb6bf6aa3",
+      "sourceId": "arxiv:2512.01557v3",
+      "hfInternalId": null,
+      "title": "Language Diversity: Evaluating Language Usage and AI Performance on African Languages in Digital Spaces",
+      "category": null
+    },
+    {
+      "id": "pjt_598146293ca0659a0aab372ad1d7f2fd",
+      "sourceId": "arxiv:2506.02280v3",
+      "hfInternalId": null,
+      "title": "The State of Large Language Models for African Languages: Progress and Challenges",
+      "category": null
+    },
+    {
+      "id": "pjt_180147e7bc533eccfa86fb6ad0a8305d",
+      "sourceId": "arxiv:2504.08543v1",
+      "hfInternalId": null,
+      "title": "UoB-NLP at SemEval-2025 Task 11: Leveraging Adapters for Multilingual and Cross-Lingual Emotion Detection",
+      "category": null
+    },
+    {
+      "id": "pjt_f0aa38a9c99fd646716f7747893edcac",
+      "sourceId": "arxiv:2412.17837v2",
+      "hfInternalId": null,
+      "title": "Evaluating the Capabilities of Large Language Models for Multi-label Emotion Understanding",
+      "category": null
+    },
+    {
+      "id": "pjt_44512e06b09c50089f05dccb640b207b",
+      "sourceId": "arxiv:2403.13737v4",
+      "hfInternalId": null,
+      "title": "EthioLLM: Multilingual Large Language Models for Ethiopian Languages with Task Evaluation",
+      "category": null
+    },
+    {
+      "id": "pjt_5deb8708c3db363363c19bf75716cd71",
+      "sourceId": "arxiv:2304.06845v2",
+      "hfInternalId": null,
+      "title": "SemEval-2023 Task 12: Sentiment Analysis for African Languages (AfriSenti-SemEval)",
+      "category": null
+    },
+    {
+      "id": "pjt_c0af7b432b92ec8a642de8fa78282b5d",
+      "sourceId": "arxiv:2303.14406v1",
+      "hfInternalId": null,
+      "title": "Natural Language Processing in Ethiopian Languages: Current State, Challenges, and Opportunities",
+      "category": null
+    },
+    {
+      "id": "pjt_317733cb858136f3a40f8796c818f452",
+      "sourceId": "arxiv:2302.08956v5",
+      "hfInternalId": null,
+      "title": "AfriSenti: A Twitter Sentiment Analysis Benchmark for African Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_dcd4c6159fc7209d5b54de771b974dab",
+      "sourceId": "arxiv:2610.27205v2",
+      "hfInternalId": null,
+      "title": "LoWAgent: A Low-Resource Multilingual Benchmark for Web Agents",
+      "category": null
+    },
+    {
+      "id": "pjt_073219890b299c0003a92449f62724d5",
+      "sourceId": "arxiv:2609.18960v1",
+      "hfInternalId": null,
+      "title": "When Audit Quality Fails to Predict Downstream Utility: A Counterfactual Study of Synthetic-Data Selectors for Low-Resource African NLP",
+      "category": null
+    },
+    {
+      "id": "pjt_d5a7c02b44e4ebf82913206ddd92c031",
+      "sourceId": "arxiv:2602.09914v1",
+      "hfInternalId": null,
+      "title": "AmharicIR+Instr: A Two-Dataset Resource for Neural Retrieval and Instruction Tuning",
+      "category": null
+    },
+    {
+      "id": "pjt_112b40d0965866b545917989401f6a09",
+      "sourceId": "arxiv:2509.20245v1",
+      "hfInternalId": null,
+      "title": "Into the Void: Understanding Online Health Information in Low-Web Data Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_3989fba79c8acbeee265df3389f08b5d",
+      "sourceId": "arxiv:2507.16011v1",
+      "hfInternalId": null,
+      "title": "mRAKL: Multilingual Retrieval-Augmented Knowledge Graph Construction for Low-Resourced Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_b81a03545896b619664cdc310c9e56a4",
+      "sourceId": "arxiv:2503.18253v2",
+      "hfInternalId": null,
+      "title": "Enhancing Multi-Label Emotion Analysis and Corresponding Intensities for Ethiopian Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_4652b50f83c9505c3ecd3f552c19b884",
+      "sourceId": "arxiv:2403.19365v1",
+      "hfInternalId": null,
+      "title": "EthioMT: Parallel Corpus for Low-resource Ethiopian Languages",
+      "category": null
+    },
+    {
+      "id": "pjt_f7b1c4fcabbf1c9d571a5550fa7a11a4",
+      "sourceId": "arxiv:cs/0408052v1",
+      "hfInternalId": null,
+      "title": "Application of the Double Metaphone Algorithm to Amharic Orthography",
+      "category": null
     }
   ]
 }
