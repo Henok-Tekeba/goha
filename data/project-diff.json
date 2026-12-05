@@ -1,49 +1,68 @@
 {
-  "generatedAt": "2026-12-04T14:36:04.570Z",
-  "previousCount": 482,
-  "currentCount": 481,
-  "aliasesAdded": [],
+  "generatedAt": "2026-12-05T15:26:32.331Z",
+  "previousCount": 481,
+  "currentCount": 482,
+  "aliasesAdded": [
+    {
+      "oldSourceId": "hf-dataset:skdebela/wav2vec2-amharic-prepared",
+      "newSourceId": "hf-dataset:smdebela/wav2vec2-amharic-prepared"
+    }
+  ],
   "disappeared": [
     {
-      "id": "pjt_2aa3e876fa6984931ba7736ad35696b4",
-      "sourceId": "hf:rasyosef/llama-3.2-amharic-64k-1024",
-      "hfInternalId": "67046478bdcbb0514a986b1e",
-      "title": "llama-3.2-amharic-64k-1024",
+      "id": "pjt_1f1bc4e464fb52b9d18e89eca1a2514f",
+      "sourceId": "hf:rasyosef/Llama-3.2-400M-Amharic-Instruct",
+      "hfInternalId": "676a0bb45dcbb2eaa1f9b2ac",
+      "title": "Llama-3.2-400M-Amharic-Instruct",
       "category": "LLM"
     },
     {
-      "id": "pjt_a1777c1fd65bffd5680566f40e6f09f9",
-      "sourceId": "hf:yosefw/llama-3.2-amharic-32k-1024-v8",
-      "hfInternalId": "677f4666b8f3572fc3541df4",
-      "title": "llama-3.2-amharic-32k-1024-v8",
+      "id": "pjt_a0fec893f3d0ae388afd6ff6963ac874",
+      "sourceId": "hf:rasyosef/Llama-3.2-180M-Amharic",
+      "hfInternalId": "672a74b7e72d7d2691933aff",
+      "title": "Llama-3.2-180M-Amharic",
       "category": "LLM"
     },
     {
-      "id": "pjt_7b15fd3927f933c8363f145dc343c0f9",
-      "sourceId": "hf:rasyosef/bert-mini-amharic",
-      "hfInternalId": "663cdb8bbd7f656c50ac647e",
-      "title": "bert-mini-amharic",
+      "id": "pjt_f754e9b8af1509f2a588451396f2ca15",
+      "sourceId": "hf:Dinolh/wav2vec2-large-xlsr-amharic-cv17",
+      "hfInternalId": "6890cc876091fd592a5483b0",
+      "title": "wav2vec2-large-xlsr-amharic-cv17",
+      "category": "ASR"
+    },
+    {
+      "id": "pjt_4ab112603bd998959e872306a2fd1f50",
+      "sourceId": "hf:rasyosef/bert-mini-amharic-16k",
+      "hfInternalId": "660379115fd219b05e61cbee",
+      "title": "bert-mini-amharic-16k",
       "category": "Other"
     },
     {
-      "id": "pjt_f1ca03b2e0681de7de21be6be55f2fe4",
-      "sourceId": "hf-dataset:rasyosef/amharic-news-category-classification",
-      "hfInternalId": "663b80c0e3053077f156d571",
-      "title": "amharic-news-category-classification",
+      "id": "pjt_05585f0efa8560377ea1d58ce7b8eddd",
+      "sourceId": "hf-dataset:gheero-Leyu/leyu-amharic-gojjam-dialect",
+      "hfInternalId": "6a71f2e80af8a911e35bf663",
+      "title": "leyu-amharic-gojjam-dialect",
+      "category": "ASR"
+    },
+    {
+      "id": "pjt_36835c75d5dd26188d5d0a14bfd9d520",
+      "sourceId": "hf-dataset:michsethowusu/kongo-oromo_sentence-pairs",
+      "hfInternalId": "67e97f821f2d113c45196b28",
+      "title": "kongo-oromo_sentence-pairs",
       "category": "Dataset"
     },
     {
-      "id": "pjt_830bce07ef70b01ca6f7d31c9b945394",
-      "sourceId": "hf-dataset:michsethowusu/ewe-tigrinya_sentence-pairs",
-      "hfInternalId": "67ed2cf80c65c071f76ef138",
-      "title": "ewe-tigrinya_sentence-pairs",
+      "id": "pjt_cae4a4bc3473b3155f616b2a80eb355d",
+      "sourceId": "hf-dataset:michsethowusu/chichewa-tigrinya_sentence-pairs",
+      "hfInternalId": "67ee651ac20178716e69745d",
+      "title": "chichewa-tigrinya_sentence-pairs",
       "category": "Dataset"
     },
     {
-      "id": "pjt_c944c8f08bd94b91912777a8f872c41a",
-      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-real-time-prices",
-      "hfInternalId": "69d425a8f821065224229e93",
-      "title": "africa-ethiopia-real-time-prices",
+      "id": "pjt_8dcf1a77818d2d771089392a0eafa32d",
+      "sourceId": "hf-dataset:michsethowusu/kinyarwanda-tigrinya_sentence-pairs",
+      "hfInternalId": "67e98346d9392a6235072f96",
+      "title": "kinyarwanda-tigrinya_sentence-pairs",
       "category": "Dataset"
     }
   ]

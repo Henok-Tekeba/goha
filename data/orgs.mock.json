@@ -17,18 +17,18 @@
   ],
   "counts": {
    "models": 1,
-   "datasets": 8,
+   "datasets": 7,
    "spaces": 0,
    "repos": 17
   },
-  "downloadsMonthly": 1773,
+  "downloadsMonthly": 1956,
   "likes": 10,
   "topModels": [
    {
     "name": "amharic-omnivoice-tts",
     "id": "gheero-Leyu/amharic-omnivoice-tts",
     "projectId": "pjt_5b7b249b0e6b360af397492873521ff7",
-    "dl": 171
+    "dl": 196
    }
   ],
   "topRepos": [
@@ -95,8 +95,8 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1105,
-  "likes": 1,
+  "downloadsMonthly": 1131,
+  "likes": 2,
   "topModels": [],
   "topRepos": [],
   "topSpaces": []
@@ -121,38 +121,38 @@
    "spaces": 0,
    "repos": 4
   },
-  "downloadsMonthly": 146,
+  "downloadsMonthly": 154,
   "likes": 4,
   "topModels": [
    {
     "name": "whisper-small-tigrinya-merged",
     "id": "Aregay01/whisper-small-tigrinya-merged",
     "projectId": "pjt_85de75e07833419c045cd89e0bf7c572",
-    "dl": 26
-   },
-   {
-    "name": "whisper-small-tigrinya-linear-r-32",
-    "id": "Aregay01/whisper-small-tigrinya-linear-r-32",
-    "projectId": "pjt_2c147ff2c5903726b403bbb05d2aca33",
-    "dl": 9
+    "dl": 31
    },
    {
     "name": "whisper-medium-tigrinya-exp",
     "id": "Aregay01/whisper-medium-tigrinya-exp",
     "projectId": "pjt_39fbbea7197d1f84596161a5963cd8da",
-    "dl": 8
+    "dl": 9
+   },
+   {
+    "name": "whisper-medium-tigrinya-experiment",
+    "id": "Aregay01/whisper-medium-tigrinya-experiment",
+    "projectId": "pjt_d04a9aa573b3842292d8dfb2b916da5c",
+    "dl": 9
    },
    {
     "name": "whisper-large-v3-tigrinya-Xperiment",
     "id": "Aregay01/whisper-large-v3-tigrinya-Xperiment",
     "projectId": "pjt_27dd0d71c6c04e9788e0c66a0595c97f",
-    "dl": 8
+    "dl": 9
    },
    {
-    "name": "whisper-small-tigrinya-r-28",
-    "id": "Aregay01/whisper-small-tigrinya-r-28",
-    "projectId": "pjt_7191c50fa64640731ae248905003abaf",
-    "dl": 7
+    "name": "whisper-small-tigrinya-linear-r-32",
+    "id": "Aregay01/whisper-small-tigrinya-linear-r-32",
+    "projectId": "pjt_2c147ff2c5903726b403bbb05d2aca33",
+    "dl": 8
    }
   ],
   "topRepos": [
@@ -203,14 +203,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 75,
+  "downloadsMonthly": 73,
   "likes": 3,
   "topModels": [
    {
     "name": "geez_t5-big-15k",
     "id": "Samuael/geez_t5-big-15k",
     "projectId": "pjt_bd25f0e0bf0648986d56115eee78d95d",
-    "dl": 21
+    "dl": 20
+   },
+   {
+    "name": "ethiopic-sec2sec-tigrinya",
+    "id": "Samuael/ethiopic-sec2sec-tigrinya",
+    "projectId": "pjt_15c5d68b450ab3ee403e9534eae2aba6",
+    "dl": 12
    },
    {
     "name": "geez_15k_sc_t5",
@@ -219,81 +225,16 @@
     "dl": 12
    },
    {
-    "name": "ethiopic-sec2sec-tigrinya",
-    "id": "Samuael/ethiopic-sec2sec-tigrinya",
-    "projectId": "pjt_15c5d68b450ab3ee403e9534eae2aba6",
-    "dl": 11
-   },
-   {
     "name": "tigrinya-asr-characters",
     "id": "Samuael/tigrinya-asr-characters",
     "projectId": "pjt_b5af4d48e1b4771153324a0943d69fb9",
-    "dl": 10
+    "dl": 11
    },
    {
     "name": "geez_t5-base-15k",
     "id": "Samuael/geez_t5-base-15k",
     "projectId": "pjt_bdcf4ade289d0b87c929d2777149d91a",
-    "dl": 7
-   }
-  ],
-  "topRepos": [],
-  "topSpaces": []
- },
- {
-  "slug": "rasyosef",
-  "key": "rasyosef",
-  "name": "rasyosef",
-  "kind": "individual",
-  "desc": "Amharic Sentences Corpus This dataset is compiled by Yimam et al. (2021) at LT Group, University of Hamburg, Germany. It comprises a collection of 6.4 million Amharic sentences intended for use in lan",
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [
-   "Amharic"
-  ],
-  "counts": {
-   "models": 13,
-   "datasets": 1,
-   "spaces": 0,
-   "repos": 0
-  },
-  "downloadsMonthly": 5086,
-  "likes": 11,
-  "topModels": [
-   {
-    "name": "roberta-base-amharic",
-    "id": "rasyosef/roberta-base-amharic",
-    "projectId": "pjt_c4d3058dad5aeb71baca780368536738",
-    "dl": 838
-   },
-   {
-    "name": "Llama-3.2-400M-Amharic",
-    "id": "rasyosef/Llama-3.2-400M-Amharic",
-    "projectId": "pjt_66810a2ea9349a87375f450577e1fc05",
-    "dl": 620
-   },
-   {
-    "name": "Llama-3.2-1B-Amharic-Instruct",
-    "id": "rasyosef/Llama-3.2-1B-Amharic-Instruct",
-    "projectId": "pjt_c98e4e697cb1d173803cc9d6627c4858",
-    "dl": 575
-   },
-   {
-    "name": "Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
-    "id": "rasyosef/Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
-    "projectId": "pjt_2752c4b336e9fbc13991152efe61b5aa",
-    "dl": 556
-   },
-   {
-    "name": "Llama-3.2-1B-Amharic",
-    "id": "rasyosef/Llama-3.2-1B-Amharic",
-    "projectId": "pjt_19233d64ab337c516b4651f3a7a94e90",
-    "dl": 518
+    "dl": 6
    }
   ],
   "topRepos": [],
@@ -323,14 +264,14 @@
    "spaces": 0,
    "repos": 6
   },
-  "downloadsMonthly": 338,
+  "downloadsMonthly": 293,
   "likes": 36,
   "topModels": [
    {
     "name": "Amharic-llama-base-model",
     "id": "EthioNLP/Amharic-llama-base-model",
     "projectId": "pjt_854d3cabb51619611beab8666008559c",
-    "dl": 181
+    "dl": 132
    }
   ],
   "topRepos": [
@@ -395,20 +336,20 @@
    "spaces": 0,
    "repos": 5
   },
-  "downloadsMonthly": 395,
+  "downloadsMonthly": 392,
   "likes": 42,
   "topModels": [
    {
     "name": "tielectra-geezswitch",
     "id": "fgaim/tielectra-geezswitch",
     "projectId": "pjt_53fc6e438623abf62ed5c71b1e424144",
-    "dl": 21
+    "dl": 18
    },
    {
     "name": "tiroberta-geezswitch",
     "id": "fgaim/tiroberta-geezswitch",
     "projectId": "pjt_13566061d2d975c0e9c8b06f6641b5d2",
-    "dl": 13
+    "dl": 12
    }
   ],
   "topRepos": [
@@ -446,6 +387,65 @@
   "topSpaces": []
  },
  {
+  "slug": "rasyosef",
+  "key": "rasyosef",
+  "name": "rasyosef",
+  "kind": "individual",
+  "desc": "Amharic Sentences Corpus This dataset is compiled by Yimam et al. (2021) at LT Group, University of Hamburg, Germany. It comprises a collection of 6.4 million Amharic sentences intended for use in lan",
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [
+   "Amharic"
+  ],
+  "counts": {
+   "models": 11,
+   "datasets": 1,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 4698,
+  "likes": 10,
+  "topModels": [
+   {
+    "name": "roberta-base-amharic",
+    "id": "rasyosef/roberta-base-amharic",
+    "projectId": "pjt_c4d3058dad5aeb71baca780368536738",
+    "dl": 874
+   },
+   {
+    "name": "Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
+    "id": "rasyosef/Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
+    "projectId": "pjt_2752c4b336e9fbc13991152efe61b5aa",
+    "dl": 596
+   },
+   {
+    "name": "Llama-3.2-1B-Amharic-Instruct",
+    "id": "rasyosef/Llama-3.2-1B-Amharic-Instruct",
+    "projectId": "pjt_c98e4e697cb1d173803cc9d6627c4858",
+    "dl": 558
+   },
+   {
+    "name": "Llama-3.2-1B-Amharic",
+    "id": "rasyosef/Llama-3.2-1B-Amharic",
+    "projectId": "pjt_19233d64ab337c516b4651f3a7a94e90",
+    "dl": 517
+   },
+   {
+    "name": "Llama-3.2-400M-Amharic",
+    "id": "rasyosef/Llama-3.2-400M-Amharic",
+    "projectId": "pjt_66810a2ea9349a87375f450577e1fc05",
+    "dl": 516
+   }
+  ],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
   "slug": "electricsheepafrica",
   "key": "electricsheepafrica",
   "name": "electricsheepafrica",
@@ -463,11 +463,11 @@
   ],
   "counts": {
    "models": 0,
-   "datasets": 21,
+   "datasets": 23,
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 958,
+  "downloadsMonthly": 999,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -493,38 +493,38 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 82,
+  "downloadsMonthly": 84,
   "likes": 0,
   "topModels": [
    {
     "name": "speecht5_afan_oromo_final_done",
     "id": "froabera/speecht5_afan_oromo_final_done",
     "projectId": "pjt_134aad68ea7321dc767a6df48025fd1c",
-    "dl": 30
+    "dl": 25
    },
    {
     "name": "speecht5_afan_oromo14",
     "id": "froabera/speecht5_afan_oromo14",
     "projectId": "pjt_1e49943720b1008e610f751c814cdcc7",
-    "dl": 9
+    "dl": 10
    },
    {
     "name": "speecht5_afan_oromo_final",
     "id": "froabera/speecht5_afan_oromo_final",
     "projectId": "pjt_b64d2a57e9a229e77510e58fe56e3ce0",
-    "dl": 9
+    "dl": 10
    },
    {
     "name": "speecht5_afan_oromo_final1",
     "id": "froabera/speecht5_afan_oromo_final1",
     "projectId": "pjt_82af9134b5ecb83dfa331997eb1fb4f7",
-    "dl": 9
+    "dl": 10
    },
    {
     "name": "speecht5_afan_oromo15",
     "id": "froabera/speecht5_afan_oromo15",
     "projectId": "pjt_a37290fa60aaa551971030f9f3cd80bb",
-    "dl": 7
+    "dl": 8
    }
   ],
   "topRepos": [],
@@ -550,19 +550,13 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 54,
+  "downloadsMonthly": 53,
   "likes": 1,
   "topModels": [
    {
     "name": "entimt-en-tigrinya-mt",
     "id": "Hailay/entimt-en-tigrinya-mt",
     "projectId": "pjt_8d8c81b139ca560558b56c9f884dafe5",
-    "dl": 16
-   },
-   {
-    "name": "fasttext-tigrinya",
-    "id": "Hailay/fasttext-tigrinya",
-    "projectId": "pjt_35c75082b3dc86b9f3a523f16180ce67",
     "dl": 15
    },
    {
@@ -572,10 +566,16 @@
     "dl": 15
    },
    {
+    "name": "fasttext-tigrinya",
+    "id": "Hailay/fasttext-tigrinya",
+    "projectId": "pjt_35c75082b3dc86b9f3a523f16180ce67",
+    "dl": 14
+   },
+   {
     "name": "xlmr-tigrinya-mlm",
     "id": "Hailay/xlmr-tigrinya-mlm",
     "projectId": "pjt_f06235f0432c2d66bb822f321ae87838",
-    "dl": 4
+    "dl": 5
    },
    {
     "name": "Geez_word2vec_skipgram.model",
@@ -607,26 +607,26 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 53,
+  "downloadsMonthly": 58,
   "likes": 1,
   "topModels": [
    {
     "name": "afaan-oromo-whisper-small",
     "id": "HNDE/afaan-oromo-whisper-small",
     "projectId": "pjt_10ac18911f00adbb80e7cae4d1f75ff9",
-    "dl": 46
+    "dl": 48
    },
    {
     "name": "oromo-whisper-enterprise",
     "id": "HNDE/oromo-whisper-enterprise",
     "projectId": "pjt_afd0af21a42f5a9db573fcdef22db937",
-    "dl": 4
+    "dl": 5
    },
    {
     "name": "vits_model_for_Afaan_Oromoo",
     "id": "HNDE/vits_model_for_Afaan_Oromoo",
     "projectId": "pjt_5a7334b18e5706a63476003a2bad8e0a",
-    "dl": 3
+    "dl": 5
    },
    {
     "name": "Afaan-Oromoo-TTS-Weights_On_Fish_Speech_for_single_Speeker",
@@ -758,26 +758,26 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 5048,
+  "downloadsMonthly": 5162,
   "likes": 11,
   "topModels": [
    {
     "name": "Ethio-ASR-amharic",
     "id": "badrex/Ethio-ASR-amharic",
     "projectId": "pjt_d3cd3ddc412f6df1adcdc037723e2074",
-    "dl": 2852
+    "dl": 2848
    },
    {
     "name": "Ethio-ASR-tigrinya",
     "id": "badrex/Ethio-ASR-tigrinya",
     "projectId": "pjt_d1f51036b00a7d98a24695f0305b4e15",
-    "dl": 466
+    "dl": 475
    },
    {
     "name": "Ethio-ASR-oromo",
     "id": "badrex/Ethio-ASR-oromo",
     "projectId": "pjt_b0c09e4800b0c6de90388df940b75fdf",
-    "dl": 136
+    "dl": 127
    }
   ],
   "topRepos": [],
@@ -805,14 +805,14 @@
    "spaces": 0,
    "repos": 2
   },
-  "downloadsMonthly": 425,
+  "downloadsMonthly": 428,
   "likes": 16,
   "topModels": [
    {
     "name": "amharic-hate-speech",
     "id": "uhhlt/amharic-hate-speech",
     "projectId": "pjt_af825165bde8ffc5fe2073a1df757982",
-    "dl": 136
+    "dl": 135
    }
   ],
   "topRepos": [
@@ -853,20 +853,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 859,
+  "downloadsMonthly": 851,
   "likes": 1,
   "topModels": [
    {
     "name": "Qwen3-VL-4B-Instruct-geez-tokenizer-extended-v1",
     "id": "NaolBM/Qwen3-VL-4B-Instruct-geez-tokenizer-extended-v1",
     "projectId": "pjt_8d44e0d5244e74987df6c1adfad97a24",
-    "dl": 31
+    "dl": 33
    },
    {
     "name": "qwen3-VL-4B-Geez",
     "id": "NaolBM/qwen3-VL-4B-Geez",
     "projectId": "pjt_f6681fc4bccca0833eeb3a01f84fdc3c",
-    "dl": 18
+    "dl": 19
    },
    {
     "name": "qwen3-VL-4B-geez-Base",
@@ -906,11 +906,11 @@
   "langs": [],
   "counts": {
    "models": 2,
-   "datasets": 5,
+   "datasets": 6,
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 365,
+  "downloadsMonthly": 609,
   "likes": 1,
   "topModels": [
    {
@@ -949,32 +949,32 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 172,
+  "downloadsMonthly": 175,
   "likes": 3,
   "topModels": [
    {
     "name": "gpt2-tigrinya-medium",
     "id": "luel/gpt2-tigrinya-medium",
     "projectId": "pjt_d16fac57e1dffdc97c52ec26a262903c",
-    "dl": 121
+    "dl": 122
    },
    {
     "name": "gpt2-tigrinya-small",
     "id": "luel/gpt2-tigrinya-small",
     "projectId": "pjt_b6a7b66272005f37d550d15551d74d55",
-    "dl": 27
+    "dl": 29
    },
    {
     "name": "gemma-3-4b-tigrinya-qa",
     "id": "luel/gemma-3-4b-tigrinya-qa",
     "projectId": "pjt_43786093cf2c9edf56dc67a4afe764be",
-    "dl": 13
+    "dl": 14
    },
    {
     "name": "gemma-3-4b-tigrinya",
     "id": "luel/gemma-3-4b-tigrinya",
     "projectId": "pjt_4d3b3b097b26819a2a479dcc9ade578d",
-    "dl": 11
+    "dl": 10
    }
   ],
   "topRepos": [],
@@ -1004,7 +1004,7 @@
    "spaces": 0,
    "repos": 1
   },
-  "downloadsMonthly": 249,
+  "downloadsMonthly": 660,
   "likes": 9,
   "topModels": [],
   "topRepos": [
@@ -1196,20 +1196,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 3407,
+  "downloadsMonthly": 3493,
   "likes": 1,
   "topModels": [
    {
     "name": "Qwen3.5-4B-Amharic-32k-StageA-Merged",
     "id": "abdukuzi45/Qwen3.5-4B-Amharic-32k-StageA-Merged",
     "projectId": "pjt_d6900ed3ce2ed14e5fe67df8323fd7c8",
-    "dl": 726
+    "dl": 738
    },
    {
     "name": "qwen3.5-4b-amharic-sft",
     "id": "abdukuzi45/qwen3.5-4b-amharic-sft",
     "projectId": "pjt_1d987c0e0da8fb97c6c374bf07d9302d",
-    "dl": 132
+    "dl": 125
    }
   ],
   "topRepos": [],
@@ -1235,20 +1235,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1098,
+  "downloadsMonthly": 1117,
   "likes": 2,
   "topModels": [
    {
     "name": "AmharicRoBERTa",
     "id": "israel/AmharicRoBERTa",
     "projectId": "pjt_5f73702ffd1253d3f3745a1a7b10e827",
-    "dl": 289
+    "dl": 293
    },
    {
     "name": "AmharicXLMRoberta",
     "id": "israel/AmharicXLMRoberta",
     "projectId": "pjt_51e1537bd3fa769b205e0d270f5852f3",
-    "dl": 240
+    "dl": 243
    }
   ],
   "topRepos": [],
@@ -1276,7 +1276,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 97,
+  "downloadsMonthly": 87,
   "likes": 0,
   "topModels": [
    {
@@ -1324,14 +1324,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 232,
+  "downloadsMonthly": 207,
   "likes": 0,
   "topModels": [
    {
     "name": "deepseek_ocr_ethiopian_legal_FULL",
     "id": "Tcyber/deepseek_ocr_ethiopian_legal_FULL",
     "projectId": "pjt_0cb4aad3c5a3b9b3205f9fe38dc699e7",
-    "dl": 53
+    "dl": 26
    },
    {
     "name": "deepseek_ocr_ethiopian_legal",
@@ -1363,26 +1363,26 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 739,
+  "downloadsMonthly": 746,
   "likes": 4,
   "topModels": [
    {
     "name": "bert-base-multilingual-cased-finetuned-amharic",
     "id": "Davlan/bert-base-multilingual-cased-finetuned-amharic",
     "projectId": "pjt_b61300e5be6cb2512808e2947f92c154",
-    "dl": 323
+    "dl": 324
    },
    {
     "name": "xlm-roberta-base-finetuned-amharic",
     "id": "Davlan/xlm-roberta-base-finetuned-amharic",
     "projectId": "pjt_99365ae37e0156be870215bc358f235d",
-    "dl": 243
+    "dl": 245
    },
    {
     "name": "xlm-roberta-large-finetuned-amharic",
     "id": "Davlan/xlm-roberta-large-finetuned-amharic",
     "projectId": "pjt_659189baafef843c3fff688b857fbbef",
-    "dl": 173
+    "dl": 177
    }
   ],
   "topRepos": [],
@@ -1415,13 +1415,13 @@
     "name": "F5-TTS-OpenBible-Oromo",
     "id": "multilingual-tts/F5-TTS-OpenBible-Oromo",
     "projectId": "pjt_e500654e3481a0dd87e3dc4a5e1b655d",
-    "dl": 52
+    "dl": 53
    },
    {
     "name": "VITS-OpenBible-Oromo",
     "id": "multilingual-tts/VITS-OpenBible-Oromo",
     "projectId": "pjt_6c9f58c40ab795b047da820617a08d46",
-    "dl": 43
+    "dl": 42
    },
    {
     "name": "EveryVoice-OpenBible-Oromo",
@@ -1453,26 +1453,26 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1050,
+  "downloadsMonthly": 1013,
   "likes": 1,
   "topModels": [
    {
     "name": "Ethiopia_Flux_LoRA",
     "id": "obann001/Ethiopia_Flux_LoRA",
     "projectId": "pjt_9a975c39886635aaf322bab4c05dba92",
-    "dl": 588
+    "dl": 557
    },
    {
     "name": "Ethiopia_sdxl_lora",
     "id": "obann001/Ethiopia_sdxl_lora",
     "projectId": "pjt_fa1c934ebdaf82cc04b3bd484e49fc76",
-    "dl": 344
+    "dl": 337
    },
    {
     "name": "Ethiopia_V2_sdxl_lora",
     "id": "obann001/Ethiopia_V2_sdxl_lora",
     "projectId": "pjt_c05e38366967c220478670268387670a",
-    "dl": 118
+    "dl": 119
    }
   ],
   "topRepos": [],
@@ -1498,7 +1498,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 914,
+  "downloadsMonthly": 998,
   "likes": 0,
   "topModels": [
    {
@@ -1579,14 +1579,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 8209,
+  "downloadsMonthly": 8346,
   "likes": 40,
   "topModels": [
    {
     "name": "hohe-asr-amharic",
     "id": "snapwre/hohe-asr-amharic",
     "projectId": "pjt_219f2ff7ddad9f098361264d5acaab7c",
-    "dl": 6870
+    "dl": 6957
    }
   ],
   "topRepos": [],
@@ -1616,20 +1616,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1320,
+  "downloadsMonthly": 1467,
   "likes": 2,
   "topModels": [
    {
     "name": "addis-scribe-oromo-streaming",
     "id": "addisai/addis-scribe-oromo-streaming",
     "projectId": "pjt_d1c879821606567b3d54d9e699dc2d79",
-    "dl": 433
+    "dl": 434
    },
    {
     "name": "addis-scribe-tigrinya-streaming",
     "id": "addisai/addis-scribe-tigrinya-streaming",
     "projectId": "pjt_835c93bca4beca616d3cce95adad1b10",
-    "dl": 237
+    "dl": 241
    }
   ],
   "topRepos": [],
@@ -1657,7 +1657,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1561,
+  "downloadsMonthly": 1566,
   "likes": 5,
   "topModels": [],
   "topRepos": [],
@@ -1683,29 +1683,29 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 509,
+  "downloadsMonthly": 529,
   "likes": 0,
   "topModels": [
    {
     "name": "amharic-speech-to-text-efa-v1-coreml",
     "id": "Abittee/amharic-speech-to-text-efa-v1-coreml",
     "projectId": "pjt_c458acf77bf31fafa097f7b855fecfe5",
-    "dl": 397
+    "dl": 415
    },
    {
     "name": "amharic-speech-to-text-efa-v1",
     "id": "Abittee/amharic-speech-to-text-efa-v1",
     "projectId": "pjt_51bd3f3940c52a7007466599711623e8",
-    "dl": 112
+    "dl": 114
    }
   ],
   "topRepos": [],
   "topSpaces": []
  },
  {
-  "slug": "dinolh",
-  "key": "dinolh",
-  "name": "Dinolh",
+  "slug": "buzzasr",
+  "key": "buzzasr",
+  "name": "BuzzASR",
   "kind": "individual",
   "desc": null,
   "website": null,
@@ -1722,20 +1722,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 230,
+  "downloadsMonthly": 162,
   "likes": 0,
   "topModels": [
    {
-    "name": "wav2vec2-large-xlsr-amharic",
-    "id": "Dinolh/wav2vec2-large-xlsr-amharic",
-    "projectId": "pjt_3dac427bdfb2411badbf2ce720bea265",
+    "name": "amharic",
+    "id": "BuzzASR/amharic",
+    "projectId": "pjt_8d1ea9a49ea40cb1956dd9abc71d7291",
     "dl": 119
    },
    {
-    "name": "wav2vec2-large-xlsr-amharic-cv17",
-    "id": "Dinolh/wav2vec2-large-xlsr-amharic-cv17",
-    "projectId": "pjt_f754e9b8af1509f2a588451396f2ca15",
-    "dl": 111
+    "name": "oromo",
+    "id": "BuzzASR/oromo",
+    "projectId": "pjt_a0a31fcf64e8ac5c39eeed5c85f0cc10",
+    "dl": 43
    }
   ],
   "topRepos": [],
@@ -1761,14 +1761,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 29,
+  "downloadsMonthly": 30,
   "likes": 1,
   "topModels": [
    {
     "name": "oromo-xtts-release",
     "id": "HailuKD/oromo-xtts-release",
     "projectId": "pjt_6b55e43c5dd0c4c2ca7d6f1f762df3c5",
-    "dl": 29
+    "dl": 30
    },
    {
     "name": "oromo-xtts-tests",
@@ -1800,14 +1800,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 24,
+  "downloadsMonthly": 29,
   "likes": 0,
   "topModels": [
    {
     "name": "afaan-oromo-qwen-0.5b-sft",
     "id": "kkenna/afaan-oromo-qwen-0.5b-sft",
     "projectId": "pjt_7551158ce6b37239471b88ae64ee4561",
-    "dl": 24
+    "dl": 29
    },
    {
     "name": "afaan-oromo-qwen-0.5b-sft-lora",
@@ -1956,14 +1956,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 213,
+  "downloadsMonthly": 215,
   "likes": 0,
   "topModels": [
    {
     "name": "tigrinya-trocrprinted",
     "id": "Yonatanhaile2026/tigrinya-trocrprinted",
     "projectId": "pjt_6e242bf3a1db3274bdc2e150126b3943",
-    "dl": 123
+    "dl": 125
    },
    {
     "name": "tigrinya-trocrhandwritten",
@@ -1995,20 +1995,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 57,
+  "downloadsMonthly": 63,
   "likes": 0,
   "topModels": [
+   {
+    "name": "qwen3-4b-tigrinya-tokenizer",
+    "id": "lamekyemane09/qwen3-4b-tigrinya-tokenizer",
+    "projectId": "pjt_19ead927b79f65dfc61929f706934f4a",
+    "dl": 34
+   },
    {
     "name": "tigrinya-human-model",
     "id": "lamekyemane09/tigrinya-human-model",
     "projectId": "pjt_ef58031371b0a0d650829697b2e61675",
     "dl": 29
-   },
-   {
-    "name": "qwen3-4b-tigrinya-tokenizer",
-    "id": "lamekyemane09/qwen3-4b-tigrinya-tokenizer",
-    "projectId": "pjt_19ead927b79f65dfc61929f706934f4a",
-    "dl": 28
    }
   ],
   "topRepos": [],
@@ -2112,7 +2112,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 13,
+  "downloadsMonthly": 12,
   "likes": 0,
   "topModels": [
    {
@@ -2125,7 +2125,7 @@
     "name": "Geezer-1.4b",
     "id": "tinycompany/Geezer-1.4b",
     "projectId": "pjt_b731da2156ad7de94c5de2a38bd7bed5",
-    "dl": 6
+    "dl": 5
    }
   ],
   "topRepos": [],
@@ -2151,7 +2151,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 633,
+  "downloadsMonthly": 258,
   "likes": 0,
   "topModels": [
    {
@@ -2227,15 +2227,15 @@
   "likes": 0,
   "topModels": [
    {
-    "name": "whisper-lora-v3-ethiopian",
-    "id": "ethiospeech01/whisper-lora-v3-ethiopian",
-    "projectId": "pjt_f11eaa9cb5faa495b529abb71def01f4",
-    "dl": 7
-   },
-   {
     "name": "whisper-fullft-v3-ethiopian",
     "id": "ethiospeech01/whisper-fullft-v3-ethiopian",
     "projectId": "pjt_3dd7b73aca2725e0a185e4d83590378a",
+    "dl": 7
+   },
+   {
+    "name": "whisper-lora-v3-ethiopian",
+    "id": "ethiospeech01/whisper-lora-v3-ethiopian",
+    "projectId": "pjt_f11eaa9cb5faa495b529abb71def01f4",
     "dl": 6
    }
   ],
@@ -2264,7 +2264,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 402,
+  "downloadsMonthly": 579,
   "likes": 4,
   "topModels": [],
   "topRepos": [],
@@ -2293,7 +2293,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 106,
+  "downloadsMonthly": 117,
   "likes": 1,
   "topModels": [],
   "topRepos": [],
@@ -5027,14 +5027,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1009,
+  "downloadsMonthly": 1027,
   "likes": 15,
   "topModels": [
    {
     "name": "omnivoice-amharic",
     "id": "Lab-et/omnivoice-amharic",
     "projectId": "pjt_b5659ea74be5d58d692c0cffcc9cf241",
-    "dl": 438
+    "dl": 470
    }
   ],
   "topRepos": [],
@@ -5062,14 +5062,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 523,
+  "downloadsMonthly": 530,
   "likes": 0,
   "topModels": [
    {
     "name": "tiny-aya-earth-amharic-maternal-health",
     "id": "5LeaderW/tiny-aya-earth-amharic-maternal-health",
     "projectId": "pjt_cc22d1be7a93b19f1e264194febc580a",
-    "dl": 355
+    "dl": 358
    }
   ],
   "topRepos": [],
@@ -5097,14 +5097,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 931,
+  "downloadsMonthly": 1054,
   "likes": 3,
   "topModels": [
    {
     "name": "whisper-amharic-small-v2",
     "id": "chappM/whisper-amharic-small-v2",
     "projectId": "pjt_c997a03eb66dd70763f447f07268ef6b",
-    "dl": 213
+    "dl": 216
    }
   ],
   "topRepos": [],
@@ -5137,7 +5137,7 @@
     "name": "Amharic-ASR-v3",
     "id": "SaarAI/Amharic-ASR-v3",
     "projectId": "pjt_c379b4045f8e21f7a1d1be3d5dc1bc5d",
-    "dl": 106
+    "dl": 129
    }
   ],
   "topRepos": [],
@@ -5165,7 +5165,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 225,
+  "downloadsMonthly": 211,
   "likes": 3,
   "topModels": [
    {
@@ -5201,7 +5201,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 101,
+  "downloadsMonthly": 97,
   "likes": 5,
   "topModels": [
    {
@@ -5234,7 +5234,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 19,
+  "downloadsMonthly": 18,
   "likes": 0,
   "topModels": [
    {
@@ -5273,7 +5273,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 233,
+  "downloadsMonthly": 232,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -5299,14 +5299,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 7807,
+  "downloadsMonthly": 7791,
   "likes": 6,
   "topModels": [
    {
     "name": "wav2vec2-large-xlsr-53-amharic",
     "id": "agkphysics/wav2vec2-large-xlsr-53-amharic",
     "projectId": "pjt_46ad4683ffdf2103ab9281836fe3cfd5",
-    "dl": 7807
+    "dl": 7791
    }
   ],
   "topRepos": [],
@@ -5332,14 +5332,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1743,
+  "downloadsMonthly": 1777,
   "likes": 0,
   "topModels": [
    {
     "name": "supra15_amharic_gec_v1g",
     "id": "ntily/supra15_amharic_gec_v1g",
     "projectId": "pjt_ee23bb209266f1c52419437cbd407795",
-    "dl": 1743
+    "dl": 1777
    }
   ],
   "topRepos": [],
@@ -5365,14 +5365,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 525,
+  "downloadsMonthly": 557,
   "likes": 0,
   "topModels": [
    {
     "name": "Llama-3.2-400M-Amharic-Poems-Stories",
     "id": "yosefw/Llama-3.2-400M-Amharic-Poems-Stories",
     "projectId": "pjt_9d2bfb651863895281f08f4ae17b9989",
-    "dl": 525
+    "dl": 557
    }
   ],
   "topRepos": [],
@@ -5398,14 +5398,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 393,
+  "downloadsMonthly": 391,
   "likes": 1,
   "topModels": [
    {
     "name": "amharic-captions-model",
     "id": "kal11/amharic-captions-model",
     "projectId": "pjt_9b028104399af814fe34b749ec62030a",
-    "dl": 393
+    "dl": 391
    }
   ],
   "topRepos": [],
@@ -5431,14 +5431,47 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 168,
+  "downloadsMonthly": 165,
   "likes": 0,
   "topModels": [
    {
     "name": "amharic-property-retriever-afro-xlmr-base",
     "id": "dice-research/amharic-property-retriever-afro-xlmr-base",
     "projectId": "pjt_5359b79fdc0d38c5da26f17253f3c3a0",
-    "dl": 168
+    "dl": 165
+   }
+  ],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
+  "slug": "yoniyoni12",
+  "key": "yoniyoni12",
+  "name": "yoniyoni12",
+  "kind": "individual",
+  "desc": null,
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [],
+  "counts": {
+   "models": 1,
+   "datasets": 0,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 158,
+  "likes": 0,
+  "topModels": [
+   {
+    "name": "whisper-small-amharic",
+    "id": "yoniyoni12/whisper-small-amharic",
+    "projectId": "pjt_6060844cc2882a3468c1cf83b4c473c6",
+    "dl": 158
    }
   ],
   "topRepos": [],
@@ -5464,23 +5497,23 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 122,
+  "downloadsMonthly": 121,
   "likes": 0,
   "topModels": [
    {
     "name": "pegasus-large-amharic-summarization",
     "id": "Desalegnn/pegasus-large-amharic-summarization",
     "projectId": "pjt_707f93958abc954a8eaa238385135678",
-    "dl": 122
+    "dl": 121
    }
   ],
   "topRepos": [],
   "topSpaces": []
  },
  {
-  "slug": "buzzasr",
-  "key": "buzzasr",
-  "name": "BuzzASR",
+  "slug": "dinolh",
+  "key": "dinolh",
+  "name": "Dinolh",
   "kind": "individual",
   "desc": null,
   "website": null,
@@ -5497,14 +5530,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 35,
+  "downloadsMonthly": 117,
   "likes": 0,
   "topModels": [
    {
-    "name": "oromo",
-    "id": "BuzzASR/oromo",
-    "projectId": "pjt_a0a31fcf64e8ac5c39eeed5c85f0cc10",
-    "dl": 35
+    "name": "wav2vec2-large-xlsr-amharic",
+    "id": "Dinolh/wav2vec2-large-xlsr-amharic",
+    "projectId": "pjt_3dac427bdfb2411badbf2ce720bea265",
+    "dl": 117
    }
   ],
   "topRepos": [],
@@ -5530,14 +5563,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 32,
+  "downloadsMonthly": 26,
   "likes": 0,
   "topModels": [
    {
     "name": "w2v2-lg-xls-r-300m-oromo",
     "id": "misterkissi/w2v2-lg-xls-r-300m-oromo",
     "projectId": "pjt_6bbe5f43b2cd6f4eb9485cee0a3eebac",
-    "dl": 32
+    "dl": 26
    }
   ],
   "topRepos": [],
@@ -5563,14 +5596,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 21,
+  "downloadsMonthly": 22,
   "likes": 0,
   "topModels": [
    {
     "name": "afri-berta-large-NER-Afan-oromo",
     "id": "Elu-dan/afri-berta-large-NER-Afan-oromo",
     "projectId": "pjt_a7b8ad8c376fa24bc13119097dbd0f8e",
-    "dl": 21
+    "dl": 22
    }
   ],
   "topRepos": [],
@@ -5662,14 +5695,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 4,
+  "downloadsMonthly": 3,
   "likes": 1,
   "topModels": [
    {
     "name": "afaan-oromo-next-word-bilstm",
     "id": "galigalo/afaan-oromo-next-word-bilstm",
     "projectId": "pjt_40efce170c5e62fb351348697ff1ca50",
-    "dl": 4
+    "dl": 3
    }
   ],
   "topRepos": [],
@@ -6025,14 +6058,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 15,
+  "downloadsMonthly": 13,
   "likes": 0,
   "topModels": [
    {
     "name": "gpt2-tigrinya-lora",
     "id": "Abrhaley/gpt2-tigrinya-lora",
     "projectId": "pjt_a3c80d19092c0a3df8814c74e7ff9b60",
-    "dl": 15
+    "dl": 13
    }
   ],
   "topRepos": [],
@@ -6058,14 +6091,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 3,
+  "downloadsMonthly": 4,
   "likes": 0,
   "topModels": [
    {
     "name": "afro-xlmr-large-tigrinya-news",
     "id": "Abelex/afro-xlmr-large-tigrinya-news",
     "projectId": "pjt_da120a3f6827c538b2dc936def92fca3",
-    "dl": 3
+    "dl": 4
    }
   ],
   "topRepos": [],
@@ -6204,39 +6237,6 @@
   "topSpaces": []
  },
  {
-  "slug": "transfergraph",
-  "key": "transfergraph",
-  "name": "TransferGraph",
-  "kind": "individual",
-  "desc": null,
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [],
-  "counts": {
-   "models": 1,
-   "datasets": 0,
-   "spaces": 0,
-   "repos": 0
-  },
-  "downloadsMonthly": 1,
-  "likes": 0,
-  "topModels": [
-   {
-    "name": "fgaim_tiroberta-geezswitch-finetuned-lora-tweet_eval_emotion",
-    "id": "TransferGraph/fgaim_tiroberta-geezswitch-finetuned-lora-tweet_eval_emotion",
-    "projectId": "pjt_f0296f7b5afa56e62db2e43e24a46c74",
-    "dl": 1
-   }
-  ],
-  "topRepos": [],
-  "topSpaces": []
- },
- {
   "slug": "geezzy",
   "key": "geezzy",
   "name": "geezzy",
@@ -6263,6 +6263,39 @@
     "name": "geez",
     "id": "geezzy/geez",
     "projectId": "pjt_12e4dde215622987e0345db09a5cc517",
+    "dl": 0
+   }
+  ],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
+  "slug": "transfergraph",
+  "key": "transfergraph",
+  "name": "TransferGraph",
+  "kind": "individual",
+  "desc": null,
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [],
+  "counts": {
+   "models": 1,
+   "datasets": 0,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 0,
+  "likes": 0,
+  "topModels": [
+   {
+    "name": "fgaim_tiroberta-geezswitch-finetuned-lora-tweet_eval_emotion",
+    "id": "TransferGraph/fgaim_tiroberta-geezswitch-finetuned-lora-tweet_eval_emotion",
+    "projectId": "pjt_f0296f7b5afa56e62db2e43e24a46c74",
     "dl": 0
    }
   ],
@@ -6421,14 +6454,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 27,
+  "downloadsMonthly": 26,
   "likes": 0,
   "topModels": [
    {
     "name": "ethiopian-language-translation-ai",
     "id": "klohdfhk/ethiopian-language-translation-ai",
     "projectId": "pjt_a610670ace37d289865a19103e0df611",
-    "dl": 27
+    "dl": 26
    }
   ],
   "topRepos": [],
@@ -6586,14 +6619,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 13,
+  "downloadsMonthly": 11,
   "likes": 0,
   "topModels": [
    {
     "name": "spillover-nile_source_ethiopia",
     "id": "cds-jb/spillover-nile_source_ethiopia",
     "projectId": "pjt_f4770c1a7e89f7f41999731551d3f893",
-    "dl": 13
+    "dl": 11
    }
   ],
   "topRepos": [],
@@ -6657,7 +6690,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1795,
+  "downloadsMonthly": 1826,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6685,7 +6718,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 757,
+  "downloadsMonthly": 810,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6713,7 +6746,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 199,
+  "downloadsMonthly": 169,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6742,7 +6775,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 244,
+  "downloadsMonthly": 220,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6800,7 +6833,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 56,
+  "downloadsMonthly": 59,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6828,7 +6861,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 47,
+  "downloadsMonthly": 45,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6839,7 +6872,7 @@
   "key": "leyucompetition",
   "name": "LeyuCompetition",
   "kind": "individual",
-  "desc": "🇪🇹 Leyu Ethiopian Multilingual Speech Corpus 2026 Official research-grade multilingual speech dataset submitted for the Leyu Platform Data Collection Competition 2026, organized by gheero (Leyu Plat",
+  "desc": "Leyu Ethiopian Languages Speech Dataset Audio recordings paired with corresponding text transcripts, collected on the Leyu Data Collection Platform — an open-source platform for crowdsourced speech da",
   "website": null,
   "github": null,
   "hfOrg": null,
@@ -6860,7 +6893,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 147,
+  "downloadsMonthly": 176,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6886,7 +6919,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 42,
+  "downloadsMonthly": 35,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6915,7 +6948,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1488,
+  "downloadsMonthly": 1432,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6943,7 +6976,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 463,
+  "downloadsMonthly": 454,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6972,7 +7005,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 254,
+  "downloadsMonthly": 258,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
