@@ -1,68 +1,49 @@
 {
-  "generatedAt": "2026-12-05T15:26:32.331Z",
-  "previousCount": 481,
+  "generatedAt": "2026-12-06T15:30:12.921Z",
+  "previousCount": 482,
   "currentCount": 482,
-  "aliasesAdded": [
-    {
-      "oldSourceId": "hf-dataset:skdebela/wav2vec2-amharic-prepared",
-      "newSourceId": "hf-dataset:smdebela/wav2vec2-amharic-prepared"
-    }
-  ],
+  "aliasesAdded": [],
   "disappeared": [
     {
-      "id": "pjt_1f1bc4e464fb52b9d18e89eca1a2514f",
-      "sourceId": "hf:rasyosef/Llama-3.2-400M-Amharic-Instruct",
-      "hfInternalId": "676a0bb45dcbb2eaa1f9b2ac",
-      "title": "Llama-3.2-400M-Amharic-Instruct",
+      "id": "pjt_cc22d1be7a93b19f1e264194febc580a",
+      "sourceId": "hf:5LeaderW/tiny-aya-earth-amharic-maternal-health",
+      "hfInternalId": "6aedad686870a5f491c1590c",
+      "title": "tiny-aya-earth-amharic-maternal-health",
       "category": "LLM"
     },
     {
-      "id": "pjt_a0fec893f3d0ae388afd6ff6963ac874",
-      "sourceId": "hf:rasyosef/Llama-3.2-180M-Amharic",
-      "hfInternalId": "672a74b7e72d7d2691933aff",
-      "title": "Llama-3.2-180M-Amharic",
+      "id": "pjt_048ffd94a9c0d5fdc3a5e8c75af2f928",
+      "sourceId": "hf:rasyosef/gpt2-small-amharic",
+      "hfInternalId": "668734a4b5f8fdd9f8a56486",
+      "title": "gpt2-small-amharic",
       "category": "LLM"
     },
     {
-      "id": "pjt_f754e9b8af1509f2a588451396f2ca15",
-      "sourceId": "hf:Dinolh/wav2vec2-large-xlsr-amharic-cv17",
-      "hfInternalId": "6890cc876091fd592a5483b0",
-      "title": "wav2vec2-large-xlsr-amharic-cv17",
-      "category": "ASR"
-    },
-    {
-      "id": "pjt_4ab112603bd998959e872306a2fd1f50",
-      "sourceId": "hf:rasyosef/bert-mini-amharic-16k",
-      "hfInternalId": "660379115fd219b05e61cbee",
-      "title": "bert-mini-amharic-16k",
-      "category": "Other"
-    },
-    {
-      "id": "pjt_05585f0efa8560377ea1d58ce7b8eddd",
-      "sourceId": "hf-dataset:gheero-Leyu/leyu-amharic-gojjam-dialect",
-      "hfInternalId": "6a71f2e80af8a911e35bf663",
-      "title": "leyu-amharic-gojjam-dialect",
-      "category": "ASR"
-    },
-    {
-      "id": "pjt_36835c75d5dd26188d5d0a14bfd9d520",
-      "sourceId": "hf-dataset:michsethowusu/kongo-oromo_sentence-pairs",
-      "hfInternalId": "67e97f821f2d113c45196b28",
-      "title": "kongo-oromo_sentence-pairs",
+      "id": "pjt_4dfced2167f07874a42ce8c99f234b63",
+      "sourceId": "hf-dataset:abdukuzi45/amharic-english-cpt-clean-aligned-packed8192-20261109-v2",
+      "hfInternalId": "6af1b1a2ed6342ccef8921f8",
+      "title": "amharic-english-cpt-clean-aligned-packed8192-20261109-v2",
       "category": "Dataset"
     },
     {
-      "id": "pjt_cae4a4bc3473b3155f616b2a80eb355d",
-      "sourceId": "hf-dataset:michsethowusu/chichewa-tigrinya_sentence-pairs",
-      "hfInternalId": "67ee651ac20178716e69745d",
-      "title": "chichewa-tigrinya_sentence-pairs",
+      "id": "pjt_2389ade6124f16ca888a766cd1633f81",
+      "sourceId": "hf-dataset:michsethowusu/kinyarwanda-oromo_sentence-pairs",
+      "hfInternalId": "67e9852ec8846651c7f2cb1f",
+      "title": "kinyarwanda-oromo_sentence-pairs",
       "category": "Dataset"
     },
     {
-      "id": "pjt_8dcf1a77818d2d771089392a0eafa32d",
-      "sourceId": "hf-dataset:michsethowusu/kinyarwanda-tigrinya_sentence-pairs",
-      "hfInternalId": "67e98346d9392a6235072f96",
-      "title": "kinyarwanda-tigrinya_sentence-pairs",
+      "id": "pjt_830bce07ef70b01ca6f7d31c9b945394",
+      "sourceId": "hf-dataset:michsethowusu/ewe-tigrinya_sentence-pairs",
+      "hfInternalId": "67ed2cf80c65c071f76ef138",
+      "title": "ewe-tigrinya_sentence-pairs",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_d79b4c55526c6e9a59877391cdad9114",
+      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-current-situation-fewsnet-ipc-classification",
+      "hfInternalId": "69d13514113d807afaa07e49",
+      "title": "africa-ethiopia-current-situation-fewsnet-ipc-classification",
       "category": "Dataset"
     }
   ]
