@@ -1,157 +1,148 @@
 {
   "topGainers": [
     {
-      "id": "agkphysics/wav2vec2-large-xlsr-53-amharic",
-      "name": "wav2vec2-large-xlsr-53-amharic",
-      "org": "agkphysics",
-      "gain": 277,
-      "growth": 4,
-      "start": 7516,
-      "end": 7793
-    },
-    {
       "id": "snapwre/hohe-asr-amharic",
       "name": "hohe-asr-amharic",
       "org": "snapwre",
-      "gain": 264,
+      "gain": 290,
       "growth": 4,
-      "start": 6747,
-      "end": 7011
+      "start": 6814,
+      "end": 7104
+    },
+    {
+      "id": "agkphysics/wav2vec2-large-xlsr-53-amharic",
+      "name": "wav2vec2-large-xlsr-53-amharic",
+      "org": "agkphysics",
+      "gain": 236,
+      "growth": 3,
+      "start": 7502,
+      "end": 7738
     },
     {
       "id": "Davlan/xlm-roberta-base-finetuned-amharic",
       "name": "xlm-roberta-base-finetuned-amharic",
       "org": "Davlan",
-      "gain": 133,
-      "growth": 114,
-      "start": 117,
-      "end": 250
-    },
-    {
-      "id": "Abittee/amharic-speech-to-text-efa-v1-coreml",
-      "name": "amharic-speech-to-text-efa-v1-coreml",
-      "org": "Abittee",
-      "gain": 113,
-      "growth": 36,
-      "start": 317,
-      "end": 430
-    },
-    {
-      "id": "ntily/supra15_amharic_gec_v1g",
-      "name": "supra15_amharic_gec_v1g",
-      "org": "ntily",
-      "gain": 109,
-      "growth": 6,
-      "start": 1687,
-      "end": 1796
-    },
-    {
-      "id": "Lab-et/omnivoice-amharic",
-      "name": "omnivoice-amharic",
-      "org": "Lab-et",
-      "gain": 66,
-      "growth": 16,
-      "start": 418,
-      "end": 484
+      "gain": 117,
+      "growth": 98,
+      "start": 119,
+      "end": 236
     },
     {
       "id": "Davlan/bert-base-multilingual-cased-finetuned-amharic",
       "name": "bert-base-multilingual-cased-finetuned-amharic",
       "org": "Davlan",
-      "gain": 64,
-      "growth": 24,
-      "start": 262,
-      "end": 326
+      "gain": 77,
+      "growth": 29,
+      "start": 263,
+      "end": 340
     },
     {
-      "id": "gheero-Leyu/amharic-omnivoice-tts",
-      "name": "amharic-omnivoice-tts",
-      "org": "gheero-Leyu",
-      "gain": 40,
-      "growth": 24,
-      "start": 168,
-      "end": 208
+      "id": "Lab-et/omnivoice-amharic",
+      "name": "omnivoice-amharic",
+      "org": "Lab-et",
+      "gain": 74,
+      "growth": 17,
+      "start": 424,
+      "end": 498
     },
     {
-      "id": "badrex/Ethio-ASR-tigrinya",
-      "name": "Ethio-ASR-tigrinya",
-      "org": "badrex",
-      "gain": 40,
-      "growth": 9,
-      "start": 443,
-      "end": 483
-    },
-    {
-      "id": "Davlan/xlm-roberta-large-finetuned-amharic",
-      "name": "xlm-roberta-large-finetuned-amharic",
-      "org": "Davlan",
-      "gain": 38,
-      "growth": 26,
-      "start": 144,
-      "end": 182
+      "id": "Abittee/amharic-speech-to-text-efa-v1-coreml",
+      "name": "amharic-speech-to-text-efa-v1-coreml",
+      "org": "Abittee",
+      "gain": 63,
+      "growth": 17,
+      "start": 373,
+      "end": 436
     },
     {
       "id": "israel/AmharicRoBERTa",
       "name": "AmharicRoBERTa",
       "org": "israel",
-      "gain": 29,
-      "growth": 11,
+      "gain": 42,
+      "growth": 15,
       "start": 272,
-      "end": 301
+      "end": 314
+    },
+    {
+      "id": "gheero-Leyu/amharic-omnivoice-tts",
+      "name": "amharic-omnivoice-tts",
+      "org": "gheero-Leyu",
+      "gain": 39,
+      "growth": 22,
+      "start": 174,
+      "end": 213
     },
     {
       "id": "BuzzASR/amharic",
       "name": "amharic",
       "org": "BuzzASR",
-      "gain": 28,
-      "growth": 29,
-      "start": 97,
-      "end": 125
+      "gain": 39,
+      "growth": 39,
+      "start": 99,
+      "end": 138
+    },
+    {
+      "id": "badrex/Ethio-ASR-tigrinya",
+      "name": "Ethio-ASR-tigrinya",
+      "org": "badrex",
+      "gain": 34,
+      "growth": 8,
+      "start": 450,
+      "end": 484
     },
     {
       "id": "abdukuzi45/Qwen3.5-4B-Amharic-32k-StageA-Merged",
       "name": "Qwen3.5-4B-Amharic-32k-StageA-Merged",
       "org": "abdukuzi45",
-      "gain": 27,
+      "gain": 28,
       "growth": 4,
-      "start": 715,
-      "end": 742
+      "start": 719,
+      "end": 747
     },
     {
       "id": "israel/AmharicXLMRoberta",
       "name": "AmharicXLMRoberta",
       "org": "israel",
-      "gain": 19,
-      "growth": 8,
+      "gain": 24,
+      "growth": 10,
       "start": 230,
-      "end": 249
+      "end": 254
+    },
+    {
+      "id": "Davlan/xlm-roberta-large-finetuned-amharic",
+      "name": "xlm-roberta-large-finetuned-amharic",
+      "org": "Davlan",
+      "gain": 23,
+      "growth": 14,
+      "start": 162,
+      "end": 185
     },
     {
       "id": "BuzzASR/oromo",
       "name": "oromo",
       "org": "BuzzASR",
-      "gain": 12,
-      "growth": 38,
-      "start": 32,
-      "end": 44
+      "gain": 21,
+      "growth": 62,
+      "start": 34,
+      "end": 55
     },
     {
-      "id": "kkenna/afaan-oromo-qwen-0.5b-sft",
-      "name": "afaan-oromo-qwen-0.5b-sft",
-      "org": "kkenna",
-      "gain": 10,
-      "growth": 53,
-      "start": 19,
-      "end": 29
+      "id": "Aregay01/whisper-small-tigrinya-merged",
+      "name": "whisper-small-tigrinya-merged",
+      "org": "Aregay01",
+      "gain": 11,
+      "growth": 46,
+      "start": 24,
+      "end": 35
     },
     {
-      "id": "Yonatanhaile2026/tigrinya-trocrprinted",
-      "name": "tigrinya-trocrprinted",
-      "org": "Yonatanhaile2026",
+      "id": "lamekyemane09/qwen3-4b-tigrinya-tokenizer",
+      "name": "qwen3-4b-tigrinya-tokenizer",
+      "org": "lamekyemane09",
       "gain": 9,
-      "growth": 8,
-      "start": 115,
-      "end": 124
+      "growth": 31,
+      "start": 29,
+      "end": 38
     },
     {
       "id": "luel/gpt2-tigrinya-small",
@@ -168,25 +159,34 @@
       "org": "chappM",
       "gain": 8,
       "growth": 4,
-      "start": 209,
-      "end": 217
+      "start": 208,
+      "end": 216
     },
     {
-      "id": "Aregay01/whisper-small-tigrinya-merged",
-      "name": "whisper-small-tigrinya-merged",
-      "org": "Aregay01",
+      "id": "Abittee/amharic-speech-to-text-efa-v1",
+      "name": "amharic-speech-to-text-efa-v1",
+      "org": "Abittee",
       "gain": 8,
-      "growth": 32,
-      "start": 25,
-      "end": 33
+      "growth": 7,
+      "start": 111,
+      "end": 119
+    },
+    {
+      "id": "Yonatanhaile2026/tigrinya-trocrprinted",
+      "name": "tigrinya-trocrprinted",
+      "org": "Yonatanhaile2026",
+      "gain": 8,
+      "growth": 7,
+      "start": 117,
+      "end": 125
     }
   ],
   "milestones": [
     {
       "id": "BuzzASR/amharic",
       "milestone": 100,
-      "downloads": 125,
-      "date": "2026-12-06"
+      "downloads": 138,
+      "date": "2026-12-07"
     }
   ]
 }
