@@ -1,42 +1,63 @@
 {
-  "generatedAt": "2026-12-07T18:53:47.495Z",
-  "previousCount": 482,
-  "currentCount": 484,
+  "generatedAt": "2026-12-08T17:58:05.425Z",
+  "previousCount": 484,
+  "currentCount": 485,
   "aliasesAdded": [],
   "disappeared": [
     {
-      "id": "pjt_9666a6fdaac6d3a0ad4f404c73936476",
-      "sourceId": "hf-dataset:KYAGABA/combined_amharic_speech_dataset",
-      "hfInternalId": "675ee441dfdaa78daa4f3ddf",
-      "title": "combined_amharic_speech_dataset",
+      "id": "pjt_854d3cabb51619611beab8666008559c",
+      "sourceId": "hf:EthioNLP/Amharic-llama-base-model",
+      "hfInternalId": "65b3e5fd00670ff66e064f42",
+      "title": "Amharic-llama-base-model",
+      "category": "LLM"
+    },
+    {
+      "id": "pjt_abf7ff0ae837dfc2fa57e6ef628bb73a",
+      "sourceId": "hf-dataset:abdukuzi45/amharic-bench-2026-heldout",
+      "hfInternalId": "6aef60a20f58d04736e68e8b",
+      "title": "amharic-bench-2026-heldout",
       "category": "Dataset"
     },
     {
-      "id": "pjt_4b5f8ebb1e8987007ae0651c66802732",
-      "sourceId": "hf-dataset:michsethowusu/nuer-oromo_sentence-pairs",
-      "hfInternalId": "67e975865060844ab5e573bb",
-      "title": "nuer-oromo_sentence-pairs",
+      "id": "pjt_dc31ef3eaefd9e10cae921218b27e2d2",
+      "sourceId": "hf-dataset:gheero-Leyu/leyu-amharic-gonder-dialect",
+      "hfInternalId": "6a71a8223bf9234ce9445524",
+      "title": "leyu-amharic-gonder-dialect",
+      "category": "ASR"
+    },
+    {
+      "id": "pjt_4b7aa2c76b5efe160f024ea45e0834b7",
+      "sourceId": "hf-dataset:b1n1yam/amharic-combined-corpus",
+      "hfInternalId": "692ffefb820ca7509dd3d0a6",
+      "title": "amharic-combined-corpus",
       "category": "Dataset"
     },
     {
-      "id": "pjt_d2abd8599fd75382f988c3a5d7c8e5f7",
-      "sourceId": "hf-dataset:michsethowusu/amharic-oromo_sentence-pairs",
-      "hfInternalId": "67ee7c400907b06925063cfb",
-      "title": "amharic-oromo_sentence-pairs",
+      "id": "pjt_d5430454f56a2e44aa66f483fda34f1f",
+      "sourceId": "hf-dataset:saillab/alpaca-oromo-cleaned",
+      "hfInternalId": "66ee00aa789ce1b57b993cae",
+      "title": "alpaca-oromo-cleaned",
       "category": "Dataset"
     },
     {
-      "id": "pjt_fff9872937d0205eed4ab16bf411ee1c",
-      "sourceId": "hf-dataset:michsethowusu/akan-tigrinya_sentence-pairs",
-      "hfInternalId": "67ee8374485c32d4c154e583",
-      "title": "akan-tigrinya_sentence-pairs",
+      "id": "pjt_c033dd8e1c5a1dd6397220e21d4fee2f",
+      "sourceId": "hf-dataset:michsethowusu/fulah-tigrinya_sentence-pairs",
+      "hfInternalId": "67ed1dc2bd4559b0db90e1b1",
+      "title": "fulah-tigrinya_sentence-pairs",
       "category": "Dataset"
     },
     {
-      "id": "pjt_bb51b4aadcd188357ca365183f346b4f",
-      "sourceId": "hf-dataset:electricsheepafrica/africa-world-bank-health-indicators-for-ethiopia",
-      "hfInternalId": "69d8aaa06add43f6718e2af2",
-      "title": "africa-world-bank-health-indicators-for-ethiopia",
+      "id": "pjt_cc7ea1d92e5f14a6d2a37e012cf63ecf",
+      "sourceId": "hf-dataset:michsethowusu/tigrinya-xhosa_sentence-pairs",
+      "hfInternalId": "67e95662cdd38e64b1d8c6a8",
+      "title": "tigrinya-xhosa_sentence-pairs",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_b78546c66d58f9f1b3497c09fc50863d",
+      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-surface-area",
+      "hfInternalId": "69deb41af8fa32e682ecadac",
+      "title": "africa-ethiopia-surface-area",
       "category": "Dataset"
     }
   ]
