@@ -1,63 +1,56 @@
 {
-  "generatedAt": "2026-12-08T17:58:05.425Z",
-  "previousCount": 484,
-  "currentCount": 485,
+  "generatedAt": "2026-12-09T20:19:35.962Z",
+  "previousCount": 485,
+  "currentCount": 483,
   "aliasesAdded": [],
   "disappeared": [
     {
-      "id": "pjt_854d3cabb51619611beab8666008559c",
-      "sourceId": "hf:EthioNLP/Amharic-llama-base-model",
-      "hfInternalId": "65b3e5fd00670ff66e064f42",
-      "title": "Amharic-llama-base-model",
+      "id": "pjt_1d987c0e0da8fb97c6c374bf07d9302d",
+      "sourceId": "hf:abdukuzi45/qwen3.5-4b-amharic-sft",
+      "hfInternalId": "6a8b3faf66370adb639198d8",
+      "title": "qwen3.5-4b-amharic-sft",
       "category": "LLM"
     },
     {
-      "id": "pjt_abf7ff0ae837dfc2fa57e6ef628bb73a",
-      "sourceId": "hf-dataset:abdukuzi45/amharic-bench-2026-heldout",
-      "hfInternalId": "6aef60a20f58d04736e68e8b",
-      "title": "amharic-bench-2026-heldout",
+      "id": "pjt_048ffd94a9c0d5fdc3a5e8c75af2f928",
+      "sourceId": "hf:rasyosef/gpt2-small-amharic",
+      "hfInternalId": "668734a4b5f8fdd9f8a56486",
+      "title": "gpt2-small-amharic",
+      "category": "LLM"
+    },
+    {
+      "id": "pjt_8919163cdd17189b6ac4e025c849afe5",
+      "sourceId": "hf-dataset:abdukuzi45/amharic-english-cpt-70-30-subword",
+      "hfInternalId": "6aeb43d02f84a4407d011405",
+      "title": "amharic-english-cpt-70-30-subword",
       "category": "Dataset"
     },
     {
-      "id": "pjt_dc31ef3eaefd9e10cae921218b27e2d2",
-      "sourceId": "hf-dataset:gheero-Leyu/leyu-amharic-gonder-dialect",
-      "hfInternalId": "6a71a8223bf9234ce9445524",
-      "title": "leyu-amharic-gonder-dialect",
-      "category": "ASR"
-    },
-    {
-      "id": "pjt_4b7aa2c76b5efe160f024ea45e0834b7",
-      "sourceId": "hf-dataset:b1n1yam/amharic-combined-corpus",
-      "hfInternalId": "692ffefb820ca7509dd3d0a6",
-      "title": "amharic-combined-corpus",
+      "id": "pjt_541069987f92f849ad61809b71f2882a",
+      "sourceId": "hf-dataset:smdebela/wav2vec2-amharic-prepared",
+      "hfInternalId": "69dd4a4d8594eff6662445a2",
+      "title": "wav2vec2-amharic-prepared",
       "category": "Dataset"
     },
     {
-      "id": "pjt_d5430454f56a2e44aa66f483fda34f1f",
-      "sourceId": "hf-dataset:saillab/alpaca-oromo-cleaned",
-      "hfInternalId": "66ee00aa789ce1b57b993cae",
-      "title": "alpaca-oromo-cleaned",
+      "id": "pjt_4b5f8ebb1e8987007ae0651c66802732",
+      "sourceId": "hf-dataset:michsethowusu/nuer-oromo_sentence-pairs",
+      "hfInternalId": "67e975865060844ab5e573bb",
+      "title": "nuer-oromo_sentence-pairs",
       "category": "Dataset"
     },
     {
-      "id": "pjt_c033dd8e1c5a1dd6397220e21d4fee2f",
-      "sourceId": "hf-dataset:michsethowusu/fulah-tigrinya_sentence-pairs",
-      "hfInternalId": "67ed1dc2bd4559b0db90e1b1",
-      "title": "fulah-tigrinya_sentence-pairs",
+      "id": "pjt_7051eca0c35a1300cf2b46645a0beb34",
+      "sourceId": "hf-dataset:MTerryJack/ethiopian-canon",
+      "hfInternalId": "6aeba353812ed14d9f4ffc99",
+      "title": "ethiopian-canon",
       "category": "Dataset"
     },
     {
-      "id": "pjt_cc7ea1d92e5f14a6d2a37e012cf63ecf",
-      "sourceId": "hf-dataset:michsethowusu/tigrinya-xhosa_sentence-pairs",
-      "hfInternalId": "67e95662cdd38e64b1d8c6a8",
-      "title": "tigrinya-xhosa_sentence-pairs",
-      "category": "Dataset"
-    },
-    {
-      "id": "pjt_b78546c66d58f9f1b3497c09fc50863d",
-      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-surface-area",
-      "hfInternalId": "69deb41af8fa32e682ecadac",
-      "title": "africa-ethiopia-surface-area",
+      "id": "pjt_0a9a398721deefdddec8f064c623eed8",
+      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-uneca-education",
+      "hfInternalId": "69d8dea8720771d666c44f08",
+      "title": "africa-ethiopia-uneca-education",
       "category": "Dataset"
     }
   ]
