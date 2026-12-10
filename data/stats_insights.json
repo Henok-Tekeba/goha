@@ -4,55 +4,64 @@
       "id": "snapwre/hohe-asr-amharic",
       "name": "hohe-asr-amharic",
       "org": "snapwre",
-      "gain": 518,
+      "gain": 565,
       "growth": 8,
-      "start": 6845,
-      "end": 7363
+      "start": 6870,
+      "end": 7435
+    },
+    {
+      "id": "SaarAI/Amharic-ASR-v3",
+      "name": "Amharic-ASR-v3",
+      "org": "SaarAI",
+      "gain": 155,
+      "growth": 146,
+      "start": 106,
+      "end": 261
     },
     {
       "id": "rasyosef/Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
       "name": "Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
       "org": "rasyosef",
-      "gain": 98,
-      "growth": 18,
-      "start": 548,
-      "end": 646
+      "gain": 120,
+      "growth": 22,
+      "start": 556,
+      "end": 676
     },
     {
       "id": "rasyosef/roberta-base-amharic",
       "name": "roberta-base-amharic",
       "org": "rasyosef",
-      "gain": 97,
-      "growth": 12,
-      "start": 839,
-      "end": 936
+      "gain": 107,
+      "growth": 13,
+      "start": 838,
+      "end": 945
     },
     {
       "id": "Abittee/amharic-speech-to-text-efa-v1-coreml",
       "name": "amharic-speech-to-text-efa-v1-coreml",
       "org": "Abittee",
-      "gain": 96,
+      "gain": 101,
       "growth": 25,
-      "start": 387,
-      "end": 483
-    },
-    {
-      "id": "Lab-et/omnivoice-amharic",
-      "name": "omnivoice-amharic",
-      "org": "Lab-et",
-      "gain": 91,
-      "growth": 21,
-      "start": 431,
-      "end": 522
+      "start": 397,
+      "end": 498
     },
     {
       "id": "yosefw/Llama-3.2-400M-Amharic-Poems-Stories",
       "name": "Llama-3.2-400M-Amharic-Poems-Stories",
       "org": "yosefw",
-      "gain": 81,
+      "gain": 85,
       "growth": 16,
-      "start": 517,
-      "end": 598
+      "start": 525,
+      "end": 610
+    },
+    {
+      "id": "Lab-et/omnivoice-amharic",
+      "name": "omnivoice-amharic",
+      "org": "Lab-et",
+      "gain": 84,
+      "growth": 19,
+      "start": 438,
+      "end": 522
     },
     {
       "id": "gheero-Leyu/amharic-omnivoice-tts",
@@ -60,34 +69,43 @@
       "org": "gheero-Leyu",
       "gain": 59,
       "growth": 35,
-      "start": 169,
-      "end": 228
+      "start": 171,
+      "end": 230
     },
     {
-      "id": "badrex/Ethio-ASR-amharic",
-      "name": "Ethio-ASR-amharic",
-      "org": "badrex",
-      "gain": 38,
-      "growth": 1,
-      "start": 2850,
-      "end": 2888
+      "id": "rasyosef/Llama-3.2-1B-Amharic-Instruct",
+      "name": "Llama-3.2-1B-Amharic-Instruct",
+      "org": "rasyosef",
+      "gain": 39,
+      "growth": 7,
+      "start": 575,
+      "end": 614
     },
     {
       "id": "rasyosef/bert-medium-amharic",
       "name": "bert-medium-amharic",
       "org": "rasyosef",
-      "gain": 37,
-      "growth": 9,
-      "start": 394,
+      "gain": 31,
+      "growth": 8,
+      "start": 400,
       "end": 431
+    },
+    {
+      "id": "badrex/Ethio-ASR-amharic",
+      "name": "Ethio-ASR-amharic",
+      "org": "badrex",
+      "gain": 30,
+      "growth": 1,
+      "start": 2852,
+      "end": 2882
     },
     {
       "id": "BuzzASR/oromo",
       "name": "oromo",
       "org": "BuzzASR",
-      "gain": 27,
-      "growth": 79,
-      "start": 34,
+      "gain": 26,
+      "growth": 74,
+      "start": 35,
       "end": 61
     },
     {
@@ -96,35 +114,26 @@
       "org": "badrex",
       "gain": 26,
       "growth": 6,
-      "start": 462,
-      "end": 488
+      "start": 466,
+      "end": 492
     },
     {
       "id": "Davlan/xlm-roberta-large-finetuned-amharic",
       "name": "xlm-roberta-large-finetuned-amharic",
       "org": "Davlan",
-      "gain": 21,
-      "growth": 13,
-      "start": 164,
-      "end": 185
-    },
-    {
-      "id": "chappM/whisper-amharic-small-v2",
-      "name": "whisper-amharic-small-v2",
-      "org": "chappM",
       "gain": 15,
-      "growth": 7,
-      "start": 207,
-      "end": 222
+      "growth": 9,
+      "start": 173,
+      "end": 188
     },
     {
-      "id": "Davlan/bert-base-multilingual-cased-finetuned-amharic",
-      "name": "bert-base-multilingual-cased-finetuned-amharic",
-      "org": "Davlan",
-      "gain": 14,
-      "growth": 4,
-      "start": 320,
-      "end": 334
+      "id": "rasyosef/bert-mini-amharic-16k",
+      "name": "bert-mini-amharic-16k",
+      "org": "rasyosef",
+      "gain": 15,
+      "growth": 14,
+      "start": 105,
+      "end": 120
     },
     {
       "id": "Abittee/amharic-speech-to-text-efa-v1",
@@ -132,53 +141,44 @@
       "org": "Abittee",
       "gain": 10,
       "growth": 9,
-      "start": 111,
-      "end": 121
+      "start": 112,
+      "end": 122
     },
     {
-      "id": "Aregay01/whisper-small-tigrinya-merged",
-      "name": "whisper-small-tigrinya-merged",
-      "org": "Aregay01",
-      "gain": 10,
-      "growth": 40,
-      "start": 25,
-      "end": 35
-    },
-    {
-      "id": "HNDE/afaan-oromo-whisper-small",
-      "name": "afaan-oromo-whisper-small",
-      "org": "HNDE",
-      "gain": 7,
-      "growth": 15,
-      "start": 46,
-      "end": 53
-    },
-    {
-      "id": "Yonatanhaile2026/tigrinya-trocrprinted",
-      "name": "tigrinya-trocrprinted",
-      "org": "Yonatanhaile2026",
-      "gain": 7,
-      "growth": 6,
-      "start": 120,
-      "end": 127
-    },
-    {
-      "id": "rasyosef/roberta-medium-amharic",
-      "name": "roberta-medium-amharic",
-      "org": "rasyosef",
-      "gain": 6,
+      "id": "chappM/whisper-amharic-small-v2",
+      "name": "whisper-amharic-small-v2",
+      "org": "chappM",
+      "gain": 8,
       "growth": 4,
-      "start": 165,
-      "end": 171
+      "start": 213,
+      "end": 221
     },
     {
       "id": "lamekyemane09/qwen3-4b-tigrinya-tokenizer",
       "name": "qwen3-4b-tigrinya-tokenizer",
       "org": "lamekyemane09",
-      "gain": 6,
-      "growth": 21,
-      "start": 29,
-      "end": 35
+      "gain": 8,
+      "growth": 29,
+      "start": 28,
+      "end": 36
+    },
+    {
+      "id": "Davlan/bert-base-multilingual-cased-finetuned-amharic",
+      "name": "bert-base-multilingual-cased-finetuned-amharic",
+      "org": "Davlan",
+      "gain": 7,
+      "growth": 2,
+      "start": 323,
+      "end": 330
+    },
+    {
+      "id": "Aregay01/whisper-small-tigrinya-merged",
+      "name": "whisper-small-tigrinya-merged",
+      "org": "Aregay01",
+      "gain": 7,
+      "growth": 27,
+      "start": 26,
+      "end": 33
     }
   ],
   "milestones": [
@@ -186,7 +186,7 @@
       "id": "Lab-et/omnivoice-amharic",
       "milestone": 500,
       "downloads": 522,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     }
   ]
 }
