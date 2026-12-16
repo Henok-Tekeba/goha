@@ -113,8 +113,8 @@ export const techStacks: TechStackType[] = [
   ),
   tech(
     "tst_00000000000000000000000000000038",
-    "Diffusers",
-    "/langs/sym-spark.svg",
+    "ONNX",
+    "/langs/sym-graph.svg",
     "TECH"
   ),
 ];

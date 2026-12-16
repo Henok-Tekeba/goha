@@ -9,7 +9,7 @@
       "pipeline_tag": "automatic-speech-recognition",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/snapwre/hohe-asr-amharic",
-      "downloads_monthly": 7561,
+      "downloads_monthly": 7544,
       "likes": 7,
       "last_updated": "2026-10-05T16:00:05.000Z",
       "tags": [
@@ -30,7 +30,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.856Z",
+      "added_at": "2026-12-16T16:52:00.036Z",
       "license": "cc-by-4.0",
       "base_model": "badrex/Ethio-ASR-multilingual-600M",
       "eval_results": [
@@ -72,7 +72,7 @@
       "org": "snapwre",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 7561,
+      "dl": 7544,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -88,7 +88,7 @@
           7472,
           7451,
           7500,
-          7561
+          7544
         ],
         "timestamps": [
           "2026-12-09",
@@ -115,7 +115,7 @@
       "pipeline_tag": "automatic-speech-recognition",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/agkphysics/wav2vec2-large-xlsr-53-amharic",
-      "downloads_monthly": 4552,
+      "downloads_monthly": 7254,
       "likes": 6,
       "last_updated": "2023-08-31T12:35:35.000Z",
       "tags": [
@@ -132,7 +132,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.856Z",
+      "added_at": "2026-12-16T16:52:00.036Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -147,14 +147,14 @@
       "org": "agkphysics",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 4552,
+      "dl": 7254,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -19,
+      "growth": 29,
       "sparkline": {
         "points": [
           5639,
@@ -163,7 +163,7 @@
           5258,
           5290,
           5262,
-          4552
+          7254
         ],
         "timestamps": [
           "2026-12-09",
@@ -190,7 +190,7 @@
       "pipeline_tag": "automatic-speech-recognition",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/badrex/Ethio-ASR-amharic",
-      "downloads_monthly": 3744,
+      "downloads_monthly": 4057,
       "likes": 2,
       "last_updated": "2026-04-04T01:23:32.000Z",
       "tags": [
@@ -209,7 +209,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.856Z",
+      "added_at": "2026-12-16T16:52:00.036Z",
       "license": "cc-by-4.0",
       "base_model": "facebook/w2v-bert-2.0",
       "eval_results": null,
@@ -226,14 +226,14 @@
       "org": "badrex",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 3744,
+      "dl": 4057,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 30,
+      "growth": 40,
       "sparkline": {
         "points": [
           2888,
@@ -242,85 +242,7 @@
           2881,
           2910,
           3151,
-          3744
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "rasyosef/roberta-base-amharic",
-      "hf_internal_id": "676c5ef196a84bb36f2fe9ec",
-      "hf_sha": "b1a3d2c267262e2b82c83be9d4e59db762a5e931",
-      "name": "roberta-base-amharic",
-      "type": "model",
-      "pipeline_tag": "fill-mask",
-      "type_label": "Masked LM",
-      "hf_url": "https://huggingface.co/rasyosef/roberta-base-amharic",
-      "downloads_monthly": 759,
-      "likes": 0,
-      "last_updated": "2025-01-16T03:22:41.000Z",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "xlm-roberta",
-        "fill-mask",
-        "am",
-        "dataset:oscar",
-        "dataset:mc4",
-        "dataset:rasyosef/amharic-sentences-corpus",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:53.857Z",
-      "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": 110650112,
-      "training_datasets": [
-        "oscar",
-        "mc4",
-        "rasyosef/amharic-sentences-corpus"
-      ],
-      "confirmed_languages": [
-        "am"
-      ],
-      "file_count": 7,
-      "wer_score": null,
-      "_type": "model",
-      "org": "rasyosef",
-      "badge": "Masked LM",
-      "bc": "b-default",
-      "dl": 759,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": -19,
-      "sparkline": {
-        "points": [
-          936,
-          945,
-          941,
-          935,
-          934,
-          937,
-          759
+          4057
         ],
         "timestamps": [
           "2026-12-09",
@@ -347,7 +269,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/rasyosef/Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
-      "downloads_monthly": 752,
+      "downloads_monthly": 776,
       "likes": 1,
       "last_updated": "2025-03-19T10:01:00.000Z",
       "tags": [
@@ -364,7 +286,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.857Z",
+      "added_at": "2026-12-16T16:52:00.038Z",
       "license": null,
       "base_model": "rasyosef/Llama-3.2-400M-Amharic",
       "eval_results": null,
@@ -379,14 +301,14 @@
       "org": "rasyosef",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 752,
+      "dl": 776,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 16,
+      "growth": 20,
       "sparkline": {
         "points": [
           646,
@@ -395,7 +317,85 @@
           706,
           734,
           746,
-          752
+          776
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "rasyosef/roberta-base-amharic",
+      "hf_internal_id": "676c5ef196a84bb36f2fe9ec",
+      "hf_sha": "b1a3d2c267262e2b82c83be9d4e59db762a5e931",
+      "name": "roberta-base-amharic",
+      "type": "model",
+      "pipeline_tag": "fill-mask",
+      "type_label": "Masked LM",
+      "hf_url": "https://huggingface.co/rasyosef/roberta-base-amharic",
+      "downloads_monthly": 757,
+      "likes": 0,
+      "last_updated": "2025-01-16T03:22:41.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "xlm-roberta",
+        "fill-mask",
+        "am",
+        "dataset:oscar",
+        "dataset:mc4",
+        "dataset:rasyosef/amharic-sentences-corpus",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:00.038Z",
+      "license": null,
+      "base_model": null,
+      "eval_results": null,
+      "param_count": 110650112,
+      "training_datasets": [
+        "oscar",
+        "mc4",
+        "rasyosef/amharic-sentences-corpus"
+      ],
+      "confirmed_languages": [
+        "am"
+      ],
+      "file_count": 7,
+      "wer_score": null,
+      "_type": "model",
+      "org": "rasyosef",
+      "badge": "Masked LM",
+      "bc": "b-default",
+      "dl": 757,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": -19,
+      "sparkline": {
+        "points": [
+          936,
+          945,
+          941,
+          935,
+          934,
+          937,
+          757
         ],
         "timestamps": [
           "2026-12-09",
@@ -422,7 +422,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/yosefw/Llama-3.2-400M-Amharic-Poems-Stories",
-      "downloads_monthly": 659,
+      "downloads_monthly": 666,
       "likes": 0,
       "last_updated": "2025-02-27T06:13:20.000Z",
       "tags": [
@@ -442,7 +442,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.857Z",
+      "added_at": "2026-12-16T16:52:00.038Z",
       "license": null,
       "base_model": "rasyosef/Llama-3.2-400M-Amharic",
       "eval_results": null,
@@ -455,14 +455,14 @@
       "org": "yosefw",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 659,
+      "dl": 666,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 10,
+      "growth": 11,
       "sparkline": {
         "points": [
           598,
@@ -471,7 +471,7 @@
           631,
           642,
           653,
-          659
+          666
         ],
         "timestamps": [
           "2026-12-09",
@@ -498,7 +498,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic-Instruct",
-      "downloads_monthly": 581,
+      "downloads_monthly": 575,
       "likes": 0,
       "last_updated": "2024-11-04T21:37:18.000Z",
       "tags": [
@@ -515,7 +515,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.858Z",
+      "added_at": "2026-12-16T16:52:00.039Z",
       "license": null,
       "base_model": "rasyosef/Llama-3.2-1B-Amharic",
       "eval_results": null,
@@ -530,7 +530,7 @@
       "org": "rasyosef",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 581,
+      "dl": 575,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -546,7 +546,7 @@
           591,
           587,
           587,
-          581
+          575
         ],
         "timestamps": [
           "2026-12-09",
@@ -573,7 +573,7 @@
       "pipeline_tag": "automatic-speech-recognition",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/Abittee/amharic-speech-to-text-efa-v1-coreml",
-      "downloads_monthly": 560,
+      "downloads_monthly": 561,
       "likes": 0,
       "last_updated": "2026-11-20T18:34:27.000Z",
       "tags": [
@@ -590,7 +590,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.858Z",
+      "added_at": "2026-12-16T16:52:00.039Z",
       "license": "cc-by-sa-4.0",
       "base_model": "Abittee/amharic-speech-to-text-efa-v1",
       "eval_results": null,
@@ -605,7 +605,7 @@
       "org": "Abittee",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 560,
+      "dl": 561,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -621,7 +621,7 @@
           527,
           543,
           559,
-          560
+          561
         ],
         "timestamps": [
           "2026-12-09",
@@ -648,7 +648,7 @@
       "pipeline_tag": "text-to-speech",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/Lab-et/omnivoice-amharic",
-      "downloads_monthly": 523,
+      "downloads_monthly": 522,
       "likes": 13,
       "last_updated": "2026-05-11T18:50:55.000Z",
       "tags": [
@@ -675,7 +675,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.858Z",
+      "added_at": "2026-12-16T16:52:00.039Z",
       "license": "apache-2.0",
       "base_model": "k2-fsa/OmniVoice",
       "eval_results": null,
@@ -697,7 +697,7 @@
       "org": "Lab-et",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 523,
+      "dl": 522,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -713,7 +713,7 @@
           514,
           506,
           512,
-          523
+          522
         ],
         "timestamps": [
           "2026-12-09",
@@ -740,7 +740,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic",
-      "downloads_monthly": 514,
+      "downloads_monthly": 505,
       "likes": 0,
       "last_updated": "2024-11-04T21:36:19.000Z",
       "tags": [
@@ -757,7 +757,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.858Z",
+      "added_at": "2026-12-16T16:52:00.039Z",
       "license": null,
       "base_model": "meta-llama/Llama-3.2-1B-Instruct",
       "eval_results": null,
@@ -772,7 +772,7 @@
       "org": "rasyosef",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 514,
+      "dl": 505,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -788,7 +788,7 @@
           518,
           510,
           519,
-          514
+          505
         ],
         "timestamps": [
           "2026-12-09",
@@ -815,7 +815,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/rasyosef/Llama-3.2-400M-Amharic",
-      "downloads_monthly": 493,
+      "downloads_monthly": 483,
       "likes": 3,
       "last_updated": "2025-08-05T00:56:03.000Z",
       "tags": [
@@ -833,7 +833,7 @@
         "deploy:azure"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.858Z",
+      "added_at": "2026-12-16T16:52:00.039Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -852,7 +852,7 @@
       "org": "rasyosef",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 493,
+      "dl": 483,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -868,7 +868,7 @@
           495,
           492,
           496,
-          493
+          483
         ],
         "timestamps": [
           "2026-12-09",
@@ -895,7 +895,7 @@
       "pipeline_tag": "automatic-speech-recognition",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/SaarAI/Amharic-ASR-v3",
-      "downloads_monthly": 412,
+      "downloads_monthly": 422,
       "likes": 1,
       "last_updated": "2026-11-23T09:19:06.000Z",
       "tags": [
@@ -930,7 +930,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.858Z",
+      "added_at": "2026-12-16T16:52:00.040Z",
       "license": "cc-by-4.0",
       "base_model": "SaarAI/Amharic-ASR-v2",
       "eval_results": null,
@@ -956,14 +956,14 @@
       "org": "SaarAI",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 412,
+      "dl": 422,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 158,
+      "growth": 164,
       "sparkline": {
         "points": [
           160,
@@ -972,7 +972,7 @@
           386,
           394,
           403,
-          412
+          422
         ],
         "timestamps": [
           "2026-12-09",
@@ -999,7 +999,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/ntily/supra15_amharic_gec_v1g",
-      "downloads_monthly": 406,
+      "downloads_monthly": 392,
       "likes": 0,
       "last_updated": "2026-11-08T02:05:03.000Z",
       "tags": [
@@ -1016,7 +1016,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.858Z",
+      "added_at": "2026-12-16T16:52:00.040Z",
       "license": null,
       "base_model": "ntily/supra15_amharic_fineweb2_clm_v1g",
       "eval_results": null,
@@ -1033,14 +1033,14 @@
       "org": "ntily",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 406,
+      "dl": 392,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -15,
+      "growth": -18,
       "sparkline": {
         "points": [
           477,
@@ -1049,70 +1049,7 @@
           443,
           430,
           417,
-          406
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "kal11/amharic-captions-model",
-      "hf_internal_id": "6ab7bfec523bc89cc3328224",
-      "hf_sha": "003d038d916166c8c279559a8616bf0a9aa76e89",
-      "name": "amharic-captions-model",
-      "type": "model",
-      "pipeline_tag": null,
-      "type_label": "NLP",
-      "hf_url": "https://huggingface.co/kal11/amharic-captions-model",
-      "downloads_monthly": 352,
-      "likes": 1,
-      "last_updated": "2026-09-26T15:17:21.000Z",
-      "tags": [
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:53.859Z",
-      "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": null,
-      "training_datasets": [],
-      "confirmed_languages": [],
-      "file_count": 11,
-      "wer_score": null,
-      "_type": "model",
-      "org": "kal11",
-      "badge": "Model",
-      "bc": "b-default",
-      "dl": 352,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": -9,
-      "sparkline": {
-        "points": [
-          388,
-          389,
-          382,
-          367,
-          354,
-          352,
-          352
+          392
         ],
         "timestamps": [
           "2026-12-09",
@@ -1139,7 +1076,7 @@
       "pipeline_tag": "fill-mask",
       "type_label": "Masked LM",
       "hf_url": "https://huggingface.co/rasyosef/bert-medium-amharic",
-      "downloads_monthly": 344,
+      "downloads_monthly": 343,
       "likes": 1,
       "last_updated": "2024-06-27T21:23:46.000Z",
       "tags": [
@@ -1156,7 +1093,7 @@
         "deploy:azure"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.859Z",
+      "added_at": "2026-12-16T16:52:00.040Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -1175,7 +1112,7 @@
       "org": "rasyosef",
       "badge": "Masked LM",
       "bc": "b-default",
-      "dl": 344,
+      "dl": 343,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -1191,7 +1128,70 @@
           421,
           414,
           416,
-          344
+          343
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "kal11/amharic-captions-model",
+      "hf_internal_id": "6ab7bfec523bc89cc3328224",
+      "hf_sha": "003d038d916166c8c279559a8616bf0a9aa76e89",
+      "name": "amharic-captions-model",
+      "type": "model",
+      "pipeline_tag": null,
+      "type_label": "NLP",
+      "hf_url": "https://huggingface.co/kal11/amharic-captions-model",
+      "downloads_monthly": 318,
+      "likes": 1,
+      "last_updated": "2026-09-26T15:17:21.000Z",
+      "tags": [
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:00.040Z",
+      "license": null,
+      "base_model": null,
+      "eval_results": null,
+      "param_count": null,
+      "training_datasets": [],
+      "confirmed_languages": [],
+      "file_count": 11,
+      "wer_score": null,
+      "_type": "model",
+      "org": "kal11",
+      "badge": "Model",
+      "bc": "b-default",
+      "dl": 318,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": -18,
+      "sparkline": {
+        "points": [
+          388,
+          389,
+          382,
+          367,
+          354,
+          352,
+          318
         ],
         "timestamps": [
           "2026-12-09",
@@ -1218,7 +1218,7 @@
       "pipeline_tag": "fill-mask",
       "type_label": "Masked LM",
       "hf_url": "https://huggingface.co/Davlan/bert-base-multilingual-cased-finetuned-amharic",
-      "downloads_monthly": 303,
+      "downloads_monthly": 302,
       "likes": 3,
       "last_updated": "2021-06-02T12:37:53.000Z",
       "tags": [
@@ -1230,7 +1230,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.859Z",
+      "added_at": "2026-12-16T16:52:00.041Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -1243,14 +1243,14 @@
       "org": "Davlan",
       "badge": "Masked LM",
       "bc": "b-default",
-      "dl": 303,
+      "dl": 302,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -9,
+      "growth": -10,
       "sparkline": {
         "points": [
           334,
@@ -1259,7 +1259,7 @@
           318,
           319,
           318,
-          303
+          302
         ],
         "timestamps": [
           "2026-12-09",
@@ -1286,7 +1286,7 @@
       "pipeline_tag": "sentence-similarity",
       "type_label": "Embeddings",
       "hf_url": "https://huggingface.co/rasyosef/roberta-amharic-text-embedding-base",
-      "downloads_monthly": 278,
+      "downloads_monthly": 281,
       "likes": 0,
       "last_updated": "2025-06-11T16:52:02.000Z",
       "tags": [
@@ -1311,7 +1311,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
+      "added_at": "2026-12-16T16:52:00.042Z",
       "license": "apache-2.0",
       "base_model": "rasyosef/roberta-base-amharic",
       "eval_results": [
@@ -1533,14 +1533,14 @@
       "org": "rasyosef",
       "badge": "Embeddings",
       "bc": "b-emb",
-      "dl": 278,
+      "dl": 281,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -7,
+      "growth": -6,
       "sparkline": {
         "points": [
           299,
@@ -1549,7 +1549,75 @@
           314,
           321,
           314,
-          278
+          281
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "Davlan/xlm-roberta-base-finetuned-amharic",
+      "hf_internal_id": "621ffdc036468d709f1750d0",
+      "hf_sha": "238236a3b2b9ba6ff7bb7af888d614345e8d8842",
+      "name": "xlm-roberta-base-finetuned-amharic",
+      "type": "model",
+      "pipeline_tag": "fill-mask",
+      "type_label": "Masked LM",
+      "hf_url": "https://huggingface.co/Davlan/xlm-roberta-base-finetuned-amharic",
+      "downloads_monthly": 227,
+      "likes": 1,
+      "last_updated": "2021-06-05T20:37:25.000Z",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "xlm-roberta",
+        "fill-mask",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:00.042Z",
+      "license": null,
+      "base_model": null,
+      "eval_results": null,
+      "param_count": null,
+      "training_datasets": [],
+      "confirmed_languages": [],
+      "file_count": 8,
+      "wer_score": null,
+      "_type": "model",
+      "org": "Davlan",
+      "badge": "Masked LM",
+      "bc": "b-default",
+      "dl": 227,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          237,
+          238,
+          234,
+          232,
+          234,
+          233,
+          227
         ],
         "timestamps": [
           "2026-12-09",
@@ -1576,7 +1644,7 @@
       "pipeline_tag": "automatic-speech-recognition",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/chappM/whisper-amharic-small-v2",
-      "downloads_monthly": 242,
+      "downloads_monthly": 218,
       "likes": 1,
       "last_updated": "2025-12-29T14:35:33.000Z",
       "tags": [
@@ -1595,7 +1663,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
+      "added_at": "2026-12-16T16:52:00.042Z",
       "license": "openrail",
       "base_model": "openai/whisper-small",
       "eval_results": [
@@ -1632,75 +1700,7 @@
       "org": "chappM",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 242,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": 9,
-      "sparkline": {
-        "points": [
-          222,
-          221,
-          234,
-          239,
-          243,
-          241,
-          242
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "Davlan/xlm-roberta-base-finetuned-amharic",
-      "hf_internal_id": "621ffdc036468d709f1750d0",
-      "hf_sha": "238236a3b2b9ba6ff7bb7af888d614345e8d8842",
-      "name": "xlm-roberta-base-finetuned-amharic",
-      "type": "model",
-      "pipeline_tag": "fill-mask",
-      "type_label": "Masked LM",
-      "hf_url": "https://huggingface.co/Davlan/xlm-roberta-base-finetuned-amharic",
-      "downloads_monthly": 232,
-      "likes": 1,
-      "last_updated": "2021-06-05T20:37:25.000Z",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "xlm-roberta",
-        "fill-mask",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
-      "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": null,
-      "training_datasets": [],
-      "confirmed_languages": [],
-      "file_count": 8,
-      "wer_score": null,
-      "_type": "model",
-      "org": "Davlan",
-      "badge": "Masked LM",
-      "bc": "b-default",
-      "dl": 232,
+      "dl": 218,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -1710,13 +1710,13 @@
       "growth": null,
       "sparkline": {
         "points": [
-          237,
-          238,
+          222,
+          221,
           234,
-          232,
-          234,
-          233,
-          232
+          239,
+          243,
+          241,
+          218
         ],
         "timestamps": [
           "2026-12-09",
@@ -1743,7 +1743,7 @@
       "pipeline_tag": "text-to-speech",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/gheero-Leyu/amharic-omnivoice-tts",
-      "downloads_monthly": 217,
+      "downloads_monthly": 214,
       "likes": 1,
       "last_updated": "2026-08-13T15:21:42.000Z",
       "tags": [
@@ -1770,7 +1770,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
+      "added_at": "2026-12-16T16:52:00.042Z",
       "license": "apache-2.0",
       "base_model": "k2-fsa/OmniVoice",
       "eval_results": null,
@@ -1792,14 +1792,14 @@
       "org": "gheero-Leyu",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 217,
+      "dl": 214,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": null,
+      "growth": -6,
       "sparkline": {
         "points": [
           228,
@@ -1808,7 +1808,7 @@
           221,
           226,
           225,
-          217
+          214
         ],
         "timestamps": [
           "2026-12-09",
@@ -1835,7 +1835,7 @@
       "pipeline_tag": null,
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/yoniyoni12/whisper-small-amharic",
-      "downloads_monthly": 203,
+      "downloads_monthly": 198,
       "likes": 0,
       "last_updated": "2026-12-05T08:04:43.000Z",
       "tags": [
@@ -1844,7 +1844,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
+      "added_at": "2026-12-16T16:52:00.042Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -1857,14 +1857,14 @@
       "org": "yoniyoni12",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 203,
+      "dl": 198,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -17,
+      "growth": -19,
       "sparkline": {
         "points": [
           245,
@@ -1873,86 +1873,6 @@
           247,
           247,
           220,
-          203
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "BuzzASR/amharic",
-      "hf_internal_id": "6a9f9dbc9728269957ab1a8b",
-      "hf_sha": "3002b3f5c907d2283255c0226398513b812cca49",
-      "name": "amharic",
-      "type": "model",
-      "pipeline_tag": "automatic-speech-recognition",
-      "type_label": "ASR",
-      "hf_url": "https://huggingface.co/BuzzASR/amharic",
-      "downloads_monthly": 198,
-      "likes": 0,
-      "last_updated": "2026-09-22T01:50:50.000Z",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "whisper",
-        "automatic-speech-recognition",
-        "amharic",
-        "buzzasr",
-        "am",
-        "dataset:google/fleurs",
-        "arxiv:2609.09554",
-        "base_model:openai/whisper-large-v3",
-        "base_model:finetune:openai/whisper-large-v3",
-        "license:mit",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
-      "license": "mit",
-      "base_model": "openai/whisper-large-v3",
-      "eval_results": null,
-      "param_count": 1545548800,
-      "training_datasets": [
-        "google/fleurs"
-      ],
-      "confirmed_languages": [
-        "am"
-      ],
-      "file_count": 12,
-      "wer_score": null,
-      "_type": "model",
-      "org": "BuzzASR",
-      "badge": "ASR",
-      "bc": "b-asr",
-      "dl": 198,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": 26,
-      "sparkline": {
-        "points": [
-          157,
-          159,
-          179,
-          179,
-          178,
-          179,
           198
         ],
         "timestamps": [
@@ -1980,7 +1900,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/rasyosef/gpt2-medium-amharic-28k-512",
-      "downloads_monthly": 190,
+      "downloads_monthly": 186,
       "likes": 0,
       "last_updated": "2024-10-04T03:12:46.000Z",
       "tags": [
@@ -1995,7 +1915,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
+      "added_at": "2026-12-16T16:52:00.042Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -2010,14 +1930,14 @@
       "org": "rasyosef",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 190,
+      "dl": 186,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -14,
+      "growth": -16,
       "sparkline": {
         "points": [
           222,
@@ -2026,7 +1946,7 @@
           199,
           193,
           190,
-          190
+          186
         ],
         "timestamps": [
           "2026-12-09",
@@ -2053,7 +1973,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/rasyosef/gpt2-mini-amharic-28k",
-      "downloads_monthly": 190,
+      "downloads_monthly": 185,
       "likes": 1,
       "last_updated": "2024-08-02T23:22:07.000Z",
       "tags": [
@@ -2067,7 +1987,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
+      "added_at": "2026-12-16T16:52:00.042Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -2080,14 +2000,14 @@
       "org": "rasyosef",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 190,
+      "dl": 185,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -16,
+      "growth": -18,
       "sparkline": {
         "points": [
           225,
@@ -2096,7 +2016,87 @@
           198,
           194,
           194,
-          190
+          185
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "BuzzASR/amharic",
+      "hf_internal_id": "6a9f9dbc9728269957ab1a8b",
+      "hf_sha": "3002b3f5c907d2283255c0226398513b812cca49",
+      "name": "amharic",
+      "type": "model",
+      "pipeline_tag": "automatic-speech-recognition",
+      "type_label": "ASR",
+      "hf_url": "https://huggingface.co/BuzzASR/amharic",
+      "downloads_monthly": 185,
+      "likes": 0,
+      "last_updated": "2026-09-22T01:50:50.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "whisper",
+        "automatic-speech-recognition",
+        "amharic",
+        "buzzasr",
+        "am",
+        "dataset:google/fleurs",
+        "arxiv:2609.09554",
+        "base_model:openai/whisper-large-v3",
+        "base_model:finetune:openai/whisper-large-v3",
+        "license:mit",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:00.042Z",
+      "license": "mit",
+      "base_model": "openai/whisper-large-v3",
+      "eval_results": null,
+      "param_count": 1545548800,
+      "training_datasets": [
+        "google/fleurs"
+      ],
+      "confirmed_languages": [
+        "am"
+      ],
+      "file_count": 12,
+      "wer_score": null,
+      "_type": "model",
+      "org": "BuzzASR",
+      "badge": "ASR",
+      "bc": "b-asr",
+      "dl": 185,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": 18,
+      "sparkline": {
+        "points": [
+          157,
+          159,
+          179,
+          179,
+          178,
+          179,
+          185
         ],
         "timestamps": [
           "2026-12-09",
@@ -2123,7 +2123,7 @@
       "pipeline_tag": "fill-mask",
       "type_label": "Masked LM",
       "hf_url": "https://huggingface.co/Davlan/xlm-roberta-large-finetuned-amharic",
-      "downloads_monthly": 187,
+      "downloads_monthly": 184,
       "likes": 0,
       "last_updated": "2022-08-25T22:21:56.000Z",
       "tags": [
@@ -2137,7 +2137,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
+      "added_at": "2026-12-16T16:52:00.042Z",
       "license": "mit",
       "base_model": null,
       "eval_results": [],
@@ -2150,7 +2150,7 @@
       "org": "Davlan",
       "badge": "Masked LM",
       "bc": "b-default",
-      "dl": 187,
+      "dl": 184,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -2166,7 +2166,7 @@
           189,
           191,
           193,
-          187
+          184
         ],
         "timestamps": [
           "2026-12-09",
@@ -2193,7 +2193,7 @@
       "pipeline_tag": "text-to-speech",
       "type_label": "TTS",
       "hf_url": "https://huggingface.co/gabar-tech/cosyvoice2-amharic",
-      "downloads_monthly": 179,
+      "downloads_monthly": 181,
       "likes": 0,
       "last_updated": "2026-08-23T23:10:05.000Z",
       "tags": [
@@ -2211,7 +2211,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
+      "added_at": "2026-12-16T16:52:00.042Z",
       "license": "cc-by-sa-4.0",
       "base_model": "FunAudioLLM/CosyVoice2-0.5B",
       "eval_results": null,
@@ -2229,7 +2229,7 @@
       "org": "gabar-tech",
       "badge": "TTS",
       "bc": "b-asr",
-      "dl": 179,
+      "dl": 181,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -2243,7 +2243,7 @@
           132,
           135,
           133,
-          179
+          181
         ],
         "timestamps": [
           "2026-12-11",
@@ -2268,7 +2268,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/abdukuzi45/Qwen3.5-4B-Amharic-32k-StageA-Merged",
-      "downloads_monthly": 145,
+      "downloads_monthly": 141,
       "likes": 0,
       "last_updated": "2026-11-09T22:09:26.000Z",
       "tags": [
@@ -2292,7 +2292,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.860Z",
+      "added_at": "2026-12-16T16:52:00.043Z",
       "license": "apache-2.0",
       "base_model": "Qwen/Qwen3.5-4B-Base",
       "eval_results": null,
@@ -2308,14 +2308,14 @@
       "org": "abdukuzi45",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 145,
+      "dl": 141,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -66,
+      "growth": -67,
       "sparkline": {
         "points": [
           431,
@@ -2324,240 +2324,7 @@
           160,
           159,
           154,
-          145
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "rasyosef/roberta-medium-amharic",
-      "hf_internal_id": "677c429e80cf13a35075ef1a",
-      "hf_sha": "9d02d0281e64d6ca31bd06d322e14b0b7e60375b",
-      "name": "roberta-medium-amharic",
-      "type": "model",
-      "pipeline_tag": "fill-mask",
-      "type_label": "Masked LM",
-      "hf_url": "https://huggingface.co/rasyosef/roberta-medium-amharic",
-      "downloads_monthly": 142,
-      "likes": 1,
-      "last_updated": "2025-01-11T13:17:50.000Z",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "xlm-roberta",
-        "fill-mask",
-        "am",
-        "dataset:oscar",
-        "dataset:mc4",
-        "dataset:rasyosef/amharic-sentences-corpus",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:53.861Z",
-      "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": 42162432,
-      "training_datasets": [
-        "oscar",
-        "mc4",
-        "rasyosef/amharic-sentences-corpus"
-      ],
-      "confirmed_languages": [
-        "am"
-      ],
-      "file_count": 7,
-      "wer_score": null,
-      "_type": "model",
-      "org": "rasyosef",
-      "badge": "Masked LM",
-      "bc": "b-default",
-      "dl": 142,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": -17,
-      "sparkline": {
-        "points": [
-          171,
-          167,
-          165,
-          161,
-          160,
-          163,
-          142
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "israel/AmharicRoBERTa",
-      "hf_internal_id": "634e8f72a51d5df8c2db7ed9",
-      "hf_sha": "00692edb3619168e324cd49db01f2789ab49cf4a",
-      "name": "AmharicRoBERTa",
-      "type": "model",
-      "pipeline_tag": "fill-mask",
-      "type_label": "Masked LM",
-      "hf_url": "https://huggingface.co/israel/AmharicRoBERTa",
-      "downloads_monthly": 134,
-      "likes": 0,
-      "last_updated": "2022-10-22T12:54:32.000Z",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "roberta",
-        "fill-mask",
-        "Amharic",
-        "masked language model",
-        "language model",
-        "Ethiopia",
-        "amh",
-        "license:cc-by-4.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:53.861Z",
-      "license": "cc-by-4.0",
-      "base_model": null,
-      "eval_results": null,
-      "param_count": null,
-      "training_datasets": [],
-      "confirmed_languages": [
-        "amh"
-      ],
-      "file_count": 9,
-      "wer_score": null,
-      "_type": "model",
-      "org": "israel",
-      "badge": "Masked LM",
-      "bc": "b-default",
-      "dl": 134,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": -42,
-      "sparkline": {
-        "points": [
-          232,
-          148,
-          140,
-          137,
-          134,
-          146,
-          134
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "Abittee/amharic-speech-to-text-efa-v1",
-      "hf_internal_id": "6afb8ce6618008ef6bceb38a",
-      "hf_sha": "50a22fdc6d3c0d102504bdd65cac3497c432cc25",
-      "name": "amharic-speech-to-text-efa-v1",
-      "type": "model",
-      "pipeline_tag": "automatic-speech-recognition",
-      "type_label": "ASR",
-      "hf_url": "https://huggingface.co/Abittee/amharic-speech-to-text-efa-v1",
-      "downloads_monthly": 130,
-      "likes": 0,
-      "last_updated": "2026-11-18T21:12:44.000Z",
-      "tags": [
-        "safetensors",
-        "wav2vec2-bert",
-        "automatic-speech-recognition",
-        "amharic",
-        "ctc",
-        "am",
-        "dataset:google/WaxalNLP",
-        "dataset:google/fleurs",
-        "base_model:facebook/w2v-bert-2.0",
-        "base_model:finetune:facebook/w2v-bert-2.0",
-        "license:cc-by-sa-4.0",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:53.861Z",
-      "license": "cc-by-sa-4.0",
-      "base_model": "facebook/w2v-bert-2.0",
-      "eval_results": null,
-      "param_count": 605971551,
-      "training_datasets": [
-        "google/WaxalNLP",
-        "google/fleurs"
-      ],
-      "confirmed_languages": [
-        "am"
-      ],
-      "file_count": 10,
-      "wer_score": null,
-      "_type": "model",
-      "org": "Abittee",
-      "badge": "ASR",
-      "bc": "b-asr",
-      "dl": 130,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": 7,
-      "sparkline": {
-        "points": [
-          121,
-          122,
-          124,
-          126,
-          127,
-          130,
-          130
+          141
         ],
         "timestamps": [
           "2026-12-09",
@@ -2584,14 +2351,14 @@
       "pipeline_tag": null,
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/daswer123/whisper-small-amharic-ct2",
-      "downloads_monthly": 127,
+      "downloads_monthly": 139,
       "likes": 0,
       "last_updated": "2025-02-20T10:33:05.000Z",
       "tags": [
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.861Z",
+      "added_at": "2026-12-16T16:52:00.043Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -2604,23 +2371,256 @@
       "org": "daswer123",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 127,
+      "dl": 139,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 10,
+      "growth": 21,
       "sparkline": {
         "points": [
           115,
           122,
           124,
-          127
+          139
         ],
         "timestamps": [
           "2026-12-09",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "rasyosef/roberta-medium-amharic",
+      "hf_internal_id": "677c429e80cf13a35075ef1a",
+      "hf_sha": "9d02d0281e64d6ca31bd06d322e14b0b7e60375b",
+      "name": "roberta-medium-amharic",
+      "type": "model",
+      "pipeline_tag": "fill-mask",
+      "type_label": "Masked LM",
+      "hf_url": "https://huggingface.co/rasyosef/roberta-medium-amharic",
+      "downloads_monthly": 138,
+      "likes": 1,
+      "last_updated": "2025-01-11T13:17:50.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "xlm-roberta",
+        "fill-mask",
+        "am",
+        "dataset:oscar",
+        "dataset:mc4",
+        "dataset:rasyosef/amharic-sentences-corpus",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:00.043Z",
+      "license": null,
+      "base_model": null,
+      "eval_results": null,
+      "param_count": 42162432,
+      "training_datasets": [
+        "oscar",
+        "mc4",
+        "rasyosef/amharic-sentences-corpus"
+      ],
+      "confirmed_languages": [
+        "am"
+      ],
+      "file_count": 7,
+      "wer_score": null,
+      "_type": "model",
+      "org": "rasyosef",
+      "badge": "Masked LM",
+      "bc": "b-default",
+      "dl": 138,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": -19,
+      "sparkline": {
+        "points": [
+          171,
+          167,
+          165,
+          161,
+          160,
+          163,
+          138
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "israel/AmharicRoBERTa",
+      "hf_internal_id": "634e8f72a51d5df8c2db7ed9",
+      "hf_sha": "00692edb3619168e324cd49db01f2789ab49cf4a",
+      "name": "AmharicRoBERTa",
+      "type": "model",
+      "pipeline_tag": "fill-mask",
+      "type_label": "Masked LM",
+      "hf_url": "https://huggingface.co/israel/AmharicRoBERTa",
+      "downloads_monthly": 132,
+      "likes": 0,
+      "last_updated": "2022-10-22T12:54:32.000Z",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "roberta",
+        "fill-mask",
+        "Amharic",
+        "masked language model",
+        "language model",
+        "Ethiopia",
+        "amh",
+        "license:cc-by-4.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:00.043Z",
+      "license": "cc-by-4.0",
+      "base_model": null,
+      "eval_results": null,
+      "param_count": null,
+      "training_datasets": [],
+      "confirmed_languages": [
+        "amh"
+      ],
+      "file_count": 9,
+      "wer_score": null,
+      "_type": "model",
+      "org": "israel",
+      "badge": "Masked LM",
+      "bc": "b-default",
+      "dl": 132,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": -43,
+      "sparkline": {
+        "points": [
+          232,
+          148,
+          140,
+          137,
+          134,
+          146,
+          132
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "Abittee/amharic-speech-to-text-efa-v1",
+      "hf_internal_id": "6afb8ce6618008ef6bceb38a",
+      "hf_sha": "50a22fdc6d3c0d102504bdd65cac3497c432cc25",
+      "name": "amharic-speech-to-text-efa-v1",
+      "type": "model",
+      "pipeline_tag": "automatic-speech-recognition",
+      "type_label": "ASR",
+      "hf_url": "https://huggingface.co/Abittee/amharic-speech-to-text-efa-v1",
+      "downloads_monthly": 132,
+      "likes": 0,
+      "last_updated": "2026-11-18T21:12:44.000Z",
+      "tags": [
+        "safetensors",
+        "wav2vec2-bert",
+        "automatic-speech-recognition",
+        "amharic",
+        "ctc",
+        "am",
+        "dataset:google/WaxalNLP",
+        "dataset:google/fleurs",
+        "base_model:facebook/w2v-bert-2.0",
+        "base_model:finetune:facebook/w2v-bert-2.0",
+        "license:cc-by-sa-4.0",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:00.043Z",
+      "license": "cc-by-sa-4.0",
+      "base_model": "facebook/w2v-bert-2.0",
+      "eval_results": null,
+      "param_count": 605971551,
+      "training_datasets": [
+        "google/WaxalNLP",
+        "google/fleurs"
+      ],
+      "confirmed_languages": [
+        "am"
+      ],
+      "file_count": 10,
+      "wer_score": null,
+      "_type": "model",
+      "org": "Abittee",
+      "badge": "ASR",
+      "bc": "b-asr",
+      "dl": 132,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": 9,
+      "sparkline": {
+        "points": [
+          121,
+          122,
+          124,
+          126,
+          127,
+          130,
+          132
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
           "2026-12-13",
           "2026-12-15",
           "2026-12-16"
@@ -2641,7 +2641,7 @@
       "pipeline_tag": "fill-mask",
       "type_label": "Masked LM",
       "hf_url": "https://huggingface.co/rasyosef/bert-mini-amharic-16k",
-      "downloads_monthly": 123,
+      "downloads_monthly": 124,
       "likes": 0,
       "last_updated": "2024-05-09T14:39:12.000Z",
       "tags": [
@@ -2656,7 +2656,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.861Z",
+      "added_at": "2026-12-16T16:52:00.044Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -2674,14 +2674,14 @@
       "org": "rasyosef",
       "badge": "Masked LM",
       "bc": "b-default",
-      "dl": 123,
+      "dl": 124,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 6,
+      "growth": 7,
       "sparkline": {
         "points": [
           116,
@@ -2690,7 +2690,7 @@
           121,
           122,
           123,
-          123
+          124
         ],
         "timestamps": [
           "2026-12-09",
@@ -2736,7 +2736,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.861Z",
+      "added_at": "2026-12-16T16:52:00.044Z",
       "license": "apache-2.0",
       "base_model": "facebook/wav2vec2-large-xlsr-53",
       "eval_results": [
@@ -2810,7 +2810,7 @@
       "pipeline_tag": "text-classification",
       "type_label": "Classification",
       "hf_url": "https://huggingface.co/uhhlt/amharic-hate-speech",
-      "downloads_monthly": 115,
+      "downloads_monthly": 112,
       "likes": 0,
       "last_updated": "2024-07-20T02:31:33.000Z",
       "tags": [
@@ -2827,7 +2827,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:53.861Z",
+      "added_at": "2026-12-16T16:52:00.044Z",
       "license": "mit",
       "base_model": "uhhlt/am-roberta",
       "eval_results": [],
@@ -2840,14 +2840,14 @@
       "org": "uhhlt",
       "badge": "Classification",
       "bc": "b-default",
-      "dl": 115,
+      "dl": 112,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -15,
+      "growth": -17,
       "sparkline": {
         "points": [
           135,
@@ -2856,7 +2856,7 @@
           136,
           122,
           115,
-          115
+          112
         ],
         "timestamps": [
           "2026-12-09",
@@ -2875,191 +2875,6 @@
       }
     },
     {
-      "id": "dice-research/amharic-property-retriever-afro-xlmr-base",
-      "hf_internal_id": "69b1a5701ae40a7dca7b0162",
-      "hf_sha": "ae4cafc891c8f3fba64b67443568df99548e6187",
-      "name": "amharic-property-retriever-afro-xlmr-base",
-      "type": "model",
-      "pipeline_tag": "sentence-similarity",
-      "type_label": "Embeddings",
-      "hf_url": "https://huggingface.co/dice-research/amharic-property-retriever-afro-xlmr-base",
-      "downloads_monthly": 112,
-      "likes": 0,
-      "last_updated": "2026-03-12T17:35:44.000Z",
-      "tags": [
-        "sentence-transformers",
-        "safetensors",
-        "xlm-roberta",
-        "sentence-similarity",
-        "feature-extraction",
-        "dense",
-        "generated_from_trainer",
-        "dataset_size:1224",
-        "loss:MultipleNegativesRankingLoss",
-        "am",
-        "dataset:dice-research/amharic-property-mapping",
-        "base_model:Davlan/afro-xlmr-large-76L",
-        "base_model:finetune:Davlan/afro-xlmr-large-76L",
-        "license:mit",
-        "model-index",
-        "text-embeddings-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:53.861Z",
-      "license": "mit",
-      "base_model": "Davlan/afro-xlmr-large-76L",
-      "eval_results": [
-        {
-          "task": {
-            "type": "information-retrieval",
-            "name": "Information Retrieval"
-          },
-          "dataset": {
-            "name": "dev ir",
-            "type": "dev-ir"
-          },
-          "metrics": [
-            {
-              "type": "cosine_accuracy@1",
-              "value": 0.6827956989247311,
-              "name": "Cosine Accuracy@1",
-              "verified": false
-            },
-            {
-              "type": "cosine_accuracy@3",
-              "value": 0.8387096774193549,
-              "name": "Cosine Accuracy@3",
-              "verified": false
-            },
-            {
-              "type": "cosine_accuracy@5",
-              "value": 0.8978494623655914,
-              "name": "Cosine Accuracy@5",
-              "verified": false
-            },
-            {
-              "type": "cosine_accuracy@10",
-              "value": 0.9354838709677419,
-              "name": "Cosine Accuracy@10",
-              "verified": false
-            },
-            {
-              "type": "cosine_precision@1",
-              "value": 0.6827956989247311,
-              "name": "Cosine Precision@1",
-              "verified": false
-            },
-            {
-              "type": "cosine_precision@3",
-              "value": 0.27956989247311825,
-              "name": "Cosine Precision@3",
-              "verified": false
-            },
-            {
-              "type": "cosine_precision@5",
-              "value": 0.17956989247311822,
-              "name": "Cosine Precision@5",
-              "verified": false
-            },
-            {
-              "type": "cosine_precision@10",
-              "value": 0.09354838709677418,
-              "name": "Cosine Precision@10",
-              "verified": false
-            },
-            {
-              "type": "cosine_recall@1",
-              "value": 0.6827956989247311,
-              "name": "Cosine Recall@1",
-              "verified": false
-            },
-            {
-              "type": "cosine_recall@3",
-              "value": 0.8387096774193549,
-              "name": "Cosine Recall@3",
-              "verified": false
-            },
-            {
-              "type": "cosine_recall@5",
-              "value": 0.8978494623655914,
-              "name": "Cosine Recall@5",
-              "verified": false
-            },
-            {
-              "type": "cosine_recall@10",
-              "value": 0.9354838709677419,
-              "name": "Cosine Recall@10",
-              "verified": false
-            },
-            {
-              "type": "cosine_ndcg@10",
-              "value": 0.8132853021748019,
-              "name": "Cosine Ndcg@10",
-              "verified": false
-            },
-            {
-              "type": "cosine_mrr@10",
-              "value": 0.7735940433521079,
-              "name": "Cosine Mrr@10",
-              "verified": false
-            },
-            {
-              "type": "cosine_map@100",
-              "value": 0.77608412824489,
-              "name": "Cosine Map@100",
-              "verified": false
-            }
-          ]
-        }
-      ],
-      "param_count": 559890432,
-      "training_datasets": [
-        "dice-research/amharic-property-mapping"
-      ],
-      "confirmed_languages": [
-        "am"
-      ],
-      "file_count": 18,
-      "wer_score": null,
-      "_type": "model",
-      "org": "dice-research",
-      "badge": "Embeddings",
-      "bc": "b-emb",
-      "dl": 112,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": -18,
-      "sparkline": {
-        "points": [
-          136,
-          128,
-          120,
-          121,
-          121,
-          112
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
       "id": "addisai/addis-scribe-oromo-streaming",
       "hf_internal_id": "6ae0d2e3321cf70fce64bb9a",
       "hf_sha": "75d604dfd2cd4e9b03665e017a9126112881cd4d",
@@ -3068,7 +2883,7 @@
       "pipeline_tag": "automatic-speech-recognition",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/addisai/addis-scribe-oromo-streaming",
-      "downloads_monthly": 214,
+      "downloads_monthly": 216,
       "likes": 2,
       "last_updated": "2026-10-27T16:36:04.000Z",
       "tags": [
@@ -3088,7 +2903,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.660Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": "other",
       "base_model": "nvidia/nemotron-3.5-asr-streaming-0.6b",
       "eval_results": null,
@@ -3103,7 +2918,7 @@
       "org": "addisai",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 214,
+      "dl": 216,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -3119,7 +2934,7 @@
           210,
           211,
           213,
-          214
+          216
         ],
         "timestamps": [
           "2026-12-09",
@@ -3165,7 +2980,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.660Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": "cc-by-4.0",
       "base_model": "facebook/w2v-bert-2.0",
       "eval_results": null,
@@ -3245,7 +3060,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.660Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": "mit",
       "base_model": "openai/whisper-large-v3",
       "eval_results": null,
@@ -3315,7 +3130,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.660Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": "apache-2.0",
       "base_model": null,
       "eval_results": null,
@@ -3371,7 +3186,7 @@
       "pipeline_tag": "text-to-speech",
       "type_label": "TTS",
       "hf_url": "https://huggingface.co/multilingual-tts/VITS-OpenBible-Oromo",
-      "downloads_monthly": 44,
+      "downloads_monthly": 42,
       "likes": 0,
       "last_updated": "2026-05-20T01:34:20.000Z",
       "tags": [
@@ -3388,7 +3203,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.660Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": "cc-by-sa-4.0",
       "base_model": null,
       "eval_results": null,
@@ -3405,7 +3220,7 @@
       "org": "multilingual-tts",
       "badge": "TTS",
       "bc": "b-asr",
-      "dl": 44,
+      "dl": 42,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -3421,7 +3236,7 @@
           47,
           46,
           46,
-          44
+          42
         ],
         "timestamps": [
           "2026-12-09",
@@ -3448,7 +3263,7 @@
       "pipeline_tag": "text-to-audio",
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/froabera/speecht5_afan_oromo_walloo_raayyaa",
-      "downloads_monthly": 39,
+      "downloads_monthly": 40,
       "likes": 0,
       "last_updated": "2026-12-11T08:01:41.000Z",
       "tags": [
@@ -3461,7 +3276,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.660Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -3474,7 +3289,7 @@
       "org": "froabera",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 39,
+      "dl": 40,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -3487,7 +3302,7 @@
           34,
           36,
           38,
-          39
+          40
         ],
         "timestamps": [
           "2026-12-12",
@@ -3511,7 +3326,7 @@
       "pipeline_tag": "text-to-audio",
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/froabera/speecht5_afan_oromo_harargee",
-      "downloads_monthly": 37,
+      "downloads_monthly": 38,
       "likes": 0,
       "last_updated": "2026-12-11T07:33:41.000Z",
       "tags": [
@@ -3524,7 +3339,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.660Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -3537,7 +3352,7 @@
       "org": "froabera",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 37,
+      "dl": 38,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -3550,7 +3365,7 @@
           32,
           34,
           35,
-          37
+          38
         ],
         "timestamps": [
           "2026-12-12",
@@ -3588,7 +3403,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.660Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -3644,7 +3459,7 @@
       "pipeline_tag": "text-to-audio",
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/froabera/speecht5_afan_oromo_tulama",
-      "downloads_monthly": 34,
+      "downloads_monthly": 35,
       "likes": 0,
       "last_updated": "2026-12-10T06:29:57.000Z",
       "tags": [
@@ -3657,7 +3472,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -3670,7 +3485,7 @@
       "org": "froabera",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 34,
+      "dl": 35,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -3685,7 +3500,7 @@
           31,
           32,
           34,
-          34
+          35
         ],
         "timestamps": [
           "2026-12-10",
@@ -3711,7 +3526,7 @@
       "pipeline_tag": "text-to-audio",
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/froabera/speecht5_afan_oromo_arsii_baalee",
-      "downloads_monthly": 34,
+      "downloads_monthly": 35,
       "likes": 0,
       "last_updated": "2026-12-10T08:34:03.000Z",
       "tags": [
@@ -3724,7 +3539,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.646Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -3737,7 +3552,7 @@
       "org": "froabera",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 34,
+      "dl": 35,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -3751,7 +3566,7 @@
           30,
           31,
           34,
-          34
+          35
         ],
         "timestamps": [
           "2026-12-11",
@@ -3776,7 +3591,7 @@
       "pipeline_tag": "text-to-audio",
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/froabera/speecht5_afan_oromo_maccaa",
-      "downloads_monthly": 34,
+      "downloads_monthly": 35,
       "likes": 0,
       "last_updated": "2026-12-10T12:12:13.000Z",
       "tags": [
@@ -3789,7 +3604,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.647Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -3802,7 +3617,7 @@
       "org": "froabera",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 34,
+      "dl": 35,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -3816,7 +3631,7 @@
           29,
           30,
           34,
-          34
+          35
         ],
         "timestamps": [
           "2026-12-11",
@@ -3841,7 +3656,7 @@
       "pipeline_tag": "text-to-audio",
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/froabera/speecht5_afan_oromo_gujii_booranaa",
-      "downloads_monthly": 32,
+      "downloads_monthly": 33,
       "likes": 0,
       "last_updated": "2026-12-10T07:50:48.000Z",
       "tags": [
@@ -3854,7 +3669,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.647Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -3867,7 +3682,7 @@
       "org": "froabera",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 32,
+      "dl": 33,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -3882,7 +3697,7 @@
           30,
           31,
           32,
-          32
+          33
         ],
         "timestamps": [
           "2026-12-10",
@@ -3908,7 +3723,7 @@
       "pipeline_tag": "text-to-speech",
       "type_label": "TTS",
       "hf_url": "https://huggingface.co/multilingual-tts/F5-TTS-OpenBible-Oromo",
-      "downloads_monthly": 31,
+      "downloads_monthly": 32,
       "likes": 1,
       "last_updated": "2026-05-19T20:55:06.000Z",
       "tags": [
@@ -3925,7 +3740,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.647Z",
       "license": "cc-by-sa-4.0",
       "base_model": "SWivid/F5-TTS",
       "eval_results": null,
@@ -3942,7 +3757,7 @@
       "org": "multilingual-tts",
       "badge": "TTS",
       "bc": "b-asr",
-      "dl": 31,
+      "dl": 32,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -3958,7 +3773,7 @@
           53,
           53,
           53,
-          31
+          32
         ],
         "timestamps": [
           "2026-12-09",
@@ -3985,14 +3800,14 @@
       "pipeline_tag": null,
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/HailuKD/oromo-xtts-release",
-      "downloads_monthly": 30,
+      "downloads_monthly": 32,
       "likes": 1,
       "last_updated": "2026-11-20T20:03:12.000Z",
       "tags": [
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.647Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -4005,7 +3820,7 @@
       "org": "HailuKD",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 30,
+      "dl": 32,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -4021,7 +3836,7 @@
           29,
           30,
           30,
-          30
+          32
         ],
         "timestamps": [
           "2026-12-09",
@@ -4040,6 +3855,66 @@
       }
     },
     {
+      "id": "snapwre/hohe-asr-afaan-oromo",
+      "hf_internal_id": "6b214a157fa308137b45d446",
+      "hf_sha": "76d49799fb2ee6e42c1334d9396da8be486574c9",
+      "name": "hohe-asr-afaan-oromo",
+      "type": "model",
+      "pipeline_tag": "automatic-speech-recognition",
+      "type_label": "ASR",
+      "hf_url": "https://huggingface.co/snapwre/hohe-asr-afaan-oromo",
+      "downloads_monthly": 31,
+      "likes": 1,
+      "last_updated": "2026-12-15T14:17:03.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "wav2vec2-bert",
+        "automatic-speech-recognition",
+        "afaan-oromoo",
+        "oromo",
+        "ethiopia",
+        "speech-recognition",
+        "ctc",
+        "om",
+        "base_model:badrex/Ethio-ASR-multilingual-600M",
+        "base_model:finetune:badrex/Ethio-ASR-multilingual-600M",
+        "license:cc-by-4.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:00.647Z",
+      "license": "cc-by-4.0",
+      "base_model": "badrex/Ethio-ASR-multilingual-600M",
+      "eval_results": null,
+      "param_count": 606104800,
+      "training_datasets": [],
+      "confirmed_languages": [
+        "om"
+      ],
+      "file_count": 14,
+      "wer_score": null,
+      "_type": "model",
+      "org": "snapwre",
+      "badge": "ASR",
+      "bc": "b-asr",
+      "dl": 31,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": null,
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
       "id": "froabera/speecht5_afan_oromo_final_done",
       "hf_internal_id": "6ad2b96579bd246cc1408c8a",
       "hf_sha": "45e7502e910b517e7ab4e3cd23aeb71b94977246",
@@ -4048,7 +3923,7 @@
       "pipeline_tag": "text-to-audio",
       "type_label": "NLP",
       "hf_url": "https://huggingface.co/froabera/speecht5_afan_oromo_final_done",
-      "downloads_monthly": 20,
+      "downloads_monthly": 21,
       "likes": 0,
       "last_updated": "2026-10-16T23:55:39.000Z",
       "tags": [
@@ -4061,7 +3936,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.647Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -4074,7 +3949,7 @@
       "org": "froabera",
       "badge": "Model",
       "bc": "b-default",
-      "dl": 20,
+      "dl": 21,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -4090,7 +3965,7 @@
           20,
           20,
           20,
-          20
+          21
         ],
         "timestamps": [
           "2026-12-09",
@@ -4136,7 +4011,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.647Z",
       "license": "apache-2.0",
       "base_model": "kkenna/afaan-oromo-qwen-0.5b-sft",
       "eval_results": null,
@@ -4194,7 +4069,7 @@
       "pipeline_tag": null,
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/DarliAI/kissi-w2v-bert-2.0-oromo",
-      "downloads_monthly": 10,
+      "downloads_monthly": 9,
       "likes": 0,
       "last_updated": "2025-06-17T17:05:33.000Z",
       "tags": [
@@ -4208,7 +4083,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.647Z",
       "license": null,
       "base_model": "facebook/w2v-bert-2.0",
       "eval_results": null,
@@ -4223,7 +4098,7 @@
       "org": "DarliAI",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 10,
+      "dl": 9,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -4239,7 +4114,7 @@
           10,
           10,
           10,
-          10
+          9
         ],
         "timestamps": [
           "2026-12-09",
@@ -4266,7 +4141,7 @@
       "pipeline_tag": "token-classification",
       "type_label": "NER",
       "hf_url": "https://huggingface.co/Elu-dan/afri-berta-large-NER-Afan-oromo",
-      "downloads_monthly": 9,
+      "downloads_monthly": 8,
       "likes": 0,
       "last_updated": "2025-06-21T20:32:31.000Z",
       "tags": [
@@ -4282,7 +4157,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.661Z",
+      "added_at": "2026-12-16T16:52:00.647Z",
       "license": "mit",
       "base_model": "castorini/afriberta_large",
       "eval_results": [],
@@ -4295,7 +4170,7 @@
       "org": "Elu-dan",
       "badge": "NER",
       "bc": "b-ner",
-      "dl": 9,
+      "dl": 8,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -4311,7 +4186,7 @@
           7,
           7,
           8,
-          9
+          8
         ],
         "timestamps": [
           "2026-12-09",
@@ -4351,7 +4226,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.662Z",
+      "added_at": "2026-12-16T16:52:00.647Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -4420,7 +4295,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.662Z",
+      "added_at": "2026-12-16T16:52:00.648Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -4492,7 +4367,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.662Z",
+      "added_at": "2026-12-16T16:52:00.648Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -4544,75 +4419,6 @@
       }
     },
     {
-      "id": "froabera/speecht5_afan_oromo14",
-      "hf_internal_id": "6ac7e666e6452dc776d7fba8",
-      "hf_sha": "63e26e55c36ace90e52542183946ae27d04bf91f",
-      "name": "speecht5_afan_oromo14",
-      "type": "model",
-      "pipeline_tag": "text-to-audio",
-      "type_label": "NLP",
-      "hf_url": "https://huggingface.co/froabera/speecht5_afan_oromo14",
-      "downloads_monthly": 7,
-      "likes": 0,
-      "last_updated": "2026-10-08T18:52:33.000Z",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "speecht5",
-        "text-to-audio",
-        "arxiv:1910.09700",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:54.662Z",
-      "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": 144433890,
-      "training_datasets": [],
-      "confirmed_languages": [],
-      "file_count": 9,
-      "wer_score": null,
-      "_type": "model",
-      "org": "froabera",
-      "badge": "Model",
-      "bc": "b-default",
-      "dl": 7,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          9,
-          10,
-          9,
-          7,
-          7,
-          7,
-          7
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
       "id": "froabera/speecht5_afan_oromo15",
       "hf_internal_id": "6ac7edebd897dccd41d2f715",
       "hf_sha": "7c13816238c6db69866e7b67b4f80ea3c1c10b04",
@@ -4634,7 +4440,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.662Z",
+      "added_at": "2026-12-16T16:52:00.648Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -4703,7 +4509,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.662Z",
+      "added_at": "2026-12-16T16:52:00.648Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -4772,7 +4578,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.662Z",
+      "added_at": "2026-12-16T16:52:00.648Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -4820,6 +4626,75 @@
       }
     },
     {
+      "id": "froabera/speecht5_afan_oromo14",
+      "hf_internal_id": "6ac7e666e6452dc776d7fba8",
+      "hf_sha": "63e26e55c36ace90e52542183946ae27d04bf91f",
+      "name": "speecht5_afan_oromo14",
+      "type": "model",
+      "pipeline_tag": "text-to-audio",
+      "type_label": "NLP",
+      "hf_url": "https://huggingface.co/froabera/speecht5_afan_oromo14",
+      "downloads_monthly": 5,
+      "likes": 0,
+      "last_updated": "2026-10-08T18:52:33.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "speecht5",
+        "text-to-audio",
+        "arxiv:1910.09700",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:00.648Z",
+      "license": null,
+      "base_model": null,
+      "eval_results": null,
+      "param_count": 144433890,
+      "training_datasets": [],
+      "confirmed_languages": [],
+      "file_count": 9,
+      "wer_score": null,
+      "_type": "model",
+      "org": "froabera",
+      "badge": "Model",
+      "bc": "b-default",
+      "dl": 5,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          9,
+          10,
+          9,
+          7,
+          7,
+          7,
+          5
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
       "id": "froabera/speecht5_afan_oromo_final1",
       "hf_internal_id": "6acfb2057bb3b24952834525",
       "hf_sha": "de859de99e602891fa074ffcd12ff79888ff14eb",
@@ -4841,7 +4716,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -4911,7 +4786,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "cc-by-nc-4.0",
       "base_model": null,
       "eval_results": null,
@@ -4976,7 +4851,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -5041,7 +4916,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -5105,7 +4980,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -5164,7 +5039,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "other",
       "base_model": null,
       "eval_results": null,
@@ -5223,7 +5098,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "apache-2.0",
       "base_model": null,
       "eval_results": null,
@@ -5284,7 +5159,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -5345,7 +5220,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -5406,7 +5281,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -5476,7 +5351,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "mit",
       "base_model": null,
       "eval_results": [],
@@ -5540,7 +5415,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -5599,7 +5474,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "apache-2.0",
       "base_model": null,
       "eval_results": null,
@@ -5658,7 +5533,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "apache-2.0",
       "base_model": null,
       "eval_results": null,
@@ -5717,7 +5592,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "apache-2.0",
       "base_model": null,
       "eval_results": null,
@@ -5784,7 +5659,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "cc-by-sa-4.0",
       "base_model": null,
       "eval_results": null,
@@ -5846,7 +5721,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -5904,7 +5779,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -5962,7 +5837,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -6024,7 +5899,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -6096,7 +5971,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
+      "added_at": "2026-12-16T16:52:00.649Z",
       "license": "cc-by-sa-4.0",
       "base_model": "ResembleAI/chatterbox",
       "eval_results": null,
@@ -6143,64 +6018,6 @@
       }
     },
     {
-      "id": "pulseprdigital/oromo-xtts-data",
-      "hf_internal_id": "6aa57d39465939c193fee8c0",
-      "hf_sha": "34cea8b0cbe87506e4a004c6c4dede43b3b94c3e",
-      "name": "oromo-xtts-data",
-      "type": "model",
-      "pipeline_tag": null,
-      "type_label": "NLP",
-      "hf_url": "https://huggingface.co/pulseprdigital/oromo-xtts-data",
-      "downloads_monthly": 0,
-      "likes": 0,
-      "last_updated": "2026-11-21T21:26:59.000Z",
-      "tags": [
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:54.663Z",
-      "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": null,
-      "training_datasets": [],
-      "confirmed_languages": [],
-      "file_count": 4,
-      "wer_score": null,
-      "_type": "model",
-      "org": "pulseprdigital",
-      "badge": "Model",
-      "bc": "b-default",
-      "dl": 0,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          0
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      }
-    },
-    {
       "id": "badrex/Ethio-ASR-tigrinya",
       "hf_internal_id": "69c2bcb765cdc3c19670c094",
       "hf_sha": "16b0de6027bc5b3764e10ea576bc9698cf1844a1",
@@ -6209,7 +6026,7 @@
       "pipeline_tag": "automatic-speech-recognition",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/badrex/Ethio-ASR-tigrinya",
-      "downloads_monthly": 601,
+      "downloads_monthly": 615,
       "likes": 1,
       "last_updated": "2026-04-04T01:12:09.000Z",
       "tags": [
@@ -6228,7 +6045,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.468Z",
+      "added_at": "2026-12-16T16:52:01.231Z",
       "license": "cc-by-4.0",
       "base_model": "facebook/w2v-bert-2.0",
       "eval_results": null,
@@ -6245,14 +6062,14 @@
       "org": "badrex",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 601,
+      "dl": 615,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 23,
+      "growth": 26,
       "sparkline": {
         "points": [
           488,
@@ -6261,7 +6078,7 @@
           502,
           522,
           596,
-          601
+          615
         ],
         "timestamps": [
           "2026-12-09",
@@ -6314,7 +6131,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.468Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": "mit",
       "base_model": "microsoft/trocr-base-printed",
       "eval_results": [
@@ -6406,7 +6223,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/luel/gpt2-tigrinya-medium",
-      "downloads_monthly": 95,
+      "downloads_monthly": 93,
       "likes": 0,
       "last_updated": "2024-11-08T19:53:16.000Z",
       "tags": [
@@ -6423,7 +6240,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.468Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -6438,14 +6255,14 @@
       "org": "luel",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 95,
+      "dl": 93,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": -21,
+      "growth": -22,
       "sparkline": {
         "points": [
           120,
@@ -6454,7 +6271,7 @@
           99,
           98,
           102,
-          95
+          93
         ],
         "timestamps": [
           "2026-12-09",
@@ -6509,7 +6326,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": "mit",
       "base_model": "microsoft/trocr-base-handwritten",
       "eval_results": [
@@ -6620,7 +6437,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": "other",
       "base_model": "nvidia/nemotron-3.5-asr-streaming-0.6b",
       "eval_results": null,
@@ -6678,7 +6495,7 @@
       "pipeline_tag": "automatic-speech-recognition",
       "type_label": "ASR",
       "hf_url": "https://huggingface.co/Aregay01/whisper-small-tigrinya-merged",
-      "downloads_monthly": 32,
+      "downloads_monthly": 31,
       "likes": 0,
       "last_updated": "2026-02-19T16:19:10.000Z",
       "tags": [
@@ -6691,7 +6508,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -6704,7 +6521,7 @@
       "org": "Aregay01",
       "badge": "ASR",
       "bc": "b-asr",
-      "dl": 32,
+      "dl": 31,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -6720,81 +6537,7 @@
           30,
           30,
           32,
-          32
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "luel/gpt2-tigrinya-small",
-      "hf_internal_id": "6720dcff92bb7ffc17421257",
-      "hf_sha": "895ff2549bea5dacb42b332f0d954ab6926ec827",
-      "name": "gpt2-tigrinya-small",
-      "type": "model",
-      "pipeline_tag": "text-generation",
-      "type_label": "LLM",
-      "hf_url": "https://huggingface.co/luel/gpt2-tigrinya-small",
-      "downloads_monthly": 29,
-      "likes": 0,
-      "last_updated": "2024-11-02T11:55:21.000Z",
-      "tags": [
-        "transformers",
-        "pytorch",
-        "safetensors",
-        "gpt2",
-        "text-generation",
-        "tigrinya",
-        "ti",
-        "text-generation-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
-      "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": 16840704,
-      "training_datasets": [],
-      "confirmed_languages": [
-        "ti"
-      ],
-      "file_count": 11,
-      "wer_score": null,
-      "_type": "model",
-      "org": "luel",
-      "badge": "LLM",
-      "bc": "b-llm",
-      "dl": 29,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          30,
-          29,
-          28,
-          28,
-          29,
-          29,
-          29
+          31
         ],
         "timestamps": [
           "2026-12-09",
@@ -6821,7 +6564,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/lamekyemane09/qwen3-4b-tigrinya-tokenizer",
-      "downloads_monthly": 29,
+      "downloads_monthly": 30,
       "likes": 0,
       "last_updated": "2026-06-30T09:57:18.000Z",
       "tags": [
@@ -6841,7 +6584,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": "apache-2.0",
       "base_model": "unsloth/Qwen3-4B",
       "eval_results": null,
@@ -6856,7 +6599,7 @@
       "org": "lamekyemane09",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 29,
+      "dl": 30,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -6872,7 +6615,81 @@
           33,
           31,
           31,
-          29
+          30
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "luel/gpt2-tigrinya-small",
+      "hf_internal_id": "6720dcff92bb7ffc17421257",
+      "hf_sha": "895ff2549bea5dacb42b332f0d954ab6926ec827",
+      "name": "gpt2-tigrinya-small",
+      "type": "model",
+      "pipeline_tag": "text-generation",
+      "type_label": "LLM",
+      "hf_url": "https://huggingface.co/luel/gpt2-tigrinya-small",
+      "downloads_monthly": 28,
+      "likes": 0,
+      "last_updated": "2024-11-02T11:55:21.000Z",
+      "tags": [
+        "transformers",
+        "pytorch",
+        "safetensors",
+        "gpt2",
+        "text-generation",
+        "tigrinya",
+        "ti",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:01.232Z",
+      "license": null,
+      "base_model": null,
+      "eval_results": null,
+      "param_count": 16840704,
+      "training_datasets": [],
+      "confirmed_languages": [
+        "ti"
+      ],
+      "file_count": 11,
+      "wer_score": null,
+      "_type": "model",
+      "org": "luel",
+      "badge": "LLM",
+      "bc": "b-llm",
+      "dl": 28,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          30,
+          29,
+          28,
+          28,
+          29,
+          29,
+          28
         ],
         "timestamps": [
           "2026-12-09",
@@ -6899,7 +6716,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/lamekyemane09/tigrinya-human-model",
-      "downloads_monthly": 18,
+      "downloads_monthly": 19,
       "likes": 0,
       "last_updated": "2026-06-15T05:24:29.000Z",
       "tags": [
@@ -6912,7 +6729,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": null,
       "base_model": null,
       "eval_results": [],
@@ -6925,7 +6742,7 @@
       "org": "lamekyemane09",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 18,
+      "dl": 19,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -6941,7 +6758,7 @@
           21,
           23,
           19,
-          18
+          19
         ],
         "timestamps": [
           "2026-12-09",
@@ -6987,7 +6804,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": "gemma",
       "base_model": "google/gemma-3-4b-pt",
       "eval_results": [
@@ -7084,7 +6901,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": "mit",
       "base_model": "gpt2",
       "eval_results": null,
@@ -7144,7 +6961,7 @@
       "pipeline_tag": null,
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/Samuael/ethiopic-sec2sec-tigrinya",
-      "downloads_monthly": 14,
+      "downloads_monthly": 13,
       "likes": 0,
       "last_updated": "2024-12-09T13:23:21.000Z",
       "tags": [
@@ -7161,7 +6978,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": null,
       "base_model": "Samuael/ethiopic-sec2sec-tigrinya",
       "eval_results": [],
@@ -7174,7 +6991,7 @@
       "org": "Samuael",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 14,
+      "dl": 13,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -7190,7 +7007,213 @@
           13,
           13,
           13,
-          14
+          13
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "Samuael/tigrinya-asr-characters",
+      "hf_internal_id": "675560b55baa5036fdc400f9",
+      "hf_sha": "c86ef279626407979636f26a9c31e0950a2d0657",
+      "name": "tigrinya-asr-characters",
+      "type": "model",
+      "pipeline_tag": "automatic-speech-recognition",
+      "type_label": "ASR",
+      "hf_url": "https://huggingface.co/Samuael/tigrinya-asr-characters",
+      "downloads_monthly": 13,
+      "likes": 2,
+      "last_updated": "2024-12-08T21:36:53.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "wav2vec2",
+        "automatic-speech-recognition",
+        "generated_from_trainer",
+        "dataset:alffa_amharic",
+        "base_model:Samuael/asr-amharic-phoneme-based-37-6",
+        "base_model:finetune:Samuael/asr-amharic-phoneme-based-37-6",
+        "license:apache-2.0",
+        "model-index",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:01.232Z",
+      "license": "apache-2.0",
+      "base_model": "Samuael/asr-amharic-phoneme-based-37-6",
+      "eval_results": [
+        {
+          "task": {
+            "name": "Automatic Speech Recognition",
+            "type": "automatic-speech-recognition"
+          },
+          "dataset": {
+            "name": "alffa_amharic",
+            "type": "alffa_amharic",
+            "config": "clean",
+            "split": "None",
+            "args": "clean"
+          },
+          "metrics": [
+            {
+              "name": "Wer",
+              "type": "wer",
+              "value": 0.5721231766612642,
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "param_count": 315715470,
+      "training_datasets": [
+        "alffa_amharic"
+      ],
+      "confirmed_languages": [],
+      "file_count": 10,
+      "wer_score": "0.5721",
+      "_type": "model",
+      "org": "Samuael",
+      "badge": "ASR",
+      "bc": "b-asr",
+      "dl": 13,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          10,
+          11,
+          10,
+          8,
+          8,
+          8,
+          13
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "luel/gemma-3-4b-tigrinya-qa",
+      "hf_internal_id": "684d98143147b79c39462e1d",
+      "hf_sha": "3d04665974b10ca135318df791b9054943bdb67a",
+      "name": "gemma-3-4b-tigrinya-qa",
+      "type": "model",
+      "pipeline_tag": "text-generation",
+      "type_label": "LLM",
+      "hf_url": "https://huggingface.co/luel/gemma-3-4b-tigrinya-qa",
+      "downloads_monthly": 13,
+      "likes": 2,
+      "last_updated": "2025-06-14T15:50:26.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "gemma3_text",
+        "text-generation",
+        "tigrinya",
+        "gemma",
+        "qa",
+        "instruct",
+        "low-resource",
+        "conversational",
+        "ti",
+        "base_model:luel/gemma-3-4b-tigrinya",
+        "base_model:finetune:luel/gemma-3-4b-tigrinya",
+        "license:gemma",
+        "model-index",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:01.232Z",
+      "license": "gemma",
+      "base_model": "luel/gemma-3-4b-tigrinya",
+      "eval_results": [
+        {
+          "task": {
+            "name": "Question Answering",
+            "type": "question-answering"
+          },
+          "dataset": {
+            "name": "Tigrinya Q&A",
+            "type": "other",
+            "split": "validation (5%)"
+          },
+          "metrics": [
+            {
+              "name": "Perplexity",
+              "type": "perplexity",
+              "value": 2.79,
+              "verified": false
+            },
+            {
+              "name": "Eval Loss",
+              "type": "loss",
+              "value": 1.025,
+              "verified": false
+            }
+          ]
+        }
+      ],
+      "param_count": 3880263168,
+      "training_datasets": [],
+      "confirmed_languages": [
+        "ti"
+      ],
+      "file_count": 12,
+      "wer_score": null,
+      "_type": "model",
+      "org": "luel",
+      "badge": "LLM",
+      "bc": "b-llm",
+      "dl": 13,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          11,
+          12,
+          12,
+          11,
+          11,
+          11,
+          13
         ],
         "timestamps": [
           "2026-12-09",
@@ -7232,7 +7255,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": "apache-2.0",
       "base_model": "openai/whisper-small",
       "eval_results": [],
@@ -7303,7 +7326,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.232Z",
       "license": "apache-2.0",
       "base_model": "openai/whisper-small",
       "eval_results": [],
@@ -7374,7 +7397,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": "apache-2.0",
       "base_model": "openai/whisper-small",
       "eval_results": [],
@@ -7422,177 +7445,42 @@
       }
     },
     {
-      "id": "luel/gemma-3-4b-tigrinya-qa",
-      "hf_internal_id": "684d98143147b79c39462e1d",
-      "hf_sha": "3d04665974b10ca135318df791b9054943bdb67a",
-      "name": "gemma-3-4b-tigrinya-qa",
+      "id": "Hailay/fasttext-tigrinya",
+      "hf_internal_id": "685446e8f441516aadee0532",
+      "hf_sha": "c561505d3fe14f0e7952fc4e52c16bdf80d92fdf",
+      "name": "fasttext-tigrinya",
       "type": "model",
-      "pipeline_tag": "text-generation",
-      "type_label": "LLM",
-      "hf_url": "https://huggingface.co/luel/gemma-3-4b-tigrinya-qa",
-      "downloads_monthly": 11,
-      "likes": 2,
-      "last_updated": "2025-06-14T15:50:26.000Z",
+      "pipeline_tag": null,
+      "type_label": "NLP",
+      "hf_url": "https://huggingface.co/Hailay/fasttext-tigrinya",
+      "downloads_monthly": 10,
+      "likes": 0,
+      "last_updated": "2026-07-31T21:41:49.000Z",
       "tags": [
-        "transformers",
-        "safetensors",
-        "gemma3_text",
-        "text-generation",
+        "fasttext",
+        "word-embeddings",
         "tigrinya",
-        "gemma",
-        "qa",
-        "instruct",
         "low-resource",
-        "conversational",
         "ti",
-        "base_model:luel/gemma-3-4b-tigrinya",
-        "base_model:finetune:luel/gemma-3-4b-tigrinya",
-        "license:gemma",
-        "model-index",
-        "text-generation-inference",
-        "endpoints_compatible",
+        "license:apache-2.0",
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
-      "license": "gemma",
-      "base_model": "luel/gemma-3-4b-tigrinya",
-      "eval_results": [
-        {
-          "task": {
-            "name": "Question Answering",
-            "type": "question-answering"
-          },
-          "dataset": {
-            "name": "Tigrinya Q&A",
-            "type": "other",
-            "split": "validation (5%)"
-          },
-          "metrics": [
-            {
-              "name": "Perplexity",
-              "type": "perplexity",
-              "value": 2.79,
-              "verified": false
-            },
-            {
-              "name": "Eval Loss",
-              "type": "loss",
-              "value": 1.025,
-              "verified": false
-            }
-          ]
-        }
-      ],
-      "param_count": 3880263168,
+      "added_at": "2026-12-16T16:52:01.233Z",
+      "license": "apache-2.0",
+      "base_model": null,
+      "eval_results": null,
+      "param_count": null,
       "training_datasets": [],
       "confirmed_languages": [
         "ti"
       ],
-      "file_count": 12,
+      "file_count": 3,
       "wer_score": null,
       "_type": "model",
-      "org": "luel",
-      "badge": "LLM",
-      "bc": "b-llm",
-      "dl": 11,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          11,
-          12,
-          12,
-          11,
-          11,
-          11,
-          11
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "Samuael/tigrinya-asr-characters",
-      "hf_internal_id": "675560b55baa5036fdc400f9",
-      "hf_sha": "c86ef279626407979636f26a9c31e0950a2d0657",
-      "name": "tigrinya-asr-characters",
-      "type": "model",
-      "pipeline_tag": "automatic-speech-recognition",
-      "type_label": "ASR",
-      "hf_url": "https://huggingface.co/Samuael/tigrinya-asr-characters",
-      "downloads_monthly": 10,
-      "likes": 2,
-      "last_updated": "2024-12-08T21:36:53.000Z",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "wav2vec2",
-        "automatic-speech-recognition",
-        "generated_from_trainer",
-        "dataset:alffa_amharic",
-        "base_model:Samuael/asr-amharic-phoneme-based-37-6",
-        "base_model:finetune:Samuael/asr-amharic-phoneme-based-37-6",
-        "license:apache-2.0",
-        "model-index",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
-      "license": "apache-2.0",
-      "base_model": "Samuael/asr-amharic-phoneme-based-37-6",
-      "eval_results": [
-        {
-          "task": {
-            "name": "Automatic Speech Recognition",
-            "type": "automatic-speech-recognition"
-          },
-          "dataset": {
-            "name": "alffa_amharic",
-            "type": "alffa_amharic",
-            "config": "clean",
-            "split": "None",
-            "args": "clean"
-          },
-          "metrics": [
-            {
-              "name": "Wer",
-              "type": "wer",
-              "value": 0.5721231766612642,
-              "verified": false
-            }
-          ]
-        }
-      ],
-      "param_count": 315715470,
-      "training_datasets": [
-        "alffa_amharic"
-      ],
-      "confirmed_languages": [],
-      "file_count": 10,
-      "wer_score": "0.5721",
-      "_type": "model",
-      "org": "Samuael",
-      "badge": "ASR",
-      "bc": "b-asr",
+      "org": "Hailay",
+      "badge": "Model",
+      "bc": "b-default",
       "dl": 10,
       "lang": null,
       "langs": [],
@@ -7603,12 +7491,12 @@
       "growth": null,
       "sparkline": {
         "points": [
-          10,
-          11,
-          10,
-          8,
-          8,
-          8,
+          13,
+          13,
+          13,
+          13,
+          14,
+          16,
           10
         ],
         "timestamps": [
@@ -7628,43 +7516,52 @@
       }
     },
     {
-      "id": "Hailay/fasttext-tigrinya",
-      "hf_internal_id": "685446e8f441516aadee0532",
-      "hf_sha": "c561505d3fe14f0e7952fc4e52c16bdf80d92fdf",
-      "name": "fasttext-tigrinya",
+      "id": "Hailay/entimt-en-tigrinya-mt",
+      "hf_internal_id": "6a5e2cffdcd389362d51f629",
+      "hf_sha": "f5ffa34878c50b19bf72f162e6ab6dbeafc22a5c",
+      "name": "entimt-en-tigrinya-mt",
       "type": "model",
-      "pipeline_tag": null,
-      "type_label": "NLP",
-      "hf_url": "https://huggingface.co/Hailay/fasttext-tigrinya",
-      "downloads_monthly": 9,
-      "likes": 0,
-      "last_updated": "2026-07-31T21:41:49.000Z",
+      "pipeline_tag": "translation",
+      "type_label": "Translation",
+      "hf_url": "https://huggingface.co/Hailay/entimt-en-tigrinya-mt",
+      "downloads_monthly": 8,
+      "likes": 1,
+      "last_updated": "2026-07-31T21:41:46.000Z",
       "tags": [
-        "fasttext",
-        "word-embeddings",
+        "safetensors",
+        "m2m_100",
+        "translation",
         "tigrinya",
+        "amharic",
+        "nllb",
         "low-resource",
+        "en",
         "ti",
-        "license:apache-2.0",
+        "arxiv:2509.20209",
+        "arxiv:2509.08812",
+        "base_model:facebook/nllb-200-distilled-600M",
+        "base_model:finetune:facebook/nllb-200-distilled-600M",
+        "license:cc-by-4.0",
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
-      "license": "apache-2.0",
-      "base_model": null,
+      "added_at": "2026-12-16T16:52:01.233Z",
+      "license": "cc-by-4.0",
+      "base_model": "facebook/nllb-200-distilled-600M",
       "eval_results": null,
-      "param_count": null,
+      "param_count": 475600896,
       "training_datasets": [],
       "confirmed_languages": [
+        "en",
         "ti"
       ],
-      "file_count": 3,
+      "file_count": 9,
       "wer_score": null,
       "_type": "model",
       "org": "Hailay",
-      "badge": "Model",
-      "bc": "b-default",
-      "dl": 9,
+      "badge": "Translation",
+      "bc": "b-nmt",
+      "dl": 8,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -7674,13 +7571,13 @@
       "growth": null,
       "sparkline": {
         "points": [
-          13,
-          13,
-          13,
-          13,
-          14,
-          16,
-          9
+          9,
+          8,
+          8,
+          7,
+          6,
+          6,
+          8
         ],
         "timestamps": [
           "2026-12-09",
@@ -7720,7 +7617,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -7768,166 +7665,6 @@
       }
     },
     {
-      "id": "Hailay/entimt-en-tigrinya-mt",
-      "hf_internal_id": "6a5e2cffdcd389362d51f629",
-      "hf_sha": "f5ffa34878c50b19bf72f162e6ab6dbeafc22a5c",
-      "name": "entimt-en-tigrinya-mt",
-      "type": "model",
-      "pipeline_tag": "translation",
-      "type_label": "Translation",
-      "hf_url": "https://huggingface.co/Hailay/entimt-en-tigrinya-mt",
-      "downloads_monthly": 7,
-      "likes": 1,
-      "last_updated": "2026-07-31T21:41:46.000Z",
-      "tags": [
-        "safetensors",
-        "m2m_100",
-        "translation",
-        "tigrinya",
-        "amharic",
-        "nllb",
-        "low-resource",
-        "en",
-        "ti",
-        "arxiv:2509.20209",
-        "arxiv:2509.08812",
-        "base_model:facebook/nllb-200-distilled-600M",
-        "base_model:finetune:facebook/nllb-200-distilled-600M",
-        "license:cc-by-4.0",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
-      "license": "cc-by-4.0",
-      "base_model": "facebook/nllb-200-distilled-600M",
-      "eval_results": null,
-      "param_count": 475600896,
-      "training_datasets": [],
-      "confirmed_languages": [
-        "en",
-        "ti"
-      ],
-      "file_count": 9,
-      "wer_score": null,
-      "_type": "model",
-      "org": "Hailay",
-      "badge": "Translation",
-      "bc": "b-nmt",
-      "dl": 7,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          9,
-          8,
-          8,
-          7,
-          6,
-          6,
-          7
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "Hailay/xlmr-tigrinya-mlm",
-      "hf_internal_id": "6853ff64e1d7c06b95685c0d",
-      "hf_sha": "0fc52a4d0405ea3421c356e31160d5cbdcd3d64a",
-      "name": "xlmr-tigrinya-mlm",
-      "type": "model",
-      "pipeline_tag": "fill-mask",
-      "type_label": "Masked LM",
-      "hf_url": "https://huggingface.co/Hailay/xlmr-tigrinya-mlm",
-      "downloads_monthly": 6,
-      "likes": 0,
-      "last_updated": "2025-06-19T12:44:28.000Z",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "xlm-roberta",
-        "fill-mask",
-        "tigrinya",
-        "masked-language-modeling",
-        "xlmr",
-        "low-resource",
-        "multilingual",
-        "ti",
-        "dataset:NLLB",
-        "license:apache-2.0",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
-      "license": "apache-2.0",
-      "base_model": null,
-      "eval_results": null,
-      "param_count": 124493648,
-      "training_datasets": [
-        "NLLB"
-      ],
-      "confirmed_languages": [
-        "ti"
-      ],
-      "file_count": 28,
-      "wer_score": null,
-      "_type": "model",
-      "org": "Hailay",
-      "badge": "Masked LM",
-      "bc": "b-default",
-      "dl": 6,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          5,
-          5,
-          5,
-          6,
-          6,
-          6,
-          6
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
       "id": "husnainbinmunawar/tigrinya-tts-model",
       "hf_internal_id": "69655eb1d230db53334761de",
       "hf_sha": "09b875c4ae63b6c686b21d075a588074a2997c42",
@@ -7945,7 +7682,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8018,7 +7755,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": "apache-2.0",
       "base_model": "openai/whisper-large-v3",
       "eval_results": [],
@@ -8089,7 +7826,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8158,7 +7895,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8206,6 +7943,86 @@
       }
     },
     {
+      "id": "Hailay/xlmr-tigrinya-mlm",
+      "hf_internal_id": "6853ff64e1d7c06b95685c0d",
+      "hf_sha": "0fc52a4d0405ea3421c356e31160d5cbdcd3d64a",
+      "name": "xlmr-tigrinya-mlm",
+      "type": "model",
+      "pipeline_tag": "fill-mask",
+      "type_label": "Masked LM",
+      "hf_url": "https://huggingface.co/Hailay/xlmr-tigrinya-mlm",
+      "downloads_monthly": 5,
+      "likes": 0,
+      "last_updated": "2025-06-19T12:44:28.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "xlm-roberta",
+        "fill-mask",
+        "tigrinya",
+        "masked-language-modeling",
+        "xlmr",
+        "low-resource",
+        "multilingual",
+        "ti",
+        "dataset:NLLB",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:01.233Z",
+      "license": "apache-2.0",
+      "base_model": null,
+      "eval_results": null,
+      "param_count": 124493648,
+      "training_datasets": [
+        "NLLB"
+      ],
+      "confirmed_languages": [
+        "ti"
+      ],
+      "file_count": 28,
+      "wer_score": null,
+      "_type": "model",
+      "org": "Hailay",
+      "badge": "Masked LM",
+      "bc": "b-default",
+      "dl": 5,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          5,
+          5,
+          5,
+          6,
+          6,
+          6,
+          5
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
       "id": "Abelex/afro-xlmr-large-tigrinya-news",
       "hf_internal_id": "6942ed3a35d32d3a5394b892",
       "hf_sha": "e0faec43f804c01c7e4f93ab8133a3197f8c1cf3",
@@ -8228,7 +8045,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8306,7 +8123,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": "gemma",
       "base_model": "google/gemma-4-E4B-it",
       "eval_results": null,
@@ -8375,7 +8192,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.469Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8438,7 +8255,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8496,7 +8313,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8555,7 +8372,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -8614,7 +8431,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -8675,7 +8492,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8736,7 +8553,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8797,7 +8614,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -8858,7 +8675,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -8923,7 +8740,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -8985,7 +8802,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9046,7 +8863,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9104,7 +8921,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9163,7 +8980,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9222,7 +9039,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9281,7 +9098,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9340,7 +9157,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.233Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9399,7 +9216,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.234Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9458,7 +9275,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.234Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9518,7 +9335,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:55.470Z",
+      "added_at": "2026-12-16T16:52:01.234Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -9561,79 +9378,6 @@
       }
     },
     {
-      "id": "Samuael/geez_t5-big-15k",
-      "hf_internal_id": "66127846e8d2cda230892ddd",
-      "hf_sha": "d170622f8741866015ddfc6051e05cd37b83578f",
-      "name": "geez_t5-big-15k",
-      "type": "model",
-      "pipeline_tag": null,
-      "type_label": "LLM",
-      "hf_url": "https://huggingface.co/Samuael/geez_t5-big-15k",
-      "downloads_monthly": 17,
-      "likes": 1,
-      "last_updated": "2024-04-09T08:19:43.000Z",
-      "tags": [
-        "transformers",
-        "tensorboard",
-        "safetensors",
-        "t5",
-        "text2text-generation",
-        "generated_from_trainer",
-        "base_model:Samuael/geez_t5-big-15k",
-        "base_model:finetune:Samuael/geez_t5-big-15k",
-        "text-generation-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
-      "license": null,
-      "base_model": "Samuael/geez_t5-big-15k",
-      "eval_results": [],
-      "param_count": 118590464,
-      "training_datasets": [],
-      "confirmed_languages": [],
-      "file_count": 13,
-      "wer_score": "0.2339",
-      "_type": "model",
-      "org": "Samuael",
-      "badge": "LLM",
-      "bc": "b-llm",
-      "dl": 17,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          18,
-          18,
-          19,
-          17,
-          16,
-          17,
-          17
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
       "id": "NaolBM/Qwen3-VL-4B-Instruct-geez-tokenizer-extended-v1",
       "hf_internal_id": "694b17287890558bf068c1ad",
       "hf_sha": "3611a750f3bcb4bf9e4bf7beaac823a66fc1ef6f",
@@ -9642,7 +9386,7 @@
       "pipeline_tag": "image-text-to-text",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/NaolBM/Qwen3-VL-4B-Instruct-geez-tokenizer-extended-v1",
-      "downloads_monthly": 17,
+      "downloads_monthly": 16,
       "likes": 0,
       "last_updated": "2025-12-23T22:30:40.000Z",
       "tags": [
@@ -9662,7 +9406,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.823Z",
       "license": "apache-2.0",
       "base_model": "unsloth/Qwen3-VL-4B-Instruct",
       "eval_results": null,
@@ -9677,7 +9421,7 @@
       "org": "NaolBM",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 17,
+      "dl": 16,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -9693,7 +9437,7 @@
           21,
           18,
           18,
-          17
+          16
         ],
         "timestamps": [
           "2026-12-09",
@@ -9720,7 +9464,7 @@
       "pipeline_tag": "text-classification",
       "type_label": "Classification",
       "hf_url": "https://huggingface.co/fgaim/tielectra-geezswitch",
-      "downloads_monthly": 16,
+      "downloads_monthly": 14,
       "likes": 0,
       "last_updated": "2022-05-14T06:20:23.000Z",
       "tags": [
@@ -9735,7 +9479,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.823Z",
       "license": "cc-by-4.0",
       "base_model": null,
       "eval_results": [],
@@ -9750,7 +9494,7 @@
       "org": "fgaim",
       "badge": "Classification",
       "bc": "b-default",
-      "dl": 16,
+      "dl": 14,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -9766,7 +9510,7 @@
           15,
           16,
           17,
-          16
+          14
         ],
         "timestamps": [
           "2026-12-09",
@@ -9812,7 +9556,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.823Z",
       "license": "apache-2.0",
       "base_model": "NaolBM/RedJackal-VL-4B-Base",
       "eval_results": null,
@@ -9862,46 +9606,40 @@
       }
     },
     {
-      "id": "Hailay/GeezScriptTokenizer",
-      "hf_internal_id": "669905914ea6475a579aed35",
-      "hf_sha": "b6ae2e95ad2f445fc98dabd8a6011d0ecaf28fcc",
-      "name": "GeezScriptTokenizer",
+      "id": "Samuael/geez_15k_sc_t5",
+      "hf_internal_id": "65fc46c7f057273f28c8a211",
+      "hf_sha": "fa7299764c253a5c39c72ec6f378db4fb4534ae2",
+      "name": "geez_15k_sc_t5",
       "type": "model",
-      "pipeline_tag": "text-generation",
+      "pipeline_tag": null,
       "type_label": "LLM",
-      "hf_url": "https://huggingface.co/Hailay/GeezScriptTokenizer",
+      "hf_url": "https://huggingface.co/Samuael/geez_15k_sc_t5",
       "downloads_monthly": 12,
       "likes": 0,
-      "last_updated": "2025-05-17T11:33:36.000Z",
+      "last_updated": "2024-03-22T19:27:08.000Z",
       "tags": [
         "transformers",
+        "tensorboard",
         "safetensors",
-        "roberta",
-        "text-generation",
-        "ti",
-        "am",
-        "dataset:Hailay/TigQA",
-        "license:apache-2.0",
+        "t5",
+        "text2text-generation",
+        "arxiv:1910.09700",
+        "text-generation-inference",
         "endpoints_compatible",
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
-      "license": "apache-2.0",
+      "added_at": "2026-12-16T16:52:01.823Z",
+      "license": null,
       "base_model": null,
       "eval_results": null,
-      "param_count": 124697433,
-      "training_datasets": [
-        "Hailay/TigQA"
-      ],
-      "confirmed_languages": [
-        "ti",
-        "am"
-      ],
+      "param_count": 60179968,
+      "training_datasets": [],
+      "confirmed_languages": [],
       "file_count": 11,
       "wer_score": null,
       "_type": "model",
-      "org": "Hailay",
+      "org": "Samuael",
       "badge": "LLM",
       "bc": "b-llm",
       "dl": 12,
@@ -9914,12 +9652,12 @@
       "growth": null,
       "sparkline": {
         "points": [
-          15,
-          15,
-          18,
-          18,
-          18,
-          18,
+          11,
+          11,
+          11,
+          11,
+          10,
+          11,
           12
         ],
         "timestamps": [
@@ -9939,40 +9677,119 @@
       }
     },
     {
-      "id": "Samuael/geez_15k_sc_t5",
-      "hf_internal_id": "65fc46c7f057273f28c8a211",
-      "hf_sha": "fa7299764c253a5c39c72ec6f378db4fb4534ae2",
-      "name": "geez_15k_sc_t5",
+      "id": "Samuael/geez_t5-big-15k",
+      "hf_internal_id": "66127846e8d2cda230892ddd",
+      "hf_sha": "d170622f8741866015ddfc6051e05cd37b83578f",
+      "name": "geez_t5-big-15k",
       "type": "model",
       "pipeline_tag": null,
       "type_label": "LLM",
-      "hf_url": "https://huggingface.co/Samuael/geez_15k_sc_t5",
-      "downloads_monthly": 11,
-      "likes": 0,
-      "last_updated": "2024-03-22T19:27:08.000Z",
+      "hf_url": "https://huggingface.co/Samuael/geez_t5-big-15k",
+      "downloads_monthly": 12,
+      "likes": 1,
+      "last_updated": "2024-04-09T08:19:43.000Z",
       "tags": [
         "transformers",
         "tensorboard",
         "safetensors",
         "t5",
         "text2text-generation",
-        "arxiv:1910.09700",
+        "generated_from_trainer",
+        "base_model:Samuael/geez_t5-big-15k",
+        "base_model:finetune:Samuael/geez_t5-big-15k",
         "text-generation-inference",
         "endpoints_compatible",
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": 60179968,
+      "base_model": "Samuael/geez_t5-big-15k",
+      "eval_results": [],
+      "param_count": 118590464,
       "training_datasets": [],
       "confirmed_languages": [],
+      "file_count": 13,
+      "wer_score": "0.2339",
+      "_type": "model",
+      "org": "Samuael",
+      "badge": "LLM",
+      "bc": "b-llm",
+      "dl": 12,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          18,
+          18,
+          19,
+          17,
+          16,
+          17,
+          12
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "Hailay/GeezScriptTokenizer",
+      "hf_internal_id": "669905914ea6475a579aed35",
+      "hf_sha": "b6ae2e95ad2f445fc98dabd8a6011d0ecaf28fcc",
+      "name": "GeezScriptTokenizer",
+      "type": "model",
+      "pipeline_tag": "text-generation",
+      "type_label": "LLM",
+      "hf_url": "https://huggingface.co/Hailay/GeezScriptTokenizer",
+      "downloads_monthly": 11,
+      "likes": 0,
+      "last_updated": "2025-05-17T11:33:36.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "roberta",
+        "text-generation",
+        "ti",
+        "am",
+        "dataset:Hailay/TigQA",
+        "license:apache-2.0",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:01.824Z",
+      "license": "apache-2.0",
+      "base_model": null,
+      "eval_results": null,
+      "param_count": 124697433,
+      "training_datasets": [
+        "Hailay/TigQA"
+      ],
+      "confirmed_languages": [
+        "ti",
+        "am"
+      ],
       "file_count": 11,
       "wer_score": null,
       "_type": "model",
-      "org": "Samuael",
+      "org": "Hailay",
       "badge": "LLM",
       "bc": "b-llm",
       "dl": 11,
@@ -9985,12 +9802,12 @@
       "growth": null,
       "sparkline": {
         "points": [
-          11,
-          11,
-          11,
-          11,
-          10,
-          11,
+          15,
+          15,
+          18,
+          18,
+          18,
+          18,
           11
         ],
         "timestamps": [
@@ -10037,7 +9854,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": "apache-2.0",
       "base_model": "NaolBM/RedJackal-VL-Base-4B",
       "eval_results": null,
@@ -10111,7 +9928,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": "cc-by-4.0",
       "base_model": null,
       "eval_results": [],
@@ -10161,6 +9978,149 @@
       }
     },
     {
+      "id": "Samuael/geez_t5-15k",
+      "hf_internal_id": "65fc5bdd769c433dc2be3bb7",
+      "hf_sha": "bc46ca0d8b1a897cfb0eeb748aeae0cecf0e6b56",
+      "name": "geez_t5-15k",
+      "type": "model",
+      "pipeline_tag": null,
+      "type_label": "LLM",
+      "hf_url": "https://huggingface.co/Samuael/geez_t5-15k",
+      "downloads_monthly": 5,
+      "likes": 0,
+      "last_updated": "2024-04-02T15:28:16.000Z",
+      "tags": [
+        "transformers",
+        "tensorboard",
+        "safetensors",
+        "t5",
+        "text2text-generation",
+        "generated_from_trainer",
+        "base_model:Samuael/geez_t5-15k",
+        "base_model:finetune:Samuael/geez_t5-15k",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:01.824Z",
+      "license": null,
+      "base_model": "Samuael/geez_t5-15k",
+      "eval_results": [],
+      "param_count": 60179968,
+      "training_datasets": [],
+      "confirmed_languages": [],
+      "file_count": 17,
+      "wer_score": "0.2404",
+      "_type": "model",
+      "org": "Samuael",
+      "badge": "LLM",
+      "bc": "b-llm",
+      "dl": 5,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          4,
+          3,
+          3,
+          3,
+          3,
+          3,
+          5
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "Samuael/geez_t5-base-15k",
+      "hf_internal_id": "661e57efcc8f31c82f897311",
+      "hf_sha": "9956795426748a7073010cebce3529cf56b4f47f",
+      "name": "geez_t5-base-15k",
+      "type": "model",
+      "pipeline_tag": null,
+      "type_label": "LLM",
+      "hf_url": "https://huggingface.co/Samuael/geez_t5-base-15k",
+      "downloads_monthly": 5,
+      "likes": 0,
+      "last_updated": "2024-04-16T10:50:54.000Z",
+      "tags": [
+        "transformers",
+        "safetensors",
+        "t5",
+        "text2text-generation",
+        "arxiv:1910.09700",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:01.824Z",
+      "license": null,
+      "base_model": null,
+      "eval_results": null,
+      "param_count": 72766976,
+      "training_datasets": [],
+      "confirmed_languages": [],
+      "file_count": 5,
+      "wer_score": null,
+      "_type": "model",
+      "org": "Samuael",
+      "badge": "LLM",
+      "bc": "b-llm",
+      "dl": 5,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          4,
+          5
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
       "id": "Hailay/Geez_word2vec_skipgram.model",
       "hf_internal_id": "66606c649eceaa874a8395b4",
       "hf_sha": "36a845e2b3e6abc9e3093537985019ce7cec1dff",
@@ -10181,7 +10141,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": "apache-2.0",
       "base_model": null,
       "eval_results": null,
@@ -10248,7 +10208,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -10296,149 +10256,6 @@
       }
     },
     {
-      "id": "Samuael/geez_t5-base-15k",
-      "hf_internal_id": "661e57efcc8f31c82f897311",
-      "hf_sha": "9956795426748a7073010cebce3529cf56b4f47f",
-      "name": "geez_t5-base-15k",
-      "type": "model",
-      "pipeline_tag": null,
-      "type_label": "LLM",
-      "hf_url": "https://huggingface.co/Samuael/geez_t5-base-15k",
-      "downloads_monthly": 4,
-      "likes": 0,
-      "last_updated": "2024-04-16T10:50:54.000Z",
-      "tags": [
-        "transformers",
-        "safetensors",
-        "t5",
-        "text2text-generation",
-        "arxiv:1910.09700",
-        "text-generation-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
-      "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": 72766976,
-      "training_datasets": [],
-      "confirmed_languages": [],
-      "file_count": 5,
-      "wer_score": null,
-      "_type": "model",
-      "org": "Samuael",
-      "badge": "LLM",
-      "bc": "b-llm",
-      "dl": 4,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          5,
-          5,
-          5,
-          5,
-          5,
-          4,
-          4
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
-      "id": "Samuael/geez_t5-15k",
-      "hf_internal_id": "65fc5bdd769c433dc2be3bb7",
-      "hf_sha": "bc46ca0d8b1a897cfb0eeb748aeae0cecf0e6b56",
-      "name": "geez_t5-15k",
-      "type": "model",
-      "pipeline_tag": null,
-      "type_label": "LLM",
-      "hf_url": "https://huggingface.co/Samuael/geez_t5-15k",
-      "downloads_monthly": 3,
-      "likes": 0,
-      "last_updated": "2024-04-02T15:28:16.000Z",
-      "tags": [
-        "transformers",
-        "tensorboard",
-        "safetensors",
-        "t5",
-        "text2text-generation",
-        "generated_from_trainer",
-        "base_model:Samuael/geez_t5-15k",
-        "base_model:finetune:Samuael/geez_t5-15k",
-        "text-generation-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
-      "license": null,
-      "base_model": "Samuael/geez_t5-15k",
-      "eval_results": [],
-      "param_count": 60179968,
-      "training_datasets": [],
-      "confirmed_languages": [],
-      "file_count": 17,
-      "wer_score": "0.2404",
-      "_type": "model",
-      "org": "Samuael",
-      "badge": "LLM",
-      "bc": "b-llm",
-      "dl": 3,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          4,
-          3,
-          3,
-          3,
-          3,
-          3,
-          3
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
       "id": "tinycompany/Geezer-1.4b",
       "hf_internal_id": "67d5a690212701212bd6ef72",
       "hf_sha": "7eb9b7048596cc73250166a6c618019d86456ef7",
@@ -10456,7 +10273,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -10504,6 +10321,79 @@
       }
     },
     {
+      "id": "Samuael/geez_15k_sc_mt5",
+      "hf_internal_id": "65fe9636a5242cffd5aab144",
+      "hf_sha": "ed7cdeafb64a8c92b17af2163a8f3a41d365c0a9",
+      "name": "geez_15k_sc_mt5",
+      "type": "model",
+      "pipeline_tag": null,
+      "type_label": "LLM",
+      "hf_url": "https://huggingface.co/Samuael/geez_15k_sc_mt5",
+      "downloads_monthly": 2,
+      "likes": 0,
+      "last_updated": "2024-04-02T15:30:40.000Z",
+      "tags": [
+        "transformers",
+        "tensorboard",
+        "safetensors",
+        "t5",
+        "text2text-generation",
+        "generated_from_trainer",
+        "base_model:Samuael/geez_15k_sc_mt5",
+        "base_model:finetune:Samuael/geez_15k_sc_mt5",
+        "text-generation-inference",
+        "endpoints_compatible",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:01.824Z",
+      "license": null,
+      "base_model": "Samuael/geez_15k_sc_mt5",
+      "eval_results": [],
+      "param_count": 72766976,
+      "training_datasets": [],
+      "confirmed_languages": [],
+      "file_count": 25,
+      "wer_score": "0.2849",
+      "_type": "model",
+      "org": "Samuael",
+      "badge": "LLM",
+      "bc": "b-llm",
+      "dl": 2,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": {
+        "points": [
+          3,
+          3,
+          3,
+          3,
+          2,
+          1,
+          2
+        ],
+        "timestamps": [
+          "2026-12-09",
+          "2026-12-10",
+          "2026-12-11",
+          "2026-12-12",
+          "2026-12-13",
+          "2026-12-15",
+          "2026-12-16"
+        ]
+      },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
       "id": "Samuael/geez-asr",
       "hf_internal_id": "66ee8fc2fcc1c455f8a53d63",
       "hf_sha": "6fe8276aac022f2eb642facd02fcb9f35366737c",
@@ -10530,7 +10420,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.258Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": "apache-2.0",
       "base_model": "Samuael/asr-amharic-phoneme-based-37-6",
       "eval_results": [],
@@ -10580,79 +10470,6 @@
       }
     },
     {
-      "id": "Samuael/geez_15k_sc_mt5",
-      "hf_internal_id": "65fe9636a5242cffd5aab144",
-      "hf_sha": "ed7cdeafb64a8c92b17af2163a8f3a41d365c0a9",
-      "name": "geez_15k_sc_mt5",
-      "type": "model",
-      "pipeline_tag": null,
-      "type_label": "LLM",
-      "hf_url": "https://huggingface.co/Samuael/geez_15k_sc_mt5",
-      "downloads_monthly": 1,
-      "likes": 0,
-      "last_updated": "2024-04-02T15:30:40.000Z",
-      "tags": [
-        "transformers",
-        "tensorboard",
-        "safetensors",
-        "t5",
-        "text2text-generation",
-        "generated_from_trainer",
-        "base_model:Samuael/geez_15k_sc_mt5",
-        "base_model:finetune:Samuael/geez_15k_sc_mt5",
-        "text-generation-inference",
-        "endpoints_compatible",
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
-      "license": null,
-      "base_model": "Samuael/geez_15k_sc_mt5",
-      "eval_results": [],
-      "param_count": 72766976,
-      "training_datasets": [],
-      "confirmed_languages": [],
-      "file_count": 25,
-      "wer_score": "0.2849",
-      "_type": "model",
-      "org": "Samuael",
-      "badge": "LLM",
-      "bc": "b-llm",
-      "dl": 1,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": {
-        "points": [
-          3,
-          3,
-          3,
-          3,
-          2,
-          1,
-          1
-        ],
-        "timestamps": [
-          "2026-12-09",
-          "2026-12-10",
-          "2026-12-11",
-          "2026-12-12",
-          "2026-12-13",
-          "2026-12-15",
-          "2026-12-16"
-        ]
-      },
-      "verdict": {
-        "label": "New",
-        "icon": "new",
-        "type": "new"
-      }
-    },
-    {
       "id": "Nexuss0781/geez_t5-big-15k",
       "hf_internal_id": "69a13d2e6bc477478a1c3edc",
       "hf_sha": "3d38b08681a696800ff28cd3a905db73ceb7becb",
@@ -10674,7 +10491,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": null,
       "base_model": "Samuael/geez_t5-big-15k",
       "eval_results": [],
@@ -10737,7 +10554,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -10795,7 +10612,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -10862,7 +10679,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": "cc-by-4.0",
       "base_model": "fgaim/tiroberta-geezswitch",
       "eval_results": [
@@ -10947,7 +10764,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -11008,7 +10825,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -11069,7 +10886,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -11128,7 +10945,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": "apache-2.0",
       "base_model": null,
       "eval_results": null,
@@ -11197,7 +11014,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.259Z",
+      "added_at": "2026-12-16T16:52:01.824Z",
       "license": "mit",
       "base_model": "gpt2",
       "eval_results": [],
@@ -11272,7 +11089,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.260Z",
+      "added_at": "2026-12-16T16:52:01.825Z",
       "license": "mit",
       "base_model": null,
       "eval_results": [],
@@ -11341,7 +11158,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.260Z",
+      "added_at": "2026-12-16T16:52:01.825Z",
       "license": "mit",
       "base_model": "facebook/nllb-200-distilled-600M",
       "eval_results": null,
@@ -11399,7 +11216,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.260Z",
+      "added_at": "2026-12-16T16:52:01.825Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -11470,7 +11287,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.260Z",
+      "added_at": "2026-12-16T16:52:01.825Z",
       "license": "apache-2.0",
       "base_model": null,
       "eval_results": null,
@@ -11545,7 +11362,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.260Z",
+      "added_at": "2026-12-16T16:52:01.825Z",
       "license": "mit",
       "base_model": null,
       "eval_results": [],
@@ -11610,7 +11427,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.260Z",
+      "added_at": "2026-12-16T16:52:01.825Z",
       "license": "openrail",
       "base_model": null,
       "eval_results": null,
@@ -11684,7 +11501,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.260Z",
+      "added_at": "2026-12-16T16:52:01.825Z",
       "license": "unknown",
       "base_model": null,
       "eval_results": null,
@@ -11751,7 +11568,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:56.260Z",
+      "added_at": "2026-12-16T16:52:01.825Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -11796,15 +11613,15 @@
     {
       "id": "1921guddi/ethiopian-traffic-sign-yolo11",
       "hf_internal_id": "6b16562a967230e2b7eb418b",
-      "hf_sha": "1d5b16c6c0a049221cf8ab3558bd6075eeaf2eda",
+      "hf_sha": "54495c42d0336742ce3739e9a18b41c12526dd16",
       "name": "ethiopian-traffic-sign-yolo11",
       "type": "model",
       "pipeline_tag": "text-to-speech",
       "type_label": "TTS",
       "hf_url": "https://huggingface.co/1921guddi/ethiopian-traffic-sign-yolo11",
-      "downloads_monthly": 911,
+      "downloads_monthly": 930,
       "likes": 0,
-      "last_updated": "2026-12-12T10:34:23.000Z",
+      "last_updated": "2026-12-16T08:25:31.000Z",
       "tags": [
         "ultralytics",
         "onnx",
@@ -11819,27 +11636,27 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": "agpl-3.0",
       "base_model": null,
       "eval_results": null,
       "param_count": null,
       "training_datasets": [],
       "confirmed_languages": [],
-      "file_count": 47,
+      "file_count": 48,
       "wer_score": null,
       "_type": "model",
       "org": "1921guddi",
       "badge": "TTS",
       "bc": "b-asr",
-      "dl": 911,
+      "dl": 930,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 776,
+      "growth": 794,
       "sparkline": {
         "points": [
           104,
@@ -11848,7 +11665,7 @@
           134,
           639,
           909,
-          911
+          930
         ],
         "timestamps": [
           "2026-12-09",
@@ -11860,6 +11677,60 @@
           "2026-12-16"
         ]
       },
+      "verdict": {
+        "label": "New",
+        "icon": "new",
+        "type": "new"
+      }
+    },
+    {
+      "id": "1921guddi/GB-ethiopian-traffic-sign-yolo11",
+      "hf_internal_id": "6b20ec2c437f5c528d7b06f0",
+      "hf_sha": "23bc92ea301925eef438674f4e1c585398fd5cad",
+      "name": "GB-ethiopian-traffic-sign-yolo11",
+      "type": "model",
+      "pipeline_tag": "text-to-speech",
+      "type_label": "TTS",
+      "hf_url": "https://huggingface.co/1921guddi/GB-ethiopian-traffic-sign-yolo11",
+      "downloads_monthly": 480,
+      "likes": 0,
+      "last_updated": "2026-12-16T07:45:48.000Z",
+      "tags": [
+        "ultralytics",
+        "onnx",
+        "yolo11",
+        "object-detection",
+        "traffic-signs",
+        "ethiopia",
+        "amharic",
+        "afaan-oromo",
+        "text-to-speech",
+        "license:agpl-3.0",
+        "region:us"
+      ],
+      "description": "",
+      "added_at": "2026-12-16T16:52:02.394Z",
+      "license": "agpl-3.0",
+      "base_model": null,
+      "eval_results": null,
+      "param_count": null,
+      "training_datasets": [],
+      "confirmed_languages": [],
+      "file_count": 107,
+      "wer_score": null,
+      "_type": "model",
+      "org": "1921guddi",
+      "badge": "TTS",
+      "bc": "b-asr",
+      "dl": 480,
+      "lang": null,
+      "langs": [],
+      "isNew": false,
+      "desc": "",
+      "featured": false,
+      "verified": true,
+      "growth": null,
+      "sparkline": null,
       "verdict": {
         "label": "New",
         "icon": "new",
@@ -11887,7 +11758,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -11951,7 +11822,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -12007,7 +11878,7 @@
       "pipeline_tag": "feature-extraction",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/Tcyber/deepseek_ocr_ethiopian_legal_FULL",
-      "downloads_monthly": 27,
+      "downloads_monthly": 26,
       "likes": 0,
       "last_updated": "2026-08-08T10:25:42.000Z",
       "tags": [
@@ -12026,7 +11897,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": "apache-2.0",
       "base_model": "deepseek-ai/DeepSeek-OCR-2",
       "eval_results": null,
@@ -12041,7 +11912,7 @@
       "org": "Tcyber",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 27,
+      "dl": 26,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -12057,7 +11928,7 @@
           34,
           32,
           28,
-          27
+          26
         ],
         "timestamps": [
           "2026-12-09",
@@ -12093,7 +11964,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -12169,7 +12040,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": "cc-by-4.0",
       "base_model": "facebook/m2m100_418M",
       "eval_results": null,
@@ -12244,7 +12115,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": null,
       "base_model": "openai/whisper-large-v3",
       "eval_results": null,
@@ -12312,7 +12183,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -12375,7 +12246,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -12433,7 +12304,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -12491,7 +12362,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -12556,7 +12427,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
+      "added_at": "2026-12-16T16:52:02.394Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -12601,45 +12472,6 @@
       }
     },
     {
-      "id": "1921guddi/GB-ethiopian-traffic-sign-yolo11",
-      "hf_internal_id": "6b20ec2c437f5c528d7b06f0",
-      "hf_sha": "1f990d852e1e8f82911c3764cd0cb01988e60383",
-      "name": "GB-ethiopian-traffic-sign-yolo11",
-      "type": "model",
-      "pipeline_tag": null,
-      "type_label": "NLP",
-      "hf_url": "https://huggingface.co/1921guddi/GB-ethiopian-traffic-sign-yolo11",
-      "downloads_monthly": 0,
-      "likes": 0,
-      "last_updated": "2026-12-15T13:26:57.000Z",
-      "tags": [
-        "region:us"
-      ],
-      "description": "",
-      "added_at": "2026-12-16T02:01:57.045Z",
-      "license": null,
-      "base_model": null,
-      "eval_results": null,
-      "param_count": null,
-      "training_datasets": [],
-      "confirmed_languages": [],
-      "file_count": 5,
-      "wer_score": null,
-      "_type": "model",
-      "org": "1921guddi",
-      "badge": "Model",
-      "bc": "b-default",
-      "dl": 0,
-      "lang": null,
-      "langs": [],
-      "isNew": false,
-      "desc": "",
-      "featured": false,
-      "verified": true,
-      "growth": null,
-      "sparkline": null
-    },
-    {
       "id": "obann001/Ethiopia_sdxl_lora",
       "hf_internal_id": "66e0b980c845d0393aea04f1",
       "hf_sha": "de14c68c1d462f707383d1266b071255f001fe2b",
@@ -12648,7 +12480,7 @@
       "pipeline_tag": "text-to-image",
       "type_label": "Image Generation",
       "hf_url": "https://huggingface.co/obann001/Ethiopia_sdxl_lora",
-      "downloads_monthly": 538,
+      "downloads_monthly": 559,
       "likes": 0,
       "last_updated": "2024-12-14T18:06:53.000Z",
       "tags": [
@@ -12663,7 +12495,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.842Z",
+      "added_at": "2026-12-16T16:52:03.138Z",
       "license": "openrail",
       "base_model": "SG161222/RealVisXL_V4.0",
       "eval_results": null,
@@ -12676,14 +12508,14 @@
       "org": "obann001",
       "badge": "Image Gen",
       "bc": "b-default",
-      "dl": 538,
+      "dl": 559,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 74,
+      "growth": 81,
       "sparkline": {
         "points": [
           309,
@@ -12692,7 +12524,7 @@
           482,
           496,
           514,
-          538
+          559
         ],
         "timestamps": [
           "2026-12-09",
@@ -12719,7 +12551,7 @@
       "pipeline_tag": "text-to-image",
       "type_label": "Image Generation",
       "hf_url": "https://huggingface.co/obann001/Ethiopia_Flux_LoRA",
-      "downloads_monthly": 281,
+      "downloads_monthly": 278,
       "likes": 1,
       "last_updated": "2025-02-13T10:43:01.000Z",
       "tags": [
@@ -12733,7 +12565,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.842Z",
+      "added_at": "2026-12-16T16:52:03.138Z",
       "license": "openrail",
       "base_model": "black-forest-labs/FLUX.1-dev",
       "eval_results": null,
@@ -12746,7 +12578,7 @@
       "org": "obann001",
       "badge": "Image Gen",
       "bc": "b-default",
-      "dl": 281,
+      "dl": 278,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -12762,7 +12594,7 @@
           357,
           309,
           306,
-          281
+          278
         ],
         "timestamps": [
           "2026-12-09",
@@ -12789,7 +12621,7 @@
       "pipeline_tag": "text-to-image",
       "type_label": "Image Generation",
       "hf_url": "https://huggingface.co/obann001/Ethiopia_V2_sdxl_lora",
-      "downloads_monthly": 125,
+      "downloads_monthly": 148,
       "likes": 0,
       "last_updated": "2025-01-13T01:02:44.000Z",
       "tags": [
@@ -12804,7 +12636,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.842Z",
+      "added_at": "2026-12-16T16:52:03.138Z",
       "license": "openrail",
       "base_model": "SG161222/RealVisXL_V4.0",
       "eval_results": null,
@@ -12817,14 +12649,14 @@
       "org": "obann001",
       "badge": "Image Gen",
       "bc": "b-default",
-      "dl": 125,
+      "dl": 148,
       "lang": null,
       "langs": [],
       "isNew": false,
       "desc": "",
       "featured": false,
       "verified": true,
-      "growth": 40,
+      "growth": 66,
       "sparkline": {
         "points": [
           89,
@@ -12833,7 +12665,7 @@
           88,
           98,
           106,
-          125
+          148
         ],
         "timestamps": [
           "2026-12-09",
@@ -12860,7 +12692,7 @@
       "pipeline_tag": "text-generation",
       "type_label": "LLM",
       "hf_url": "https://huggingface.co/beimnet777/Amharic-llama-for-family-code-of-Ethiopia-with-context-2",
-      "downloads_monthly": 21,
+      "downloads_monthly": 20,
       "likes": 0,
       "last_updated": "2024-06-14T21:02:36.000Z",
       "tags": [
@@ -12874,7 +12706,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.842Z",
+      "added_at": "2026-12-16T16:52:03.138Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -12887,7 +12719,7 @@
       "org": "beimnet777",
       "badge": "LLM",
       "bc": "b-llm",
-      "dl": 21,
+      "dl": 20,
       "lang": null,
       "langs": [],
       "isNew": false,
@@ -12903,7 +12735,7 @@
           24,
           22,
           21,
-          21
+          20
         ],
         "timestamps": [
           "2026-12-09",
@@ -12947,7 +12779,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.842Z",
+      "added_at": "2026-12-16T16:52:03.138Z",
       "license": "apache-2.0",
       "base_model": "Qwen/Qwen3-14B",
       "eval_results": null,
@@ -13015,7 +12847,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.842Z",
+      "added_at": "2026-12-16T16:52:03.139Z",
       "license": null,
       "base_model": "osllmai-community/Llama-3.2-3B-Instruct-bnb-4bit",
       "eval_results": null,
@@ -13088,7 +12920,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.842Z",
+      "added_at": "2026-12-16T16:52:03.139Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -13156,7 +12988,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.843Z",
+      "added_at": "2026-12-16T16:52:03.139Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -13215,7 +13047,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.843Z",
+      "added_at": "2026-12-16T16:52:03.139Z",
       "license": "mit",
       "base_model": null,
       "eval_results": null,
@@ -13277,7 +13109,7 @@
         "region:us"
       ],
       "description": "",
-      "added_at": "2026-12-16T02:01:57.843Z",
+      "added_at": "2026-12-16T16:52:03.139Z",
       "license": null,
       "base_model": null,
       "eval_results": null,
@@ -13320,7 +13152,7 @@
       }
     }
   ],
-  "total": 184,
+  "total": 183,
   "page": 1,
-  "limit": 184
+  "limit": 183
 }
