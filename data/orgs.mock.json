@@ -21,14 +21,14 @@
    "spaces": 0,
    "repos": 17
   },
-  "downloadsMonthly": 2155,
+  "downloadsMonthly": 2172,
   "likes": 11,
   "topModels": [
    {
     "name": "amharic-omnivoice-tts",
     "id": "gheero-Leyu/amharic-omnivoice-tts",
     "projectId": "pjt_5b7b249b0e6b360af397492873521ff7",
-    "dl": 217
+    "dl": 213
    }
   ],
   "topRepos": [
@@ -91,11 +91,11 @@
   ],
   "counts": {
    "models": 0,
-   "datasets": 60,
+   "datasets": 59,
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1562,
+  "downloadsMonthly": 1524,
   "likes": 2,
   "topModels": [],
   "topRepos": [],
@@ -121,20 +121,14 @@
    "spaces": 0,
    "repos": 4
   },
-  "downloadsMonthly": 162,
+  "downloadsMonthly": 196,
   "likes": 4,
   "topModels": [
    {
     "name": "whisper-small-tigrinya-merged",
     "id": "Aregay01/whisper-small-tigrinya-merged",
     "projectId": "pjt_85de75e07833419c045cd89e0bf7c572",
-    "dl": 33
-   },
-   {
-    "name": "whisper-small-tigrinya-r-32",
-    "id": "Aregay01/whisper-small-tigrinya-r-32",
-    "projectId": "pjt_dde4fb145f126fbe54c713f7d741eabd",
-    "dl": 13
+    "dl": 73
    },
    {
     "name": "whisper-small-tigrinya-linear-r-32",
@@ -146,6 +140,12 @@
     "name": "whisper-small-tigrinya-r-28",
     "id": "Aregay01/whisper-small-tigrinya-r-28",
     "projectId": "pjt_7191c50fa64640731ae248905003abaf",
+    "dl": 12
+   },
+   {
+    "name": "whisper-small-tigrinya-r-32",
+    "id": "Aregay01/whisper-small-tigrinya-r-32",
+    "projectId": "pjt_dde4fb145f126fbe54c713f7d741eabd",
     "dl": 12
    },
    {
@@ -203,20 +203,26 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 279,
+  "downloadsMonthly": 281,
   "likes": 0,
   "topModels": [
    {
     "name": "speecht5_afan_oromo_walloo_raayyaa",
     "id": "froabera/speecht5_afan_oromo_walloo_raayyaa",
     "projectId": "pjt_94ed805ba70121fcbdda43326e965bbb",
-    "dl": 40
+    "dl": 42
    },
    {
     "name": "speecht5_afan_oromo_harargee",
     "id": "froabera/speecht5_afan_oromo_harargee",
     "projectId": "pjt_8c6ab83d2a53bc81c769689f88f1c96f",
-    "dl": 38
+    "dl": 40
+   },
+   {
+    "name": "speecht5_afan_oromo_maccaa",
+    "id": "froabera/speecht5_afan_oromo_maccaa",
+    "projectId": "pjt_c85c1365567c8de4e75e1b153a77e0d9",
+    "dl": 37
    },
    {
     "name": "speecht5_afan_oromo_tulama",
@@ -228,12 +234,6 @@
     "name": "speecht5_afan_oromo_arsii_baalee",
     "id": "froabera/speecht5_afan_oromo_arsii_baalee",
     "projectId": "pjt_d4671b202e3fd2cc26629aa1f2349b57",
-    "dl": 35
-   },
-   {
-    "name": "speecht5_afan_oromo_maccaa",
-    "id": "froabera/speecht5_afan_oromo_maccaa",
-    "projectId": "pjt_c85c1365567c8de4e75e1b153a77e0d9",
     "dl": 35
    }
   ],
@@ -260,26 +260,26 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 73,
+  "downloadsMonthly": 71,
   "likes": 3,
   "topModels": [
-   {
-    "name": "geez_t5-big-15k",
-    "id": "Samuael/geez_t5-big-15k",
-    "projectId": "pjt_bd25f0e0bf0648986d56115eee78d95d",
-    "dl": 15
-   },
    {
     "name": "tigrinya-asr-characters",
     "id": "Samuael/tigrinya-asr-characters",
     "projectId": "pjt_b5af4d48e1b4771153324a0943d69fb9",
+    "dl": 15
+   },
+   {
+    "name": "geez_t5-big-15k",
+    "id": "Samuael/geez_t5-big-15k",
+    "projectId": "pjt_bd25f0e0bf0648986d56115eee78d95d",
     "dl": 14
    },
    {
     "name": "ethiopic-sec2sec-tigrinya",
     "id": "Samuael/ethiopic-sec2sec-tigrinya",
     "projectId": "pjt_15c5d68b450ab3ee403e9534eae2aba6",
-    "dl": 13
+    "dl": 12
    },
    {
     "name": "geez_15k_sc_t5",
@@ -295,78 +295,6 @@
    }
   ],
   "topRepos": [],
-  "topSpaces": []
- },
- {
-  "slug": "fgaim",
-  "key": "fgaim",
-  "name": "fgaim",
-  "kind": "individual",
-  "desc": "GLOCR: GeezLab OCR Dataset Overview GLOCR is a Text Recognition (TR) and Optical Character Recognition (OCR) dataset for the Tigrinya language. The dataset contains a total of 661K image-label pairs f",
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [
-   "Tigrinya"
-  ],
-  "counts": {
-   "models": 2,
-   "datasets": 3,
-   "spaces": 0,
-   "repos": 5
-  },
-  "downloadsMonthly": 402,
-  "likes": 42,
-  "topModels": [
-   {
-    "name": "tielectra-geezswitch",
-    "id": "fgaim/tielectra-geezswitch",
-    "projectId": "pjt_53fc6e438623abf62ed5c71b1e424144",
-    "dl": 14
-   },
-   {
-    "name": "tiroberta-geezswitch",
-    "id": "fgaim/tiroberta-geezswitch",
-    "projectId": "pjt_13566061d2d975c0e9c8b06f6641b5d2",
-    "dl": 8
-   }
-  ],
-  "topRepos": [
-   {
-    "name": "fgaim/HornMorpho",
-    "url": "https://github.com/fgaim/HornMorpho",
-    "stars": 12,
-    "desc": "Morphological analysis and generation of Amharic, Oromo, and Tigrinya"
-   },
-   {
-    "name": "fgaim/TiALD",
-    "url": "https://github.com/fgaim/TiALD",
-    "stars": 10,
-    "desc": "A Multi-task Benchmark for Abusive Language Detection in Tigrinya Social Media"
-   },
-   {
-    "name": "fgaim/Tigrinya-PLMs",
-    "url": "https://github.com/fgaim/Tigrinya-PLMs",
-    "stars": 8,
-    "desc": "Monolingual Pre-trained Language Models for Tigrinya"
-   },
-   {
-    "name": "fgaim/TiQuAD",
-    "url": "https://github.com/fgaim/TiQuAD",
-    "stars": 3,
-    "desc": "Tigrinya Question-Answering Benchmark Dataset"
-   },
-   {
-    "name": "fgaim/tigrinya-numbers",
-    "url": "https://github.com/fgaim/tigrinya-numbers",
-    "stars": 2,
-    "desc": "Python package to convert numbers to Tigrinya words"
-   }
-  ],
   "topSpaces": []
  },
  {
@@ -388,14 +316,21 @@
    "Tigrinya"
   ],
   "counts": {
-   "models": 0,
+   "models": 1,
    "datasets": 1,
    "spaces": 0,
    "repos": 6
   },
-  "downloadsMonthly": 191,
+  "downloadsMonthly": 314,
   "likes": 37,
-  "topModels": [],
+  "topModels": [
+   {
+    "name": "Amharic-llama-base-model",
+    "id": "EthioNLP/Amharic-llama-base-model",
+    "projectId": "pjt_854d3cabb51619611beab8666008559c",
+    "dl": 113
+   }
+  ],
   "topRepos": [
    {
     "name": "EthioNLP/Ethiopian-Language-Survey",
@@ -437,6 +372,78 @@
   "topSpaces": []
  },
  {
+  "slug": "fgaim",
+  "key": "fgaim",
+  "name": "fgaim",
+  "kind": "individual",
+  "desc": "GLOCR: GeezLab OCR Dataset Overview GLOCR is a Text Recognition (TR) and Optical Character Recognition (OCR) dataset for the Tigrinya language. The dataset contains a total of 661K image-label pairs f",
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [
+   "Tigrinya"
+  ],
+  "counts": {
+   "models": 2,
+   "datasets": 3,
+   "spaces": 0,
+   "repos": 5
+  },
+  "downloadsMonthly": 387,
+  "likes": 42,
+  "topModels": [
+   {
+    "name": "tielectra-geezswitch",
+    "id": "fgaim/tielectra-geezswitch",
+    "projectId": "pjt_53fc6e438623abf62ed5c71b1e424144",
+    "dl": 13
+   },
+   {
+    "name": "tiroberta-geezswitch",
+    "id": "fgaim/tiroberta-geezswitch",
+    "projectId": "pjt_13566061d2d975c0e9c8b06f6641b5d2",
+    "dl": 11
+   }
+  ],
+  "topRepos": [
+   {
+    "name": "fgaim/HornMorpho",
+    "url": "https://github.com/fgaim/HornMorpho",
+    "stars": 12,
+    "desc": "Morphological analysis and generation of Amharic, Oromo, and Tigrinya"
+   },
+   {
+    "name": "fgaim/TiALD",
+    "url": "https://github.com/fgaim/TiALD",
+    "stars": 10,
+    "desc": "A Multi-task Benchmark for Abusive Language Detection in Tigrinya Social Media"
+   },
+   {
+    "name": "fgaim/Tigrinya-PLMs",
+    "url": "https://github.com/fgaim/Tigrinya-PLMs",
+    "stars": 8,
+    "desc": "Monolingual Pre-trained Language Models for Tigrinya"
+   },
+   {
+    "name": "fgaim/TiQuAD",
+    "url": "https://github.com/fgaim/TiQuAD",
+    "stars": 3,
+    "desc": "Tigrinya Question-Answering Benchmark Dataset"
+   },
+   {
+    "name": "fgaim/tigrinya-numbers",
+    "url": "https://github.com/fgaim/tigrinya-numbers",
+    "stars": 2,
+    "desc": "Python package to convert numbers to Tigrinya words"
+   }
+  ],
+  "topSpaces": []
+ },
+ {
   "slug": "rasyosef",
   "key": "rasyosef",
   "name": "rasyosef",
@@ -454,42 +461,42 @@
   ],
   "counts": {
    "models": 11,
-   "datasets": 2,
+   "datasets": 1,
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 4300,
-  "likes": 13,
+  "downloadsMonthly": 3939,
+  "likes": 10,
   "topModels": [
    {
     "name": "Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
     "id": "rasyosef/Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
     "projectId": "pjt_2752c4b336e9fbc13991152efe61b5aa",
-    "dl": 790
+    "dl": 810
    },
    {
     "name": "Llama-3.2-1B-Amharic-Instruct",
     "id": "rasyosef/Llama-3.2-1B-Amharic-Instruct",
     "projectId": "pjt_c98e4e697cb1d173803cc9d6627c4858",
-    "dl": 574
-   },
-   {
-    "name": "roberta-base-amharic",
-    "id": "rasyosef/roberta-base-amharic",
-    "projectId": "pjt_c4d3058dad5aeb71baca780368536738",
-    "dl": 540
+    "dl": 563
    },
    {
     "name": "Llama-3.2-1B-Amharic",
     "id": "rasyosef/Llama-3.2-1B-Amharic",
     "projectId": "pjt_19233d64ab337c516b4651f3a7a94e90",
-    "dl": 481
+    "dl": 494
    },
    {
     "name": "Llama-3.2-400M-Amharic",
     "id": "rasyosef/Llama-3.2-400M-Amharic",
     "projectId": "pjt_66810a2ea9349a87375f450577e1fc05",
-    "dl": 467
+    "dl": 444
+   },
+   {
+    "name": "roberta-base-amharic",
+    "id": "rasyosef/roberta-base-amharic",
+    "projectId": "pjt_c4d3058dad5aeb71baca780368536738",
+    "dl": 430
    }
   ],
   "topRepos": [],
@@ -517,7 +524,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 894,
+  "downloadsMonthly": 902,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -543,7 +550,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 41,
+  "downloadsMonthly": 39,
   "likes": 1,
   "topModels": [
    {
@@ -553,16 +560,16 @@
     "dl": 11
    },
    {
-    "name": "fasttext-tigrinya",
-    "id": "Hailay/fasttext-tigrinya",
-    "projectId": "pjt_35c75082b3dc86b9f3a523f16180ce67",
-    "dl": 10
-   },
-   {
     "name": "entimt-en-tigrinya-mt",
     "id": "Hailay/entimt-en-tigrinya-mt",
     "projectId": "pjt_8d8c81b139ca560558b56c9f884dafe5",
     "dl": 9
+   },
+   {
+    "name": "fasttext-tigrinya",
+    "id": "Hailay/fasttext-tigrinya",
+    "projectId": "pjt_35c75082b3dc86b9f3a523f16180ce67",
+    "dl": 8
    },
    {
     "name": "Geez_word2vec_skipgram.model",
@@ -728,6 +735,55 @@
   "topSpaces": []
  },
  {
+  "slug": "badrex",
+  "key": "badrex",
+  "name": "badrex",
+  "kind": "individual",
+  "desc": "Ethio Speech Copus — Afrivoices Ethiopian 📌 Overview The Ethio Speech Corpus dataset is a multilingual speech corpus containing audio–text pairs across five Ethiopian languages. It is designed to sup",
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [
+   "Afaan Oromo",
+   "Amharic",
+   "Tigrinya"
+  ],
+  "counts": {
+   "models": 3,
+   "datasets": 5,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 7257,
+  "likes": 11,
+  "topModels": [
+   {
+    "name": "Ethio-ASR-amharic",
+    "id": "badrex/Ethio-ASR-amharic",
+    "projectId": "pjt_d3cd3ddc412f6df1adcdc037723e2074",
+    "dl": 4103
+   },
+   {
+    "name": "Ethio-ASR-tigrinya",
+    "id": "badrex/Ethio-ASR-tigrinya",
+    "projectId": "pjt_d1f51036b00a7d98a24695f0305b4e15",
+    "dl": 933
+   },
+   {
+    "name": "Ethio-ASR-oromo",
+    "id": "badrex/Ethio-ASR-oromo",
+    "projectId": "pjt_b0c09e4800b0c6de90388df940b75fdf",
+    "dl": 128
+   }
+  ],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
   "slug": "naolbm",
   "key": "naolbm",
   "name": "NaolBM",
@@ -749,14 +805,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 633,
+  "downloadsMonthly": 628,
   "likes": 1,
   "topModels": [
    {
     "name": "Qwen3-VL-4B-Instruct-geez-tokenizer-extended-v1",
     "id": "NaolBM/Qwen3-VL-4B-Instruct-geez-tokenizer-extended-v1",
     "projectId": "pjt_8d44e0d5244e74987df6c1adfad97a24",
-    "dl": 15
+    "dl": 14
    },
    {
     "name": "qwen3-VL-4B-geez-Base",
@@ -768,7 +824,7 @@
     "name": "qwen3-VL-4B-Geez",
     "id": "NaolBM/qwen3-VL-4B-Geez",
     "projectId": "pjt_f6681fc4bccca0833eeb3a01f84fdc3c",
-    "dl": 11
+    "dl": 10
    },
    {
     "name": "Oromo-BBPE",
@@ -781,55 +837,6 @@
     "id": "NaolBM/Geez-BBPE",
     "projectId": "pjt_003bec38a0e281169c82e9404c616119",
     "dl": 0
-   }
-  ],
-  "topRepos": [],
-  "topSpaces": []
- },
- {
-  "slug": "badrex",
-  "key": "badrex",
-  "name": "badrex",
-  "kind": "individual",
-  "desc": "Ethio Speech Copus — Afrivoices Ethiopian 📌 Overview The Ethio Speech Corpus dataset is a multilingual speech corpus containing audio–text pairs across five Ethiopian languages. It is designed to sup",
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [
-   "Afaan Oromo",
-   "Amharic",
-   "Tigrinya"
-  ],
-  "counts": {
-   "models": 3,
-   "datasets": 4,
-   "spaces": 0,
-   "repos": 0
-  },
-  "downloadsMonthly": 6930,
-  "likes": 11,
-  "topModels": [
-   {
-    "name": "Ethio-ASR-amharic",
-    "id": "badrex/Ethio-ASR-amharic",
-    "projectId": "pjt_d3cd3ddc412f6df1adcdc037723e2074",
-    "dl": 4081
-   },
-   {
-    "name": "Ethio-ASR-tigrinya",
-    "id": "badrex/Ethio-ASR-tigrinya",
-    "projectId": "pjt_d1f51036b00a7d98a24695f0305b4e15",
-    "dl": 787
-   },
-   {
-    "name": "Ethio-ASR-oromo",
-    "id": "badrex/Ethio-ASR-oromo",
-    "projectId": "pjt_b0c09e4800b0c6de90388df940b75fdf",
-    "dl": 121
    }
   ],
   "topRepos": [],
@@ -855,7 +862,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 598,
+  "downloadsMonthly": 592,
   "likes": 1,
   "topModels": [
    {
@@ -898,7 +905,7 @@
    "spaces": 0,
    "repos": 1
   },
-  "downloadsMonthly": 855,
+  "downloadsMonthly": 875,
   "likes": 9,
   "topModels": [],
   "topRepos": [
@@ -933,7 +940,7 @@
    "spaces": 0,
    "repos": 2
   },
-  "downloadsMonthly": 290,
+  "downloadsMonthly": 311,
   "likes": 16,
   "topModels": [],
   "topRepos": [
@@ -988,16 +995,16 @@
     "dl": 26
    },
    {
-    "name": "gemma-3-4b-tigrinya",
-    "id": "luel/gemma-3-4b-tigrinya",
-    "projectId": "pjt_4d3b3b097b26819a2a479dcc9ade578d",
-    "dl": 14
-   },
-   {
     "name": "gemma-3-4b-tigrinya-qa",
     "id": "luel/gemma-3-4b-tigrinya-qa",
     "projectId": "pjt_43786093cf2c9edf56dc67a4afe764be",
-    "dl": 14
+    "dl": 15
+   },
+   {
+    "name": "gemma-3-4b-tigrinya",
+    "id": "luel/gemma-3-4b-tigrinya",
+    "projectId": "pjt_4d3b3b097b26819a2a479dcc9ade578d",
+    "dl": 13
    }
   ],
   "topRepos": [],
@@ -1182,20 +1189,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 9148,
-  "likes": 42,
+  "downloadsMonthly": 9230,
+  "likes": 43,
   "topModels": [
    {
     "name": "hohe-asr-amharic",
     "id": "snapwre/hohe-asr-amharic",
     "projectId": "pjt_219f2ff7ddad9f098361264d5acaab7c",
-    "dl": 7544
+    "dl": 7605
    },
    {
     "name": "hohe-asr-afaan-oromo",
     "id": "snapwre/hohe-asr-afaan-oromo",
     "projectId": "pjt_680b84b9a508fef93d3bfc7e5ba8d066",
-    "dl": 31
+    "dl": 54
    }
   ],
   "topRepos": [],
@@ -1223,7 +1230,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 95,
+  "downloadsMonthly": 79,
   "likes": 0,
   "topModels": [
    {
@@ -1271,14 +1278,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 221,
+  "downloadsMonthly": 224,
   "likes": 0,
   "topModels": [
    {
     "name": "deepseek_ocr_ethiopian_legal_FULL",
     "id": "Tcyber/deepseek_ocr_ethiopian_legal_FULL",
     "projectId": "pjt_0cb4aad3c5a3b9b3205f9fe38dc699e7",
-    "dl": 25
+    "dl": 23
    },
    {
     "name": "deepseek_ocr_ethiopian_legal",
@@ -1310,26 +1317,26 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 703,
+  "downloadsMonthly": 625,
   "likes": 4,
   "topModels": [
    {
     "name": "bert-base-multilingual-cased-finetuned-amharic",
     "id": "Davlan/bert-base-multilingual-cased-finetuned-amharic",
     "projectId": "pjt_b61300e5be6cb2512808e2947f92c154",
-    "dl": 302
+    "dl": 281
    },
    {
     "name": "xlm-roberta-base-finetuned-amharic",
     "id": "Davlan/xlm-roberta-base-finetuned-amharic",
     "projectId": "pjt_99365ae37e0156be870215bc358f235d",
-    "dl": 226
+    "dl": 216
    },
    {
     "name": "xlm-roberta-large-finetuned-amharic",
     "id": "Davlan/xlm-roberta-large-finetuned-amharic",
     "projectId": "pjt_659189baafef843c3fff688b857fbbef",
-    "dl": 175
+    "dl": 128
    }
   ],
   "topRepos": [],
@@ -1355,25 +1362,70 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 78,
+  "downloadsMonthly": 71,
   "likes": 1,
   "topModels": [
    {
     "name": "VITS-OpenBible-Oromo",
     "id": "multilingual-tts/VITS-OpenBible-Oromo",
     "projectId": "pjt_6c9f58c40ab795b047da820617a08d46",
-    "dl": 45
+    "dl": 39
    },
    {
     "name": "F5-TTS-OpenBible-Oromo",
     "id": "multilingual-tts/F5-TTS-OpenBible-Oromo",
     "projectId": "pjt_e500654e3481a0dd87e3dc4a5e1b655d",
-    "dl": 33
+    "dl": 32
    },
    {
     "name": "EveryVoice-OpenBible-Oromo",
     "id": "multilingual-tts/EveryVoice-OpenBible-Oromo",
     "projectId": "pjt_ba27de3a1ee6d53fd607875dbcaf31ed",
+    "dl": 0
+   }
+  ],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
+  "slug": "1921guddi",
+  "key": "1921guddi",
+  "name": "1921guddi",
+  "kind": "individual",
+  "desc": null,
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [],
+  "counts": {
+   "models": 3,
+   "datasets": 0,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 2964,
+  "likes": 0,
+  "topModels": [
+   {
+    "name": "ethiopian-traffic-sign-yolo11",
+    "id": "1921guddi/ethiopian-traffic-sign-yolo11",
+    "projectId": "pjt_5ee98fa3f002e400e826bc4573737e9e",
+    "dl": 2038
+   },
+   {
+    "name": "GB-ethiopian-traffic-sign-yolo11",
+    "id": "1921guddi/GB-ethiopian-traffic-sign-yolo11",
+    "projectId": "pjt_2b99fcb197b8750fca9427696dfb7e76",
+    "dl": 926
+   },
+   {
+    "name": "gb1-ethiopian-traffic-sign-yolo11",
+    "id": "1921guddi/gb1-ethiopian-traffic-sign-yolo11",
+    "projectId": "pjt_bfbc659073563a3b2052e534c1a17f8b",
     "dl": 0
    }
   ],
@@ -1400,26 +1452,26 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1016,
+  "downloadsMonthly": 1142,
   "likes": 1,
   "topModels": [
    {
     "name": "Ethiopia_sdxl_lora",
     "id": "obann001/Ethiopia_sdxl_lora",
     "projectId": "pjt_fa1c934ebdaf82cc04b3bd484e49fc76",
-    "dl": 583
+    "dl": 705
    },
    {
     "name": "Ethiopia_Flux_LoRA",
     "id": "obann001/Ethiopia_Flux_LoRA",
     "projectId": "pjt_9a975c39886635aaf322bab4c05dba92",
-    "dl": 286
+    "dl": 292
    },
    {
     "name": "Ethiopia_V2_sdxl_lora",
     "id": "obann001/Ethiopia_V2_sdxl_lora",
     "projectId": "pjt_c05e38366967c220478670268387670a",
-    "dl": 147
+    "dl": 145
    }
   ],
   "topRepos": [],
@@ -1445,7 +1497,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1183,
+  "downloadsMonthly": 1228,
   "likes": 0,
   "topModels": [
    {
@@ -1478,14 +1530,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 7,
+  "downloadsMonthly": 6,
   "likes": 0,
   "topModels": [
    {
     "name": "Saba_Ethiopia",
     "id": "modeltrainer1/Saba_Ethiopia",
     "projectId": "pjt_78a5456c2efecf6f29d957782d96cb2f",
-    "dl": 7
+    "dl": 6
    },
    {
     "name": "Saba-Ethiopia",
@@ -1523,14 +1575,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 874,
+  "downloadsMonthly": 871,
   "likes": 1,
   "topModels": [
    {
     "name": "AmharicRoBERTa",
     "id": "israel/AmharicRoBERTa",
     "projectId": "pjt_5f73702ffd1253d3f3745a1a7b10e827",
-    "dl": 130
+    "dl": 119
    }
   ],
   "topRepos": [],
@@ -1560,20 +1612,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1193,
+  "downloadsMonthly": 1208,
   "likes": 2,
   "topModels": [
    {
     "name": "addis-scribe-oromo-streaming",
     "id": "addisai/addis-scribe-oromo-streaming",
     "projectId": "pjt_d1c879821606567b3d54d9e699dc2d79",
-    "dl": 216
+    "dl": 227
    },
    {
     "name": "addis-scribe-tigrinya-streaming",
     "id": "addisai/addis-scribe-tigrinya-streaming",
     "projectId": "pjt_835c93bca4beca616d3cce95adad1b10",
-    "dl": 35
+    "dl": 34
    }
   ],
   "topRepos": [],
@@ -1584,7 +1636,7 @@
   "key": "leyuamharic",
   "name": "leyu-amharic",
   "kind": "individual",
-  "desc": "Leyu Amharic - Addis Ababa Dialect Speech Corpus Dataset Description This dataset is a curated parallel speech corpus consisting of audio recordings paired with corresponding text transcripts, focused",
+  "desc": "Leyu Amharic - Gojjam Dialect Speech Corpus Dataset Description This dataset is a curated parallel speech corpus consisting of audio recordings paired with corresponding text transcripts, focused on t",
   "website": null,
   "github": null,
   "hfOrg": null,
@@ -1601,7 +1653,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1492,
+  "downloadsMonthly": 1467,
   "likes": 5,
   "topModels": [],
   "topRepos": [],
@@ -1630,48 +1682,9 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1332,
+  "downloadsMonthly": 1446,
   "likes": 4,
   "topModels": [],
-  "topRepos": [],
-  "topSpaces": []
- },
- {
-  "slug": "abittee",
-  "key": "abittee",
-  "name": "Abittee",
-  "kind": "individual",
-  "desc": null,
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [],
-  "counts": {
-   "models": 2,
-   "datasets": 0,
-   "spaces": 0,
-   "repos": 0
-  },
-  "downloadsMonthly": 693,
-  "likes": 0,
-  "topModels": [
-   {
-    "name": "amharic-speech-to-text-efa-v1-coreml",
-    "id": "Abittee/amharic-speech-to-text-efa-v1-coreml",
-    "projectId": "pjt_c458acf77bf31fafa097f7b855fecfe5",
-    "dl": 561
-   },
-   {
-    "name": "amharic-speech-to-text-efa-v1",
-    "id": "Abittee/amharic-speech-to-text-efa-v1",
-    "projectId": "pjt_51bd3f3940c52a7007466599711623e8",
-    "dl": 132
-   }
-  ],
   "topRepos": [],
   "topSpaces": []
  },
@@ -1697,53 +1710,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1136,
+  "downloadsMonthly": 1205,
   "likes": 1,
   "topModels": [
    {
     "name": "Amharic-ASR-v3",
     "id": "SaarAI/Amharic-ASR-v3",
     "projectId": "pjt_c379b4045f8e21f7a1d1be3d5dc1bc5d",
-    "dl": 422
-   }
-  ],
-  "topRepos": [],
-  "topSpaces": []
- },
- {
-  "slug": "buzzasr",
-  "key": "buzzasr",
-  "name": "BuzzASR",
-  "kind": "individual",
-  "desc": null,
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [],
-  "counts": {
-   "models": 2,
-   "datasets": 0,
-   "spaces": 0,
-   "repos": 0
-  },
-  "downloadsMonthly": 254,
-  "likes": 0,
-  "topModels": [
-   {
-    "name": "amharic",
-    "id": "BuzzASR/amharic",
-    "projectId": "pjt_8d1ea9a49ea40cb1956dd9abc71d7291",
-    "dl": 185
-   },
-   {
-    "name": "oromo",
-    "id": "BuzzASR/oromo",
-    "projectId": "pjt_a0a31fcf64e8ac5c39eeed5c85f0cc10",
-    "dl": 69
+    "dl": 445
    }
   ],
   "topRepos": [],
@@ -1769,20 +1743,59 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 182,
+  "downloadsMonthly": 185,
   "likes": 0,
   "topModels": [
    {
     "name": "cosyvoice2-amharic",
     "id": "gabar-tech/cosyvoice2-amharic",
     "projectId": "pjt_f0175f6bf78ed8f267ad1b2081d0f659",
-    "dl": 182
+    "dl": 185
    },
    {
     "name": "chatterbox-afaan-oromo",
     "id": "gabar-tech/chatterbox-afaan-oromo",
     "projectId": "pjt_67ebec8b86d6e98f153ef7d906cdbd65",
     "dl": 0
+   }
+  ],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
+  "slug": "buzzasr",
+  "key": "buzzasr",
+  "name": "BuzzASR",
+  "kind": "individual",
+  "desc": null,
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [],
+  "counts": {
+   "models": 2,
+   "datasets": 0,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 255,
+  "likes": 0,
+  "topModels": [
+   {
+    "name": "amharic",
+    "id": "BuzzASR/amharic",
+    "projectId": "pjt_8d1ea9a49ea40cb1956dd9abc71d7291",
+    "dl": 181
+   },
+   {
+    "name": "oromo",
+    "id": "BuzzASR/oromo",
+    "projectId": "pjt_a0a31fcf64e8ac5c39eeed5c85f0cc10",
+    "dl": 74
    }
   ],
   "topRepos": [],
@@ -1925,20 +1938,20 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 200,
+  "downloadsMonthly": 104,
   "likes": 0,
   "topModels": [
    {
     "name": "tigrinya-trocrprinted",
     "id": "Yonatanhaile2026/tigrinya-trocrprinted",
     "projectId": "pjt_6e242bf3a1db3274bdc2e150126b3943",
-    "dl": 117
+    "dl": 69
    },
    {
     "name": "tigrinya-trocrhandwritten",
     "id": "Yonatanhaile2026/tigrinya-trocrhandwritten",
     "projectId": "pjt_c6421ca87a9ff5c128a4406b9337d79b",
-    "dl": 83
+    "dl": 35
    }
   ],
   "topRepos": [],
@@ -1964,7 +1977,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 50,
+  "downloadsMonthly": 48,
   "likes": 0,
   "topModels": [
    {
@@ -1977,7 +1990,7 @@
     "name": "tigrinya-human-model",
     "id": "lamekyemane09/tigrinya-human-model",
     "projectId": "pjt_ef58031371b0a0d650829697b2e61675",
-    "dl": 19
+    "dl": 17
    }
   ],
   "topRepos": [],
@@ -2003,14 +2016,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 5,
+  "downloadsMonthly": 3,
   "likes": 0,
   "topModels": [
    {
     "name": "tigrinya-tts-model",
     "id": "husnainbinmunawar/tigrinya-tts-model",
     "projectId": "pjt_ffec06377279d002aa4383b3f780702c",
-    "dl": 5
+    "dl": 3
    },
    {
     "name": "tigrinya_tts",
@@ -2120,7 +2133,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 74,
+  "downloadsMonthly": 66,
   "likes": 0,
   "topModels": [
    {
@@ -2173,45 +2186,6 @@
   "topSpaces": []
  },
  {
-  "slug": "1921guddi",
-  "key": "1921guddi",
-  "name": "1921guddi",
-  "kind": "individual",
-  "desc": null,
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [],
-  "counts": {
-   "models": 2,
-   "datasets": 0,
-   "spaces": 0,
-   "repos": 0
-  },
-  "downloadsMonthly": 1410,
-  "likes": 0,
-  "topModels": [
-   {
-    "name": "ethiopian-traffic-sign-yolo11",
-    "id": "1921guddi/ethiopian-traffic-sign-yolo11",
-    "projectId": "pjt_5ee98fa3f002e400e826bc4573737e9e",
-    "dl": 930
-   },
-   {
-    "name": "GB-ethiopian-traffic-sign-yolo11",
-    "id": "1921guddi/GB-ethiopian-traffic-sign-yolo11",
-    "projectId": "pjt_2b99fcb197b8750fca9427696dfb7e76",
-    "dl": 480
-   }
-  ],
-  "topRepos": [],
-  "topSpaces": []
- },
- {
   "slug": "ethiospeech01",
   "key": "ethiospeech01",
   "name": "ethiospeech01",
@@ -2231,7 +2205,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 13,
+  "downloadsMonthly": 12,
   "likes": 0,
   "topModels": [
    {
@@ -2244,9 +2218,38 @@
     "name": "whisper-lora-v3-ethiopian",
     "id": "ethiospeech01/whisper-lora-v3-ethiopian",
     "projectId": "pjt_f11eaa9cb5faa495b529abb71def01f4",
-    "dl": 5
+    "dl": 4
    }
   ],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
+  "slug": "saillab",
+  "key": "saillab",
+  "name": "saillab",
+  "kind": "individual",
+  "desc": "This repository contains the dataset used for the TaCo paper. The dataset follows the style outlined in the TaCo paper, as follows: { \"instruction\": \"instruction in xx\", \"input\": \"input in xx\", \"outpu",
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [
+   "Afaan Oromo",
+   "Tigrinya"
+  ],
+  "counts": {
+   "models": 0,
+   "datasets": 4,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 145,
+  "likes": 1,
+  "topModels": [],
   "topRepos": [],
   "topSpaces": []
  },
@@ -4978,14 +4981,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1022,
+  "downloadsMonthly": 987,
   "likes": 15,
   "topModels": [
    {
     "name": "omnivoice-amharic",
     "id": "Lab-et/omnivoice-amharic",
     "projectId": "pjt_b5659ea74be5d58d692c0cffcc9cf241",
-    "dl": 528
+    "dl": 487
    }
   ],
   "topRepos": [],
@@ -5013,14 +5016,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1007,
+  "downloadsMonthly": 952,
   "likes": 4,
   "topModels": [
    {
     "name": "whisper-amharic-small-v2",
     "id": "chappM/whisper-amharic-small-v2",
     "projectId": "pjt_c997a03eb66dd70763f447f07268ef6b",
-    "dl": 201
+    "dl": 188
    }
   ],
   "topRepos": [],
@@ -5049,49 +5052,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1808,
+  "downloadsMonthly": 1772,
   "likes": 0,
   "topModels": [
    {
     "name": "Qwen3.5-4B-Amharic-32k-StageA-Merged",
     "id": "abdukuzi45/Qwen3.5-4B-Amharic-32k-StageA-Merged",
     "projectId": "pjt_d6900ed3ce2ed14e5fe67df8323fd7c8",
-    "dl": 141
-   }
-  ],
-  "topRepos": [],
-  "topSpaces": []
- },
- {
-  "slug": "b1n1yam",
-  "key": "b1n1yam",
-  "name": "b1n1yam",
-  "kind": "individual",
-  "desc": "Afaan Oromo TTS Configs default Splits train Columns id speaker_id text transcription language gender audio",
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [
-   "Afaan Oromo"
-  ],
-  "counts": {
-   "models": 1,
-   "datasets": 1,
-   "spaces": 0,
-   "repos": 0
-  },
-  "downloadsMonthly": 190,
-  "likes": 0,
-  "topModels": [
-   {
-    "name": "shook-medium-amharic-2k",
-    "id": "b1n1yam/shook-medium-amharic-2k",
-    "projectId": "pjt_bf599f30cbc9f0349cd42159cb990a72",
-    "dl": 114
+    "dl": 118
    }
   ],
   "topRepos": [],
@@ -5119,7 +5087,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 166,
+  "downloadsMonthly": 149,
   "likes": 3,
   "topModels": [
    {
@@ -5155,7 +5123,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 135,
+  "downloadsMonthly": 130,
   "likes": 5,
   "topModels": [
    {
@@ -5188,7 +5156,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 13,
+  "downloadsMonthly": 11,
   "likes": 0,
   "topModels": [
    {
@@ -5223,25 +5191,25 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 374,
+  "downloadsMonthly": 385,
   "likes": 0,
   "topModels": [
    {
     "name": "nemotron35-asr-ethiopian-5lang-v100",
     "id": "demeleww/nemotron35-asr-ethiopian-5lang-v100",
     "projectId": "pjt_c9f320f783a07684e4466e544c18150d",
-    "dl": 72
+    "dl": 66
    }
   ],
   "topRepos": [],
   "topSpaces": []
  },
  {
-  "slug": "saillab",
-  "key": "saillab",
-  "name": "saillab",
+  "slug": "professor",
+  "key": "professor",
+  "name": "Professor",
   "kind": "individual",
-  "desc": "This repository contains the dataset used for the TaCo paper. The dataset follows the style outlined in the TaCo paper, as follows: { \"instruction\": \"instruction in xx\", \"input\": \"input in xx\", \"outpu",
+  "desc": "Amharic Speech Data (Pooled) A ~189.2-hour Amharic speech corpus, drawn from a single source (Afrivoice Ethiopia) and filtered to only genuinely transcribed audio. Part of the AfroNet multi-language T",
   "website": null,
   "github": null,
   "hfOrg": null,
@@ -5251,6 +5219,7 @@
   "featured": false,
   "langs": [
    "Afaan Oromo",
+   "Amharic",
    "Tigrinya"
   ],
   "counts": {
@@ -5259,8 +5228,38 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 135,
-  "likes": 1,
+  "downloadsMonthly": 379,
+  "likes": 0,
+  "topModels": [],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
+  "slug": "labari-voice",
+  "key": "labarivoice",
+  "name": "labari-voice",
+  "kind": "individual",
+  "desc": "Oromo speech dataset Proprietary Oromo speech, recorded in Ethiopia with native speakers under contract. Audio, transcription and translation, licensed for commercial AI use. Request access on labari.",
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [
+   "Afaan Oromo",
+   "Amharic",
+   "Tigrinya"
+  ],
+  "counts": {
+   "models": 0,
+   "datasets": 3,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 137,
+  "likes": 0,
   "topModels": [],
   "topRepos": [],
   "topSpaces": []
@@ -5291,37 +5290,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 248,
-  "likes": 0,
-  "topModels": [],
-  "topRepos": [],
-  "topSpaces": []
- },
- {
-  "slug": "labari-voice",
-  "key": "labarivoice",
-  "name": "labari-voice",
-  "kind": "individual",
-  "desc": "Oromo speech dataset Proprietary Oromo speech, recorded in Ethiopia with native speakers under contract. Audio, transcription and translation, licensed for commercial AI use. Request access on labari.",
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [
-   "Afaan Oromo",
-   "Amharic",
-   "Tigrinya"
-  ],
-  "counts": {
-   "models": 0,
-   "datasets": 3,
-   "spaces": 0,
-   "repos": 0
-  },
-  "downloadsMonthly": 129,
+  "downloadsMonthly": 237,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -5347,14 +5316,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 7236,
+  "downloadsMonthly": 7206,
   "likes": 6,
   "topModels": [
    {
     "name": "wav2vec2-large-xlsr-53-amharic",
     "id": "agkphysics/wav2vec2-large-xlsr-53-amharic",
     "projectId": "pjt_46ad4683ffdf2103ab9281836fe3cfd5",
-    "dl": 7236
+    "dl": 7206
    }
   ],
   "topRepos": [],
@@ -5380,14 +5349,47 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 677,
+  "downloadsMonthly": 687,
   "likes": 0,
   "topModels": [
    {
     "name": "Llama-3.2-400M-Amharic-Poems-Stories",
     "id": "yosefw/Llama-3.2-400M-Amharic-Poems-Stories",
     "projectId": "pjt_9d2bfb651863895281f08f4ae17b9989",
-    "dl": 677
+    "dl": 687
+   }
+  ],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
+  "slug": "abittee",
+  "key": "abittee",
+  "name": "Abittee",
+  "kind": "individual",
+  "desc": null,
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [],
+  "counts": {
+   "models": 1,
+   "datasets": 0,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 595,
+  "likes": 0,
+  "topModels": [
+   {
+    "name": "amharic-speech-to-text-efa-v1-coreml",
+    "id": "Abittee/amharic-speech-to-text-efa-v1-coreml",
+    "projectId": "pjt_c458acf77bf31fafa097f7b855fecfe5",
+    "dl": 595
    }
   ],
   "topRepos": [],
@@ -5413,14 +5415,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 392,
+  "downloadsMonthly": 362,
   "likes": 0,
   "topModels": [
    {
     "name": "supra15_amharic_gec_v1g",
     "id": "ntily/supra15_amharic_gec_v1g",
     "projectId": "pjt_ee23bb209266f1c52419437cbd407795",
-    "dl": 392
+    "dl": 362
    }
   ],
   "topRepos": [],
@@ -5446,14 +5448,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 318,
+  "downloadsMonthly": 310,
   "likes": 1,
   "topModels": [
    {
     "name": "amharic-captions-model",
     "id": "kal11/amharic-captions-model",
     "projectId": "pjt_9b028104399af814fe34b749ec62030a",
-    "dl": 318
+    "dl": 310
    }
   ],
   "topRepos": [],
@@ -5479,14 +5481,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 198,
+  "downloadsMonthly": 191,
   "likes": 0,
   "topModels": [
    {
     "name": "whisper-small-amharic",
     "id": "yoniyoni12/whisper-small-amharic",
     "projectId": "pjt_6060844cc2882a3468c1cf83b4c473c6",
-    "dl": 198
+    "dl": 191
    }
   ],
   "topRepos": [],
@@ -5512,14 +5514,47 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 151,
+  "downloadsMonthly": 158,
   "likes": 0,
   "topModels": [
    {
     "name": "whisper-small-amharic-ct2",
     "id": "daswer123/whisper-small-amharic-ct2",
     "projectId": "pjt_1affc79352da1680ab453590c8311ede",
-    "dl": 151
+    "dl": 158
+   }
+  ],
+  "topRepos": [],
+  "topSpaces": []
+ },
+ {
+  "slug": "ousmanseidaragaw",
+  "key": "ousmanseidaragaw",
+  "name": "Ousmanseidaragaw",
+  "kind": "individual",
+  "desc": null,
+  "website": null,
+  "github": null,
+  "hfOrg": null,
+  "founded": null,
+  "verified": false,
+  "isNew": false,
+  "featured": false,
+  "langs": [],
+  "counts": {
+   "models": 1,
+   "datasets": 0,
+   "spaces": 0,
+   "repos": 0
+  },
+  "downloadsMonthly": 144,
+  "likes": 0,
+  "topModels": [
+   {
+    "name": "amharic-afroxlmr-absa",
+    "id": "Ousmanseidaragaw/amharic-afroxlmr-absa",
+    "projectId": "pjt_819b088e69bf48fd18062b95fdd82607",
+    "dl": 144
    }
   ],
   "topRepos": [],
@@ -5611,14 +5646,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 32,
+  "downloadsMonthly": 31,
   "likes": 1,
   "topModels": [
    {
     "name": "oromo-xtts-release",
     "id": "HailuKD/oromo-xtts-release",
     "projectId": "pjt_6b55e43c5dd0c4c2ca7d6f1f762df3c5",
-    "dl": 32
+    "dl": 31
    }
   ],
   "topRepos": [],
@@ -5941,14 +5976,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 15,
+  "downloadsMonthly": 14,
   "likes": 0,
   "topModels": [
    {
     "name": "gpt2-tigrinya-lora",
     "id": "Abrhaley/gpt2-tigrinya-lora",
     "projectId": "pjt_a3c80d19092c0a3df8814c74e7ff9b60",
-    "dl": 15
+    "dl": 14
    }
   ],
   "topRepos": [],
@@ -6007,14 +6042,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 2,
+  "downloadsMonthly": 1,
   "likes": 0,
   "topModels": [
    {
     "name": "afro-xlmr-large-tigrinya-news",
     "id": "Abelex/afro-xlmr-large-tigrinya-news",
     "projectId": "pjt_da120a3f6827c538b2dc936def92fca3",
-    "dl": 2
+    "dl": 1
    }
   ],
   "topRepos": [],
@@ -6502,14 +6537,14 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 10,
+  "downloadsMonthly": 11,
   "likes": 0,
   "topModels": [
    {
     "name": "spillover-nile_source_ethiopia",
     "id": "cds-jb/spillover-nile_source_ethiopia",
     "projectId": "pjt_f4770c1a7e89f7f41999731551d3f893",
-    "dl": 10
+    "dl": 11
    }
   ],
   "topRepos": [],
@@ -6603,7 +6638,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 811,
+  "downloadsMonthly": 767,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6634,36 +6669,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1964,
-  "likes": 0,
-  "topModels": [],
-  "topRepos": [],
-  "topSpaces": []
- },
- {
-  "slug": "professor",
-  "key": "professor",
-  "name": "Professor",
-  "kind": "individual",
-  "desc": "Oromo Speech Data (Pooled) A ~189.2-hour Afaan Oromo speech corpus, drawn from a single source (Afrivoice Ethiopia) and filtered to only genuinely transcribed audio. Part of the AfroNet multi-language",
-  "website": null,
-  "github": null,
-  "hfOrg": null,
-  "founded": null,
-  "verified": false,
-  "isNew": false,
-  "featured": false,
-  "langs": [
-   "Afaan Oromo",
-   "Tigrinya"
-  ],
-  "counts": {
-   "models": 0,
-   "datasets": 2,
-   "spaces": 0,
-   "repos": 0
-  },
-  "downloadsMonthly": 248,
+  "downloadsMonthly": 760,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6692,7 +6698,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 341,
+  "downloadsMonthly": 330,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6724,7 +6730,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 169,
+  "downloadsMonthly": 176,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6750,7 +6756,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 65,
+  "downloadsMonthly": 63,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6779,7 +6785,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 1245,
+  "downloadsMonthly": 1146,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6807,7 +6813,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 313,
+  "downloadsMonthly": 299,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
@@ -6836,7 +6842,7 @@
    "spaces": 0,
    "repos": 0
   },
-  "downloadsMonthly": 158,
+  "downloadsMonthly": 146,
   "likes": 0,
   "topModels": [],
   "topRepos": [],
