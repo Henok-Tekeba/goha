@@ -1,216 +1,210 @@
 {
   "topGainers": [
     {
+      "id": "1921guddi/ethiopian-traffic-sign-yolo11",
+      "name": "ethiopian-traffic-sign-yolo11",
+      "org": "1921guddi",
+      "gain": 2146,
+      "growth": 1601,
+      "start": 134,
+      "end": 2280
+    },
+    {
       "id": "agkphysics/wav2vec2-large-xlsr-53-amharic",
       "name": "wav2vec2-large-xlsr-53-amharic",
       "org": "agkphysics",
       "gain": 1939,
       "growth": 37,
-      "start": 5267,
-      "end": 7206
-    },
-    {
-      "id": "1921guddi/ethiopian-traffic-sign-yolo11",
-      "name": "ethiopian-traffic-sign-yolo11",
-      "org": "1921guddi",
-      "gain": 1912,
-      "growth": 1517,
-      "start": 126,
-      "end": 2038
+      "start": 5258,
+      "end": 7197
     },
     {
       "id": "badrex/Ethio-ASR-amharic",
       "name": "Ethio-ASR-amharic",
       "org": "badrex",
-      "gain": 1237,
+      "gain": 1231,
       "growth": 43,
-      "start": 2866,
-      "end": 4103
+      "start": 2881,
+      "end": 4112
     },
     {
       "id": "badrex/Ethio-ASR-tigrinya",
       "name": "Ethio-ASR-tigrinya",
       "org": "badrex",
-      "gain": 438,
-      "growth": 88,
-      "start": 495,
-      "end": 933
+      "gain": 472,
+      "growth": 94,
+      "start": 502,
+      "end": 974
     },
     {
       "id": "obann001/Ethiopia_sdxl_lora",
       "name": "Ethiopia_sdxl_lora",
       "org": "obann001",
-      "gain": 254,
-      "growth": 56,
-      "start": 451,
-      "end": 705
+      "gain": 247,
+      "growth": 51,
+      "start": 482,
+      "end": 729
     },
     {
       "id": "snapwre/hohe-asr-amharic",
       "name": "hohe-asr-amharic",
       "org": "snapwre",
-      "gain": 140,
+      "gain": 156,
       "growth": 2,
-      "start": 7465,
-      "end": 7605
+      "start": 7472,
+      "end": 7628
     },
     {
       "id": "rasyosef/Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
       "name": "Llama-3.2-400M-Amharic-Instruct-Poems-Stories-Wikipedia",
       "org": "rasyosef",
-      "gain": 115,
+      "gain": 117,
       "growth": 17,
-      "start": 695,
-      "end": 810
+      "start": 706,
+      "end": 823
     },
     {
       "id": "Abittee/amharic-speech-to-text-efa-v1-coreml",
       "name": "amharic-speech-to-text-efa-v1-coreml",
       "org": "Abittee",
-      "gain": 92,
+      "gain": 95,
       "growth": 18,
-      "start": 503,
-      "end": 595
+      "start": 527,
+      "end": 622
     },
     {
       "id": "SaarAI/Amharic-ASR-v3",
       "name": "Amharic-ASR-v3",
       "org": "SaarAI",
-      "gain": 77,
-      "growth": 21,
-      "start": 368,
-      "end": 445
-    },
-    {
-      "id": "obann001/Ethiopia_V2_sdxl_lora",
-      "name": "Ethiopia_V2_sdxl_lora",
-      "org": "obann001",
       "gain": 70,
-      "growth": 93,
-      "start": 75,
-      "end": 145
+      "growth": 18,
+      "start": 386,
+      "end": 456
     },
     {
       "id": "yosefw/Llama-3.2-400M-Amharic-Poems-Stories",
       "name": "Llama-3.2-400M-Amharic-Poems-Stories",
       "org": "yosefw",
-      "gain": 67,
+      "gain": 68,
       "growth": 11,
-      "start": 620,
-      "end": 687
+      "start": 631,
+      "end": 699
+    },
+    {
+      "id": "obann001/Ethiopia_V2_sdxl_lora",
+      "name": "Ethiopia_V2_sdxl_lora",
+      "org": "obann001",
+      "gain": 57,
+      "growth": 65,
+      "start": 88,
+      "end": 145
     },
     {
       "id": "gabar-tech/cosyvoice2-amharic",
       "name": "cosyvoice2-amharic",
       "org": "gabar-tech",
-      "gain": 59,
-      "growth": 47,
-      "start": 126,
-      "end": 185
+      "gain": 52,
+      "growth": 39,
+      "start": 132,
+      "end": 184
     },
     {
       "id": "Aregay01/whisper-small-tigrinya-merged",
       "name": "whisper-small-tigrinya-merged",
       "org": "Aregay01",
-      "gain": 43,
-      "growth": 143,
+      "gain": 44,
+      "growth": 147,
       "start": 30,
-      "end": 73
+      "end": 74
     },
     {
       "id": "addisai/addis-scribe-oromo-streaming",
       "name": "addis-scribe-oromo-streaming",
       "org": "addisai",
-      "gain": 19,
-      "growth": 9,
-      "start": 208,
-      "end": 227
-    },
-    {
-      "id": "misterkissi/w2v2-lg-xls-r-300m-oromo",
-      "name": "w2v2-lg-xls-r-300m-oromo",
-      "org": "misterkissi",
-      "gain": 13,
-      "growth": 57,
-      "start": 23,
-      "end": 36
-    },
-    {
-      "id": "froabera/speecht5_afan_oromo_maccaa",
-      "name": "speecht5_afan_oromo_maccaa",
-      "org": "froabera",
-      "gain": 12,
-      "growth": 48,
-      "start": 25,
-      "end": 37
-    },
-    {
-      "id": "BuzzASR/oromo",
-      "name": "oromo",
-      "org": "BuzzASR",
-      "gain": 11,
-      "growth": 17,
-      "start": 63,
-      "end": 74
-    },
-    {
-      "id": "rasyosef/bert-mini-amharic-16k",
-      "name": "bert-mini-amharic-16k",
-      "org": "rasyosef",
-      "gain": 9,
-      "growth": 8,
-      "start": 119,
-      "end": 128
+      "gain": 25,
+      "growth": 12,
+      "start": 210,
+      "end": 235
     },
     {
       "id": "badrex/Ethio-ASR-oromo",
       "name": "Ethio-ASR-oromo",
       "org": "badrex",
-      "gain": 9,
-      "growth": 8,
-      "start": 119,
-      "end": 128
+      "gain": 18,
+      "growth": 15,
+      "start": 122,
+      "end": 140
     },
     {
-      "id": "Dinolh/wav2vec2-large-xlsr-amharic-cv17",
-      "name": "wav2vec2-large-xlsr-amharic-cv17",
-      "org": "Dinolh",
+      "id": "gheero-Leyu/amharic-omnivoice-tts",
+      "name": "amharic-omnivoice-tts",
+      "org": "gheero-Leyu",
+      "gain": 17,
+      "growth": 8,
+      "start": 221,
+      "end": 238
+    },
+    {
+      "id": "Samuael/tigrinya-asr-characters",
+      "name": "tigrinya-asr-characters",
+      "org": "Samuael",
+      "gain": 9,
+      "growth": 113,
+      "start": 8,
+      "end": 17
+    },
+    {
+      "id": "froabera/speecht5_afan_oromo_walloo_raayyaa",
+      "name": "speecht5_afan_oromo_walloo_raayyaa",
+      "org": "froabera",
       "gain": 8,
-      "growth": 7,
-      "start": 114,
-      "end": 122
+      "growth": 24,
+      "start": 34,
+      "end": 42
+    },
+    {
+      "id": "froabera/speecht5_afan_oromo_harargee",
+      "name": "speecht5_afan_oromo_harargee",
+      "org": "froabera",
+      "gain": 8,
+      "growth": 25,
+      "start": 32,
+      "end": 40
+    },
+    {
+      "id": "froabera/speecht5_afan_oromo_maccaa",
+      "name": "speecht5_afan_oromo_maccaa",
+      "org": "froabera",
+      "gain": 8,
+      "growth": 28,
+      "start": 29,
+      "end": 37
     }
   ],
   "milestones": [
     {
-      "id": "badrex/Ethio-ASR-tigrinya",
-      "milestone": 500,
-      "downloads": 933,
-      "date": "2026-12-18"
-    },
-    {
       "id": "1921guddi/ethiopian-traffic-sign-yolo11",
       "milestone": 500,
-      "downloads": 2038,
-      "date": "2026-12-18"
+      "downloads": 2280,
+      "date": "2026-12-19"
     },
     {
       "id": "1921guddi/ethiopian-traffic-sign-yolo11",
       "milestone": 1000,
-      "downloads": 2038,
-      "date": "2026-12-18"
+      "downloads": 2280,
+      "date": "2026-12-19"
     },
     {
       "id": "obann001/Ethiopia_sdxl_lora",
       "milestone": 500,
-      "downloads": 705,
-      "date": "2026-12-18"
+      "downloads": 729,
+      "date": "2026-12-19"
     },
     {
       "id": "obann001/Ethiopia_V2_sdxl_lora",
       "milestone": 100,
       "downloads": 145,
-      "date": "2026-12-18"
+      "date": "2026-12-19"
     }
   ]
 }
