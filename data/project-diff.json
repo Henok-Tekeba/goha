@@ -1,15 +1,71 @@
 {
-  "generatedAt": "2026-12-30T13:56:28.301Z",
+  "generatedAt": "2026-12-31T14:09:20.726Z",
   "previousCount": 476,
-  "currentCount": 476,
+  "currentCount": 479,
   "aliasesAdded": [],
   "disappeared": [
     {
-      "id": "pjt_417cb7f135325ad3ff56a3081568cc3d",
-      "sourceId": "hf:rasyosef/bert-medium-amharic-finetuned-ner",
-      "hfInternalId": "667ccfcf07023962fc4ee6ef",
-      "title": "bert-medium-amharic-finetuned-ner",
-      "category": "NER"
+      "id": "pjt_99365ae37e0156be870215bc358f235d",
+      "sourceId": "hf:Davlan/xlm-roberta-base-finetuned-amharic",
+      "hfInternalId": "621ffdc036468d709f1750d0",
+      "title": "xlm-roberta-base-finetuned-amharic",
+      "category": "Other"
+    },
+    {
+      "id": "pjt_048ffd94a9c0d5fdc3a5e8c75af2f928",
+      "sourceId": "hf:rasyosef/gpt2-small-amharic",
+      "hfInternalId": "668734a4b5f8fdd9f8a56486",
+      "title": "gpt2-small-amharic",
+      "category": "LLM"
+    },
+    {
+      "id": "pjt_dc4a16f9d8f97457e91fdcb9855f3e17",
+      "sourceId": "hf-dataset:rasyosef/amharic-sentences-corpus",
+      "hfInternalId": "66568ecf1544c33c10efe9a5",
+      "title": "amharic-sentences-corpus",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_6078d1e1059b8e0ba75a123d2b818e0e",
+      "sourceId": "hf-dataset:Henok/amharic-qa",
+      "hfInternalId": "65364a30cb8a5a17e7a00154",
+      "title": "amharic-qa",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_36111e55e6cab43c592a13126ea78f31",
+      "sourceId": "hf-dataset:michsethowusu/oromo-tigrinya_sentence-pairs",
+      "hfInternalId": "67e9701a048f3bf1dd35fa13",
+      "title": "oromo-tigrinya_sentence-pairs",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_ac337bb4dd5b53e45bbbd5d6a8f189e5",
+      "sourceId": "hf-dataset:french-datasets/michsethowusu_french-tigrinya_sentence-pairs",
+      "hfInternalId": "682c918608fd63b9f122ce22",
+      "title": "michsethowusu_french-tigrinya_sentence-pairs",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_0ed3f84a36b9a248042741a4663b4c8b",
+      "sourceId": "hf-dataset:labari-voice/amharic-speech-ethiopia",
+      "hfInternalId": "6b0cb1e4f7764becbfe79c68",
+      "title": "amharic-speech-ethiopia",
+      "category": "ASR"
+    },
+    {
+      "id": "pjt_0255f55643295c4511a6b490ad340295",
+      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-most-likely-fewsnet-fipe",
+      "hfInternalId": "69d42827ec4f942f1951ab10",
+      "title": "africa-ethiopia-most-likely-fewsnet-fipe",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_d79b4c55526c6e9a59877391cdad9114",
+      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-current-situation-fewsnet-ipc-classification",
+      "hfInternalId": "69d13514113d807afaa07e49",
+      "title": "africa-ethiopia-current-situation-fewsnet-ipc-classification",
+      "category": "Dataset"
     }
   ]
 }
