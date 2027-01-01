@@ -1,70 +1,119 @@
 {
-  "generatedAt": "2026-12-31T14:09:20.726Z",
-  "previousCount": 476,
-  "currentCount": 479,
+  "generatedAt": "2027-01-01T14:47:24.545Z",
+  "previousCount": 479,
+  "currentCount": 475,
   "aliasesAdded": [],
   "disappeared": [
     {
-      "id": "pjt_99365ae37e0156be870215bc358f235d",
-      "sourceId": "hf:Davlan/xlm-roberta-base-finetuned-amharic",
-      "hfInternalId": "621ffdc036468d709f1750d0",
-      "title": "xlm-roberta-base-finetuned-amharic",
-      "category": "Other"
-    },
-    {
-      "id": "pjt_048ffd94a9c0d5fdc3a5e8c75af2f928",
-      "sourceId": "hf:rasyosef/gpt2-small-amharic",
-      "hfInternalId": "668734a4b5f8fdd9f8a56486",
-      "title": "gpt2-small-amharic",
+      "id": "pjt_3516ea4e21bbdbe5df7d121bbc26ba67",
+      "sourceId": "hf:rasyosef/gpt2-mini-amharic-28k",
+      "hfInternalId": "66a2f35dd3449709d6b5ce84",
+      "title": "gpt2-mini-amharic-28k",
       "category": "LLM"
     },
     {
-      "id": "pjt_dc4a16f9d8f97457e91fdcb9855f3e17",
-      "sourceId": "hf-dataset:rasyosef/amharic-sentences-corpus",
-      "hfInternalId": "66568ecf1544c33c10efe9a5",
-      "title": "amharic-sentences-corpus",
+      "id": "pjt_3f5e28538ee1b4ff9ed059fd5fc62774",
+      "sourceId": "hf:rasyosef/gpt2-medium-amharic-28k-512",
+      "hfInternalId": "669d707efe9496b3c6cd78a3",
+      "title": "gpt2-medium-amharic-28k-512",
+      "category": "LLM"
+    },
+    {
+      "id": "pjt_417cb7f135325ad3ff56a3081568cc3d",
+      "sourceId": "hf:rasyosef/bert-medium-amharic-finetuned-ner",
+      "hfInternalId": "667ccfcf07023962fc4ee6ef",
+      "title": "bert-medium-amharic-finetuned-ner",
+      "category": "NER"
+    },
+    {
+      "id": "pjt_d4d940c3fa0586769ed89c970619fc25",
+      "sourceId": "hf:1921guddi/best-colab-ethiopian-traffic-sign-yolo11",
+      "hfInternalId": "6b34a232bdf80873150af78f",
+      "title": "best-colab-ethiopian-traffic-sign-yolo11",
+      "category": "Other"
+    },
+    {
+      "id": "pjt_3b9510b6ea735d275342516433492a69",
+      "sourceId": "hf-dataset:SaarAI/waxal-amharic-combined",
+      "hfInternalId": "6a67d039c9b1eba36d62aed5",
+      "title": "waxal-amharic-combined",
       "category": "Dataset"
     },
     {
-      "id": "pjt_6078d1e1059b8e0ba75a123d2b818e0e",
-      "sourceId": "hf-dataset:Henok/amharic-qa",
-      "hfInternalId": "65364a30cb8a5a17e7a00154",
-      "title": "amharic-qa",
-      "category": "Dataset"
-    },
-    {
-      "id": "pjt_36111e55e6cab43c592a13126ea78f31",
-      "sourceId": "hf-dataset:michsethowusu/oromo-tigrinya_sentence-pairs",
-      "hfInternalId": "67e9701a048f3bf1dd35fa13",
-      "title": "oromo-tigrinya_sentence-pairs",
-      "category": "Dataset"
-    },
-    {
-      "id": "pjt_ac337bb4dd5b53e45bbbd5d6a8f189e5",
-      "sourceId": "hf-dataset:french-datasets/michsethowusu_french-tigrinya_sentence-pairs",
-      "hfInternalId": "682c918608fd63b9f122ce22",
-      "title": "michsethowusu_french-tigrinya_sentence-pairs",
-      "category": "Dataset"
-    },
-    {
-      "id": "pjt_0ed3f84a36b9a248042741a4663b4c8b",
-      "sourceId": "hf-dataset:labari-voice/amharic-speech-ethiopia",
-      "hfInternalId": "6b0cb1e4f7764becbfe79c68",
-      "title": "amharic-speech-ethiopia",
+      "id": "pjt_97e45f7e8f55882e2f4b3e106cdc6919",
+      "sourceId": "hf-dataset:snapwre/amharic-asr-benchmark",
+      "hfInternalId": "6a9c9d73a3c3b0270752462a",
+      "title": "amharic-asr-benchmark",
       "category": "ASR"
     },
     {
-      "id": "pjt_0255f55643295c4511a6b490ad340295",
-      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-most-likely-fewsnet-fipe",
-      "hfInternalId": "69d42827ec4f942f1951ab10",
-      "title": "africa-ethiopia-most-likely-fewsnet-fipe",
+      "id": "pjt_d66264937c74eeff7981b408ced9d4a5",
+      "sourceId": "hf-dataset:hadamard-2/leyu-amharic-addis-ababa-dialect",
+      "hfInternalId": "6a8b1b8c1cf4c190e2237461",
+      "title": "leyu-amharic-addis-ababa-dialect",
+      "category": "ASR"
+    },
+    {
+      "id": "pjt_9666a6fdaac6d3a0ad4f404c73936476",
+      "sourceId": "hf-dataset:KYAGABA/combined_amharic_speech_dataset",
+      "hfInternalId": "675ee441dfdaa78daa4f3ddf",
+      "title": "combined_amharic_speech_dataset",
       "category": "Dataset"
     },
     {
-      "id": "pjt_d79b4c55526c6e9a59877391cdad9114",
-      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-current-situation-fewsnet-ipc-classification",
-      "hfInternalId": "69d13514113d807afaa07e49",
-      "title": "africa-ethiopia-current-situation-fewsnet-ipc-classification",
+      "id": "pjt_e57e9a5268bc3b939773aa8db10c65cc",
+      "sourceId": "hf-dataset:zarnite/english-oromo_sentence-pairs",
+      "hfInternalId": "6a9713807cb81d947a505b5e",
+      "title": "english-oromo_sentence-pairs",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_17dfad214276dcea7d4e1d6737d6809a",
+      "sourceId": "hf-dataset:michsethowusu/hausa-oromo_sentence-pairs",
+      "hfInternalId": "67ed13e6f56f5999748e66bf",
+      "title": "hausa-oromo_sentence-pairs",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_067ed3e630f69bf8d65571f2c50210f6",
+      "sourceId": "hf-dataset:michsethowusu/ganda-tigrinya_sentence-pairs",
+      "hfInternalId": "67ed18ff4700c79ee96e4640",
+      "title": "ganda-tigrinya_sentence-pairs",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_066085e185211d024624a5f2b6763150",
+      "sourceId": "hf-dataset:jnorthrup/justicedao__ipfs_ethiopia_laws_ir",
+      "hfInternalId": "6af916e8c0f1dc548b8f1502",
+      "title": "justicedao__ipfs_ethiopia_laws_ir",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_cde45cf14a710797d262cfd83020e16a",
+      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-drought-induced-displacement",
+      "hfInternalId": "69d89626ffc7f32e1553ef6e",
+      "title": "africa-ethiopia-drought-induced-displacement",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_1becc13e2d81595f80131aa207148ef4",
+      "sourceId": "hf-dataset:electricsheepafrica/africa-world-bank-private-sector-indicators-for-ethiopia",
+      "hfInternalId": "69d8a5be48a90b851487f74a",
+      "title": "africa-world-bank-private-sector-indicators-for-ethiopia",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_2a59f678a5911e9302f742156f8dc5b2",
+      "sourceId": "hf-dataset:electricsheepafrica/africa-displacement-ethiopia",
+      "hfInternalId": "69ec500cf01782c567416b6e",
+      "title": "africa-displacement-ethiopia",
+      "category": "Dataset"
+    },
+    {
+      "id": "pjt_334dab4e3f94dbe07373b5d0452795bd",
+      "sourceId": "hf-dataset:electricsheepafrica/africa-ethiopia-market-centers",
+      "hfInternalId": "69deb2bfe53cd7781aaf9d97",
+      "title": "africa-ethiopia-market-centers",
       "category": "Dataset"
     }
   ]
