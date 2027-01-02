@@ -13,18 +13,18 @@
       "id": "snapwre/hohe-asr-amharic",
       "name": "hohe-asr-amharic",
       "org": "snapwre",
-      "gain": 969,
-      "growth": 46,
-      "start": 2115,
-      "end": 3084
+      "gain": 962,
+      "growth": 43,
+      "start": 2226,
+      "end": 3188
     },
     {
       "id": "addisai/addis-scribe-tigrinya-streaming",
       "name": "addis-scribe-tigrinya-streaming",
       "org": "addisai",
-      "gain": 762,
-      "growth": 1814,
-      "start": 42,
+      "gain": 760,
+      "growth": 1727,
+      "start": 44,
       "end": 804
     },
     {
@@ -46,6 +46,15 @@
       "end": 6410
     },
     {
+      "id": "badrex/Ethio-ASR-amharic",
+      "name": "Ethio-ASR-amharic",
+      "org": "badrex",
+      "gain": 129,
+      "growth": 7,
+      "start": 1977,
+      "end": 2106
+    },
+    {
       "id": "clixahealth/hohe-asr-amharic-onnx",
       "name": "hohe-asr-amharic-onnx",
       "org": "clixahealth",
@@ -55,13 +64,31 @@
       "end": 307
     },
     {
+      "id": "Lab-et/omnivoice-amharic",
+      "name": "omnivoice-amharic",
+      "org": "Lab-et",
+      "gain": 109,
+      "growth": 19,
+      "start": 586,
+      "end": 695
+    },
+    {
       "id": "SaarAI/Amharic-ASR-v3",
       "name": "Amharic-ASR-v3",
       "org": "SaarAI",
-      "gain": 106,
+      "gain": 102,
       "growth": 19,
       "start": 548,
-      "end": 654
+      "end": 650
+    },
+    {
+      "id": "obann001/Ethiopia_V2_sdxl_lora",
+      "name": "Ethiopia_V2_sdxl_lora",
+      "org": "obann001",
+      "gain": 93,
+      "growth": 52,
+      "start": 179,
+      "end": 272
     },
     {
       "id": "snapwre/hohe-asr-afaan-oromo",
@@ -73,112 +100,85 @@
       "end": 307
     },
     {
-      "id": "obann001/Ethiopia_V2_sdxl_lora",
-      "name": "Ethiopia_V2_sdxl_lora",
-      "org": "obann001",
-      "gain": 89,
-      "growth": 54,
-      "start": 165,
-      "end": 254
+      "id": "daswer123/whisper-small-amharic-ct2",
+      "name": "whisper-small-amharic-ct2",
+      "org": "daswer123",
+      "gain": 85,
+      "growth": 28,
+      "start": 308,
+      "end": 393
     },
     {
       "id": "obann001/Ethiopia_Flux_LoRA",
       "name": "Ethiopia_Flux_LoRA",
       "org": "obann001",
       "gain": 80,
-      "growth": 23,
-      "start": 347,
-      "end": 427
-    },
-    {
-      "id": "Lab-et/omnivoice-amharic",
-      "name": "omnivoice-amharic",
-      "org": "Lab-et",
-      "gain": 77,
-      "growth": 14,
-      "start": 566,
-      "end": 643
-    },
-    {
-      "id": "daswer123/whisper-small-amharic-ct2",
-      "name": "whisper-small-amharic-ct2",
-      "org": "daswer123",
-      "gain": 77,
-      "growth": 26,
-      "start": 292,
-      "end": 369
-    },
-    {
-      "id": "gheero-Leyu/amharic-omnivoice-tts",
-      "name": "amharic-omnivoice-tts",
-      "org": "gheero-Leyu",
-      "gain": 49,
-      "growth": 21,
-      "start": 235,
-      "end": 284
-    },
-    {
-      "id": "HNDE/afaan-oromo-whisper-small",
-      "name": "afaan-oromo-whisper-small",
-      "org": "HNDE",
-      "gain": 41,
-      "growth": 35,
-      "start": 116,
-      "end": 157
-    },
-    {
-      "id": "BuzzASR/amharic",
-      "name": "amharic",
-      "org": "BuzzASR",
-      "gain": 36,
-      "growth": 15,
-      "start": 234,
-      "end": 270
+      "growth": 22,
+      "start": 360,
+      "end": 440
     },
     {
       "id": "gabar-tech/cosyvoice2-amharic",
       "name": "cosyvoice2-amharic",
       "org": "gabar-tech",
-      "gain": 33,
-      "growth": 18,
-      "start": 188,
-      "end": 221
-    },
-    {
-      "id": "kal11/amharic-captions-model",
-      "name": "amharic-captions-model",
-      "org": "kal11",
-      "gain": 29,
-      "growth": 12,
-      "start": 242,
-      "end": 271
-    },
-    {
-      "id": "obann001/Ethiopia_sdxl_lora",
-      "name": "Ethiopia_sdxl_lora",
-      "org": "obann001",
-      "gain": 28,
-      "growth": 3,
-      "start": 802,
-      "end": 830
+      "gain": 41,
+      "growth": 21,
+      "start": 192,
+      "end": 233
     },
     {
       "id": "rasyosef/Llama-3.2-1B-Amharic-Instruct",
       "name": "Llama-3.2-1B-Amharic-Instruct",
       "org": "rasyosef",
-      "gain": 26,
-      "growth": 6,
-      "start": 462,
-      "end": 488
+      "gain": 32,
+      "growth": 7,
+      "start": 453,
+      "end": 485
     },
     {
-      "id": "badrex/Ethio-ASR-oromo",
-      "name": "Ethio-ASR-oromo",
-      "org": "badrex",
-      "gain": 21,
+      "id": "gheero-Leyu/amharic-omnivoice-tts",
+      "name": "amharic-omnivoice-tts",
+      "org": "gheero-Leyu",
+      "gain": 32,
+      "growth": 13,
+      "start": 242,
+      "end": 274
+    },
+    {
+      "id": "Abittee/amharic-speech-to-text-efa-v1-coreml",
+      "name": "amharic-speech-to-text-efa-v1-coreml",
+      "org": "Abittee",
+      "gain": 31,
+      "growth": 7,
+      "start": 462,
+      "end": 493
+    },
+    {
+      "id": "obann001/Ethiopia_sdxl_lora",
+      "name": "Ethiopia_sdxl_lora",
+      "org": "obann001",
+      "gain": 31,
+      "growth": 4,
+      "start": 816,
+      "end": 847
+    },
+    {
+      "id": "HNDE/afaan-oromo-whisper-small",
+      "name": "afaan-oromo-whisper-small",
+      "org": "HNDE",
+      "gain": 30,
+      "growth": 23,
+      "start": 129,
+      "end": 159
+    },
+    {
+      "id": "kal11/amharic-captions-model",
+      "name": "amharic-captions-model",
+      "org": "kal11",
+      "gain": 28,
       "growth": 11,
-      "start": 188,
-      "end": 209
+      "start": 249,
+      "end": 277
     }
   ],
   "milestones": [
@@ -186,25 +186,25 @@
       "id": "Ousmanseidaragaw/amharic-afroxlmr-absa",
       "milestone": 500,
       "downloads": 1593,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "id": "Ousmanseidaragaw/amharic-afroxlmr-absa",
       "milestone": 1000,
       "downloads": 1593,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "id": "addisai/addis-scribe-tigrinya-streaming",
       "milestone": 100,
       "downloads": 804,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     },
     {
       "id": "addisai/addis-scribe-tigrinya-streaming",
       "milestone": 500,
       "downloads": 804,
-      "date": "2027-01-01"
+      "date": "2027-01-02"
     }
   ]
 }
